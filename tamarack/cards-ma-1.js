@@ -1,0 +1,27 @@
+// Medical Assisting flashcard set 1 of 2.
+STUDY_DATA.events.find((e) => e.id === "medical-assisting").flashcards.push(
+  { term: "Chain of infection", definition: "The six links that spread infection: infectious agent, reservoir, portal of exit, mode of transmission, portal of entry, and susceptible host. Breaking any link stops spread." },
+  { term: "Hand hygiene", definition: "The single most effective way to prevent infection. Use soap and water when hands are visibly dirty or after caring for a patient with C. difficile; otherwise an alcohol-based rub is often preferred." },
+  { term: "Personal protective equipment (PPE)", definition: "Gloves, gown, mask, and eye protection worn to block exposure to blood and body fluids. Choose PPE for the task, remove it without touching the outside, then perform hand hygiene." },
+  { term: "Transmission-based precautions", definition: "Extra precautions used with standard precautions for specific infections: contact (C. difficile), droplet (influenza), and airborne (tuberculosis)." },
+  { term: "Disinfection", definition: "Using chemicals to destroy most pathogens on surfaces and equipment. Disinfection does not destroy all spores and is not the same as sterilization." },
+  { term: "Sterilization", definition: "Destroying all microorganisms, including spores, on an item. Methods include steam autoclave, dry heat, and chemical sterilants." },
+  { term: "Autoclave", definition: "A device that uses pressurized steam to sterilize items. Wrap and load items correctly, then check the indicator strip or biologic monitor to confirm sterilization worked." },
+  { term: "Sharps injury prevention", definition: "Never recap a needle by hand. Use the safety device, dispose of the sharp immediately in a sharps container, and report any exposure at once." },
+  { term: "Body mechanics", definition: "Using safe body positions to move and lift: wide stance, bend at the knees, keep the load close, and avoid twisting. Protects both the medical assistant and the patient." },
+  { term: "Vital signs", definition: "Temperature, pulse, respirations, and blood pressure. Pain is often called the fifth vital sign, and pulse oximetry may be added when ordered." },
+  { term: "Pulse", definition: "The number of heartbeats per minute. If the rhythm is regular, count for 30 seconds and multiply by 2; if irregular, count for a full 60 seconds." },
+  { term: "Respiration", definition: "The number of breaths per minute. Count without telling the patient, watching the rise and fall of the chest. Normal adult resting rate: 12–20 breaths per minute." },
+  { term: "Blood pressure", definition: "The pressure of blood against artery walls, recorded as systolic over diastolic. Use the correct cuff size and have the patient seated, rested, and supported with the arm at heart level." },
+  { term: "Systolic pressure", definition: "The top number in a blood pressure reading. It is the pressure in the arteries when the heart contracts and pumps blood out." },
+  { term: "Diastolic pressure", definition: "The bottom number in a blood pressure reading. It is the pressure in the arteries when the heart relaxes between beats." },
+  { term: "Pulse oximetry", definition: "A noninvasive test that estimates oxygen saturation (SpO2) and pulse. Normal is usually 95–100% at sea level; poor circulation, nail polish, or movement can affect the reading." },
+  { term: "Patient identifiers", definition: "Two identifiers, such as full name and date of birth, must be checked before care, medication, or specimen collection. Never use the room number as an identifier." },
+  { term: "Informed consent", definition: "The patient agrees to a procedure after receiving clear information about its purpose, risks, benefits, and alternatives. The patient may refuse or withdraw consent." },
+  { term: "HIPAA", definition: "The federal law that protects the privacy and security of patient health information. Only staff with a need to know should access a patient's record." },
+  { term: "Protected health information (PHI)", definition: "Health information that can identify a patient, such as a name with a diagnosis, address, or record number. It must be kept private and secure." },
+  { term: "Minimum necessary rule", definition: "Share only the patient information needed for the task or request, not the entire record." },
+  { term: "Scope of practice", definition: "The tasks and limits a medical assistant may perform based on law, training, and employer policy. Follow state law and provider orders." },
+  { term: "Negligence", definition: "Failure to give the standard of care that a reasonable professional would give, which causes harm. Document facts, not opinions." },
+  { term: "Advance directive", definition: "A legal document that states a patient's wishes for care, such as a living will or a durable power of attorney for health care. Place it in the chart and follow facility policy." }
+);

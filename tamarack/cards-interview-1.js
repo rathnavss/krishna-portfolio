@@ -1,0 +1,27 @@
+// Job Interview flashcard set 1 of 2.
+STUDY_DATA.events.find((e) => e.id === "job-interview").flashcards.push(
+  { term: "STAR: Situation", definition: "The first part of a STAR answer. Give one or two sentences of context: when, where, and what was happening. Do not spend half your answer here." },
+  { term: "STAR: Task", definition: "The second part of a STAR answer. State your responsibility or the goal you had to reach. Keep it to one or two sentences." },
+  { term: "STAR: Action", definition: "The third and longest part of a STAR answer. Describe what you actually did, using 'I' instead of 'we': what you planned, decided, and said." },
+  { term: "STAR: Result", definition: "The final part of a STAR answer. State what changed because of your actions. Add a number, a lesson, or what you would do better next time." },
+  { term: "Present–Proof–Plan", definition: "A simple structure for the 60-second intro: who you are now, evidence of your strengths, and why this role is your logical next step." },
+  { term: "Accomplishment statement", definition: "A short line that states what you did, how, and the result. Example: 'Organized 150 registration packets, cutting check-in time by 20%.'" },
+  { term: "Quantifying results", definition: "Adding numbers to show impact, such as percent growth, dollars saved, people served, or time reduced. If you lack exact numbers, use a careful estimate and say it is an estimate." },
+  { term: "Leadership story", definition: "A story that shows you set a direction, supported others, and followed through. Use a real example from a team, club, job, or project." },
+  { term: "Teamwork story", definition: "A story that shows you listened, shared the work, and helped the group succeed. Focus on your own contribution, not only the team's success." },
+  { term: "Conflict story", definition: "A story that shows you stayed calm, listened to another view, and found a workable solution. Avoid blaming or criticizing the other person." },
+  { term: "Failure story", definition: "A story that shows ownership, what you changed, and what you learned. Choose a safe, real mistake, not a fake weakness." },
+  { term: "Time management story", definition: "A story that shows how you planned, prioritized, and protected a deadline when several demands competed for your time." },
+  { term: "Customer service story", definition: "A story that shows empathy, patience, and follow-through with a customer, member, or someone you helped." },
+  { term: "Initiative story", definition: "A story that shows you spotted a need and acted without being told, while keeping others informed." },
+  { term: "Adaptability story", definition: "A story that shows you handled a sudden change, such as a new task, plan, or schedule, without losing focus." },
+  { term: "What are your strengths?", definition: "Pick one or two strengths that fit the job, then prove each with a quick real example. Do not list ten adjectives." },
+  { term: "What is your weakness?", definition: "Name a real, fixable weakness, then explain the steps you take and the progress you have made. Avoid answers like 'I work too hard.'" },
+  { term: "Why should we hire you?", definition: "Connect two or three needs of the role to your evidence. End with confidence and a clear benefit, not a repeat of your whole resume." },
+  { term: "Why do you want to work here?", definition: "Show that you researched the organization's mission, customers, products, or recent news, and link one specific fact to your interests." },
+  { term: "Where do you see yourself in five years?", definition: "Give a realistic goal that fits the role and shows commitment to growing needed skills. Avoid saying you want the interviewer's job." },
+  { term: "Salary question", definition: "If asked about pay, give a researched range or ask about the pay range first. For an entry-level or school event, focus on learning the role." },
+  { term: "Resume walk-through", definition: "A short story of your experience that connects each item to a skill the role needs. Do not read the resume line by line." },
+  { term: "Research checklist", definition: "Before the interview, learn the mission, customers, main products or services, recent news, competitors, and the main duties of the role." },
+  { term: "Informational interview", definition: "A short conversation to learn about a job or field from someone who does it. It is research, not a request for a job." }
+);

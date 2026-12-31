@@ -1,0 +1,27 @@
+// Medical Assisting flashcard set 2 of 2.
+STUDY_DATA.events.find((e) => e.id === "medical-assisting").flashcards.push(
+  { term: "Electronic health record (EHR)", definition: "A digital record of a patient's health history, care, and test results. Chart accurately, at the time of care, using objective facts, and protect access." },
+  { term: "CPT codes", definition: "Current Procedural Terminology codes describe medical procedures and services for billing. ICD codes describe diagnoses; CPT codes describe what was done." },
+  { term: "ICD codes", definition: "International Classification of Diseases codes describe diagnoses and the reason for a visit. They support claims, research, and public health statistics." },
+  { term: "Coinsurance", definition: "The percentage of a covered service the patient pays after meeting the deductible. With 20% coinsurance, the plan pays 80% and the patient pays 20%." },
+  { term: "Explanation of benefits (EOB)", definition: "A statement from the insurance plan that shows what was billed, allowed, paid, and left for the patient. An EOB is not a bill." },
+  { term: "Prior authorization", definition: "Approval from the insurance plan before certain tests, medicines, or procedures. Without it, the claim may be denied." },
+  { term: "Referral", definition: "A provider's direction for a patient to see a specialist or receive special services. Insurance plans may require a referral before the visit." },
+  { term: "Clean-catch midstream urine", definition: "A urine specimen collected after cleaning the area and voiding the first stream into the toilet, then collecting the middle portion. This reduces contamination." },
+  { term: "Urinalysis", definition: "A physical, chemical, and microscopic exam of urine. It can check color, clarity, specific gravity, pH, protein, glucose, ketones, blood, and sediment." },
+  { term: "Electrocardiogram (ECG or EKG)", definition: "A record of the heart's electrical activity. Electrodes are placed at specific sites while the patient lies still and breathes normally." },
+  { term: "Holter monitor", definition: "A portable ECG worn for 24–48 hours to record heart rhythm during normal activity. The patient keeps a diary of symptoms." },
+  { term: "Visual acuity", definition: "The sharpness of a person's vision, often tested with a Snellen chart. Stand at the marked distance, test one eye at a time, and record each eye separately." },
+  { term: "Intradermal injection", definition: "An injection into the dermis, usually on the inner forearm. Used for allergy and tuberculosis skin tests; a small wheal should form." },
+  { term: "Subcutaneous injection", definition: "An injection into fatty tissue under the skin, such as the abdomen or upper arm. Used for insulin and some other medicines; pinch the skin and use a short needle." },
+  { term: "Intramuscular injection", definition: "An injection deep into muscle tissue. Common sites are the deltoid, vastus lateralis, and ventrogluteal. Choose the site by the patient's age and muscle size." },
+  { term: "Ventrogluteal site", definition: "An intramuscular site on the side of the hip. It is considered safe for adults because it is free of major nerves and blood vessels." },
+  { term: "Vastus lateralis site", definition: "An intramuscular site on the outer thigh. It is preferred for infants and young children and can also be used in adults." },
+  { term: "Rights of medication administration", definition: "Verify right patient, right drug, right dose, right route, and right time. Many facilities also add right documentation, reason, and response. Never give a drug prepared by someone else." },
+  { term: "Anaphylaxis", definition: "A severe, life-threatening allergic reaction. Signs include hives, swelling, trouble breathing, weak pulse, and dizziness. Call for help, give epinephrine if trained and ordered, monitor, and document." },
+  { term: "Syncope", definition: "Fainting caused by a brief drop in blood flow to the brain. Lay the patient down, raise the legs if policy allows, loosen tight clothing, and check for injury." },
+  { term: "OSHA", definition: "The Occupational Safety and Health Administration. It sets workplace safety rules, including bloodborne pathogen and hazard communication standards." },
+  { term: "CLIA-waived testing", definition: "Simple lab tests approved for low risk, such as many urine dipsticks and rapid strep tests. Follow the kit directions exactly and record quality control results." },
+  { term: "Quality control", definition: "Daily checks that equipment and test kits work correctly, using control samples with known results. Document the results and do not report patient results if controls fail." },
+  { term: "Biohazard waste", definition: "Material that may contain infectious agents, such as blood-soaked items. Place it in labeled red bags or containers and follow facility policy; sharps go in puncture-resistant containers." }
+);

@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <base href="/">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#1c312c">
+  <script>
+    (function () {
+      var saved = {};
+      try { saved = JSON.parse(localStorage.getItem("tamarack-appearance") || "{}") || {}; } catch (e) { saved = {}; }
+      var theme = saved.theme === "deca" ? "deca" : "rain";
+      var mode = saved.mode === "dark" || saved.mode === "system" ? saved.mode : "light";
+      var dark = mode === "dark" || (mode === "system" && window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches);
+      var root = document.documentElement;
+      root.setAttribute("data-theme", theme);
+      root.setAttribute("data-mode", dark ? "dark" : "light");
+      root.setAttribute("data-mode-pref", mode);
+      var colors = { rain: { light: "#1c312c", dark: "#0f1b18" }, deca: { light: "#12233f", dark: "#0b1526" } };
+      var meta = document.querySelector('meta[name="theme-color"]');
+      if (meta) meta.setAttribute("content", colors[theme][dark ? "dark" : "light"]);
+    })();
+  </script>
+  <style>
+    html { background: #e9efeb; }
+    html[data-mode="dark"] { background: #0f1b18; }
+    html[data-theme="deca"] { background: #edf2f8; }
+    html[data-theme="deca"][data-mode="dark"] { background: #0b1526; }
+  </style>
+  <meta name="description" content="Tamarack is a personal study hub for HOSA Medical Assisting, Biotechnology, Medical Spelling, and DECA Food Marketing and Job Interview.">
+  <meta property="og:site_name" content="Tamarack">
+  <meta property="og:title" content="Tamarack · HOSA + DECA prep">
+  <meta property="og:description" content="A personal study hub for HOSA and DECA prep.">
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Tamarack">
+  <title>Tamarack · HOSA + DECA prep</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="apple-touch-icon" sizes="180x180" href="icons/apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png">
+  <link rel="stylesheet" href="fonts.css">
+  <link rel="stylesheet" href="base.css?v=16">
+  <link rel="stylesheet" href="views.css?v=16">
+  <link rel="stylesheet" href="tools.css?v=16">
+</head>
+<body>
+  <div id="offline-banner" class="offline-banner" role="status" aria-live="polite" hidden>
+    <span class="offline-dot" aria-hidden="true"></span>
+    <span>Offline. Saved study tools still work.</span>
+  </div>
+  <div class="app">
+    <div id="sidebar-root"></div>
+    <div class="sidebar-overlay" id="sidebar-overlay" data-action="close-sidebar"></div>
+    <div class="main-wrap">
+      <header class="mobile-bar">
+        <a class="mobile-brand" href="#/today"><span class="brand-mark small" aria-hidden="true"><svg class="brand-tree" viewBox="0 0 32 32" focusable="false"><path d="M16 3 20.6 10.5H17.7L23.8 17.3H19.6L26.8 24.7H17.3V29.4H14.7V24.7H5.2L12.4 17.3H8.2L14.3 10.5H11.4Z" fill="currentColor" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round"/></svg></span><span>Tamarack</span></a>
+        <div class="mobile-bar-actions">
+          <a class="icon-btn" href="#/search" aria-label="Search">🔍</a>
+          <button class="icon-btn" type="button" data-action="toggle-sidebar" aria-label="Open menu">☰</button>
+        </div>
+      </header>
+      <main id="main" class="page" tabindex="-1"></main>
+    </div>
+  </div>
+  <div id="toast-root" aria-live="polite"></div>
+  <div id="install-root" class="install-root" hidden></div>
+
+  <script src="data.js"></script>
+  <script src="event-ma.js"></script>
+  <script src="event-biotechnology.js"></script>
+  <script src="event-medical-spelling.js"></script>
+  <script src="event-food-marketing.js"></script>
+  <script src="event-job-interview.js"></script>
+  <script src="roleplays.js"></script>
+  <script src="judge.js"></script>
+  <script src="interview-questions.js"></script>
+  <script src="cards-ma-1.js"></script>
+  <script src="cards-ma-2.js"></script>
+  <script src="cards-biotech-1.js"></script>
+  <script src="cards-biotech-2.js"></script>
+  <script src="cards-spelling-1.js"></script>
+  <script src="cards-spelling-2.js"></script>
+  <script src="cards-food-1.js"></script>
+  <script src="cards-food-2.js"></script>
+  <script src="cards-interview-1.js"></script>
+  <script src="cards-interview-2.js"></script>
+  <script src="exam-ma.js"></script>
+  <script src="exam-biotech.js"></script>
+  <script src="exam-spelling.js"></script>
+  <script src="exam-food.js"></script>
+  <script src="app.js?v=16"></script>
+</body>
+</html>

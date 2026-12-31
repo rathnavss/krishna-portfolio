@@ -1,0 +1,27 @@
+// Job Interview flashcard set 2 of 2.
+STUDY_DATA.events.find((e) => e.id === "job-interview").flashcards.push(
+  { term: "Job description", definition: "The employer's list of duties, skills, and requirements for a role. Use it to match your examples to what the job needs." },
+  { term: "Interviewer's goals", definition: "The interviewer wants to know three things: can you do the job, will you fit the team, and are you motivated to do good work." },
+  { term: "First impression", definition: "The first seconds matter. Arrive early, dress for the role, greet people by name, smile, and stay calm." },
+  { term: "Handshake", definition: "If a handshake is offered, use a firm, brief grip, make eye contact, and say the person's name. Follow the interviewer's lead." },
+  { term: "Eye contact", definition: "Looking at the interviewer shows attention and confidence. In a panel, look at the person who asked the question, then include the others." },
+  { term: "Posture", definition: "Sit up, lean slightly forward, and keep your hands calm. Avoid slouching, crossing your arms, or fidgeting." },
+  { term: "Voice and pace", definition: "Speak clearly at a moderate pace. Slow down when nervous, and pause at commas and after key points." },
+  { term: "Pause", definition: "A short silence before an answer is fine. It helps you choose a strong example instead of rambling." },
+  { term: "Filler words", definition: "Repeated 'um,' 'like,' or 'you know' distract from your answer. Replace them with a short pause." },
+  { term: "STAR time limit", definition: "Most behavioral answers should take 60–90 seconds: about 10 seconds each for Situation and Task, 30–40 seconds for Action, and 15–20 seconds for Result." },
+  { term: "Record and review", definition: "Record your practice answers and watch or listen once. Check for clear structure, strong actions, a real result, and distracting habits." },
+  { term: "Panel interview", definition: "An interview with more than one interviewer. Note each person's name and role, answer the person who asked, then scan the group." },
+  { term: "Phone or video interview", definition: "Test your technology, find a quiet space, look at the camera, and keep notes out of view. Dress as you would for an in-person interview." },
+  { term: "Mock interview", definition: "A practice interview with another person who plays the employer. Ask for feedback on your structure, pace, and habits under real time limits." },
+  { term: "Career goal", definition: "A clear direction for your work, such as a role or skill you want to build. Show how this job is a logical step toward it." },
+  { term: "Work ethic", definition: "Reliability, effort, punctuality, and follow-through. Prove it with an example about showing up, meeting a deadline, or doing the unglamorous work." },
+  { term: "Team player", definition: "Someone who helps the group reach its goal, shares credit, and speaks up with respect. A team player also does their own share." },
+  { term: "Handling criticism", definition: "Listen without arguing, ask a clarifying question, thank the person, and make one concrete change. It shows you are coachable." },
+  { term: "Integrity", definition: "Doing the right thing even when no one is watching. It shows through honesty, fairness, and keeping confidences." },
+  { term: "Follow-up question", definition: "A question you ask the interviewer after your answers. It shows curiosity and helps you decide whether the role fits." },
+  { term: "Best question to ask", definition: "'What does success look like in the first 90 days?' It invites the interviewer to describe real expectations for the role." },
+  { term: "Closing the interview", definition: "Thank the interviewer, say you want the role, and ask about next steps. Keep it brief and confident." },
+  { term: "Body language", definition: "Posture, face, hands, and eye contact that support your words. Calm, open body language builds trust." },
+  { term: "Stress management before an interview", definition: "Breathe slowly, arrive early, and review a short card with your top stories. Do not cram new material at the last minute." }
+);
