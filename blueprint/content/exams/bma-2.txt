@@ -1,0 +1,179 @@
+Q: A clothing store orders more sweaters before winter than in summer. This decision is most related to:
+A) Pricing strategy
+B) Tax planning
+C) Inventory management and demand forecasting
+D) Product design
+ANS: C
+TOPIC: Operations
+WHY: The store is predicting seasonal demand and adjusting inventory levels to match it. Tax planning and product design do not explain why stock changes with the season.
+---
+Q: The sequence of organizations and activities that moves a product from raw materials to the final customer is called the:
+A) Chain of command
+B) Supply chain
+C) Break-even point
+D) Span of control
+ANS: B
+TOPIC: Operations
+WHY: The supply chain covers every step from suppliers of raw materials through production and delivery to the customer. Chain of command and span of control describe management structure.
+---
+Q: Which document does a business usually send to a customer to request payment for goods already delivered?
+A) Purchase requisition
+B) Packing slip
+C) Purchase order
+D) Invoice
+ANS: D
+TOPIC: Operations
+WHY: An invoice is a bill that lists the goods sold and the amount due. A packing slip lists what is in a shipment, and a purchase order is what the buyer sends to the seller before delivery.
+---
+Q: Which of these is a good example of a long-term goal for a business?
+A) Holding a staff meeting on Tuesday
+B) Increasing market share by 10% within three years
+C) Buying paper clips for the office
+D) Answering customer calls by 9 a.m. each day
+ANS: B
+TOPIC: Strategic Management
+WHY: Long-term goals describe major results a business wants to reach over a year or more, such as market share growth. Buying supplies and answering phones are short-term operational tasks.
+---
+Q: What is usually the first step in the strategic planning process?
+A) Allocating the marketing budget
+B) Hiring new employees
+C) Running an advertising campaign
+D) Defining the mission and goals of the organization
+ANS: D
+TOPIC: Strategic Management
+WHY: Strategic planning starts by defining the organization's mission and goals, which guide every later decision. Budgets and hiring come after the direction is set.
+---
+Q: A shared online database where employees record lessons learned from completed projects supports:
+A) Organizational learning
+B) Increased absenteeism
+C) Product pricing
+D) Job security for managers only
+ANS: A
+TOPIC: Knowledge Management
+WHY: Organizational learning happens when a company stores and shares knowledge so future teams avoid repeating mistakes. Paying attention to pricing is unrelated to this database.
+---
+Q: Which of these best describes intellectual capital?
+A) The amount of money in a company's bank account
+B) The value of a company's buildings and equipment
+C) The knowledge, skills, and ideas held by employees
+D) The inventory stored in a warehouse
+ANS: C
+TOPIC: Knowledge Management
+WHY: Intellectual capital is the value of a company's knowledge, skills, innovations, and relationships. Buildings and inventory are physical assets, and cash is a financial asset.
+---
+Q: Which is the best reason to conduct employee performance evaluations on a regular basis?
+A) To punish employees
+B) To reduce the number of workers
+C) To create more paperwork
+D) To give feedback and plan professional growth
+ANS: D
+TOPIC: Human Resources Management
+WHY: Regular evaluations give employees feedback on their work and help set goals for growth. Evaluations are meant to be constructive, not a punishment.
+---
+Q: Which of the following is a benefit rather than a wage?
+A) Hourly pay
+B) Health insurance
+C) Overtime pay
+D) Commission on sales
+ANS: B
+TOPIC: Human Resources Management
+WHY: Benefits are non-wage forms of compensation such as health insurance and paid vacation. Hourly pay, overtime, and commissions are direct cash wages.
+---
+Q: What is the purpose of the Equal Employment Opportunity Commission (EEOC)?
+A) To set the nation's interest rates
+B) To inspect restaurant food safety
+C) To manage international trade agreements
+D) To enforce federal laws against workplace discrimination
+ANS: D
+TOPIC: Human Resources Management
+WHY: The EEOC investigates complaints of job discrimination based on protected characteristics. Setting interest rates is done by the Federal Reserve, not the EEOC.
+---
+Q: When writing a business email, the message should usually be:
+A) Filled with slang and emojis
+B) As long as possible
+C) Clear, concise, and professional
+D) Written in all capital letters
+ANS: C
+TOPIC: Communications
+WHY: Business emails should get to the point in a respectful, professional tone. Slang and all capital letters are unprofessional and can be misread as shouting.
+---
+Q: A customer complains about a late delivery. Which response best protects the company's relationship with the customer?
+A) Apologize, explain what happened, and give a clear next step
+B) Argue about who is at fault
+C) Hang up on the customer
+D) Offer a coupon only after the customer complains twice
+ANS: A
+TOPIC: Customer Relations
+WHY: A sincere apology, a brief explanation, and a solution show the customer the business cares. Arguing or stalling makes customers angrier.
+---
+Q: What does GDP measure?
+A) The total amount of currency printed in a country
+B) The total market value of final goods and services produced in a country during a period
+C) The number of businesses registered in a country
+D) The percentage of workers who are unemployed
+ANS: B
+TOPIC: Economics
+WHY: Gross domestic product measures the value of all final goods and services produced within a country in a given period. It is not a count of businesses or the money supply.
+---
+Q: A supervisor notices that a disagreement between two employees is getting worse. What is the most effective action?
+A) Avoid both employees
+B) Fire both employees
+C) Bring them together to listen to each other and agree on a solution
+D) Reassign one employee without any discussion
+ANS: C
+TOPIC: Emotional Intelligence
+WHY: Mediating the conflict lets both employees feel heard and work toward a shared solution. Ignoring the conflict or firing workers does not solve the underlying problem.
+---
+Q: Which of these is a sign of strong emotional intelligence in the workplace?
+A) Never admitting a mistake
+B) Blaming others for problems
+C) Ignoring stress completely
+D) Staying calm under pressure and managing your emotions
+ANS: D
+TOPIC: Emotional Intelligence
+WHY: Self-management, or staying calm and controlling emotions under pressure, is a core part of emotional intelligence. Never admitting mistakes shows low self-awareness.
+---
+Q: Which statement is true about a balance sheet?
+A) It shows a company's financial position at a specific point in time
+B) It shows cash inflows and outflows for a month
+C) It lists only the sales made during the year
+D) It lists the names of the company's customers
+ANS: A
+TOPIC: Financial Analysis
+WHY: A balance sheet is a snapshot of assets, liabilities, and owner's equity on one date. Cash inflows and outflows are shown on the statement of cash flows.
+---
+Q: Which of these is the best practice for protecting company data?
+A) Sharing passwords with co-workers
+B) Using the same password on every website
+C) Requiring strong passwords and limiting access to those who need it
+D) Leaving laptops unlocked when away from the desk
+ANS: C
+TOPIC: Information Management
+WHY: Strong passwords and limited access reduce the chance that data is lost or stolen. Sharing passwords and reusing the same one on every site increase security risk.
+---
+Q: A company investigates the root cause of a defect before making a change. This is an example of:
+A) Sales promotion
+B) Financial accounting
+C) Risk avoidance
+D) Continuous improvement in quality management
+ANS: D
+TOPIC: Quality Management
+WHY: Finding the root cause of a defect and fixing it is continuous improvement, a key idea in quality management. Risk avoidance means not doing the activity at all.
+---
+Q: Which of these is the best way to reduce the risk of running out of inventory?
+A) Keeping a small safety stock on hand
+B) Cutting all reorder points to zero
+C) Ordering only after stock reaches zero
+D) Ignoring supplier lead times
+ANS: A
+TOPIC: Operations
+WHY: Safety stock is extra inventory kept to cover unexpected demand or delivery delays. Ordering only at zero and ignoring lead times make stockouts more likely.
+---
+Q: What is the main purpose of consumer protection laws?
+A) To guarantee profits for businesses
+B) To protect buyers from unfair or unsafe business practices
+C) To set interest rates for banks
+D) To manage international trade agreements
+ANS: B
+TOPIC: Business Law
+WHY: Consumer protection laws guard buyers against fraud, unsafe products, and deceptive practices. Guaranteeing profits and setting interest rates are not their purpose.

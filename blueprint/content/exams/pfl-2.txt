@@ -1,0 +1,179 @@
+Q: Which of these is a progressive tax, where people with higher incomes pay a higher percentage?
+A) Sales tax
+B) Property tax
+C) Federal income tax
+D) Excise tax
+ANS: C
+TOPIC: Earning Income
+WHY: The federal income tax uses brackets, so higher earners pay a larger share of their income. Sales, property, and excise taxes take a larger share from lower-income people, so they are regressive.
+---
+Q: Which form does a new employee fill out so the employer knows how much federal income tax to withhold?
+A) Form W-4
+B) Form W-2
+C) Form 1040
+D) Form I-9
+ANS: A
+TOPIC: Earning Income
+WHY: A new employee completes Form W-4 to set withholding allowances. Form W-2 is the wage summary the employer sends at tax time.
+---
+Q: A real estate agent earns a percentage of each home she sells. This pay is called:
+A) Salary
+B) Wage
+C) Commission
+D) Severance
+ANS: C
+TOPIC: Earning Income
+WHY: Commission is pay based on a percentage of sales, which motivates salespeople to sell more. A salary is a fixed amount of pay regardless of sales.
+---
+Q: Which of these is an example of a fringe benefit provided by an employer?
+A) Hourly wage
+B) Paid vacation time
+C) Sales commission
+D) Overtime pay
+ANS: B
+TOPIC: Earning Income
+WHY: Fringe benefits are extra compensation beyond wages, such as paid vacation, health insurance, or retirement matching. Hourly wages, commissions, and overtime are direct pay.
+---
+Q: Which tax is collected by state and local governments on the value of owned property such as a home?
+A) Property tax
+B) Sales tax
+C) Payroll tax
+D) Customs duty
+ANS: A
+TOPIC: Earning Income
+WHY: Property tax is based on the assessed value of real estate and is collected by local governments. Sales tax is charged on purchases, not on owned property.
+---
+Q: Which of the following is a variable expense?
+A) Car loan payment
+B) Rent
+C) Car insurance premium
+D) Monthly food bill
+ANS: D
+TOPIC: Spending
+WHY: A food bill changes each month depending on how much is bought, so it is a variable expense. Rent, loan payments, and insurance premiums are usually the same each month.
+---
+Q: A consumer wants to save money on groceries. Which action would help most?
+A) Shopping without a list
+B) Planning meals and using a shopping list
+C) Shopping only when hungry
+D) Buying only pre-cut vegetables
+ANS: B
+TOPIC: Spending
+WHY: A meal plan and list help a shopper buy only what is needed and avoid impulse purchases. Shopping while hungry often leads to extra purchases, and pre-cut items usually cost more.
+---
+Q: Which of these best describes opportunity cost?
+A) The money saved by using a coupon
+B) The interest paid on a loan
+C) The value of the next-best thing you give up when you make a choice
+D) The total price of a purchase including tax
+ANS: C
+TOPIC: Spending
+WHY: Opportunity cost is what you give up when you choose one option over another. Tax and interest are actual costs paid, not foregone alternatives.
+---
+Q: Why is it important to keep money in an emergency savings fund?
+A) It helps cover unexpected costs without borrowing at high interest
+B) It earns a guaranteed high return
+C) It reduces income taxes owed
+D) It replaces retirement savings
+ANS: A
+TOPIC: Saving
+WHY: Emergency funds pay for unexpected events such as car repairs or medical bills without high-interest debt. Emergency savings are kept safe and liquid, not invested for high returns.
+---
+Q: Which action by the Federal Reserve would tend to raise savings account interest rates?
+A) Lowering income tax rates
+B) Buying large amounts of government bonds
+C) Lowering the required reserve ratio
+D) Raising the target federal funds rate
+ANS: D
+TOPIC: Saving
+WHY: When the Fed raises the federal funds rate, banks usually pay higher interest on savings accounts. Buying bonds tends to push interest rates down, not up.
+---
+Q: Liquidity refers to:
+A) The interest rate charged on a loan
+B) The risk level of an investment
+C) How quickly and easily an asset can be turned into cash
+D) The balance in a retirement account
+ANS: C
+TOPIC: Saving
+WHY: An asset is liquid when it can be sold or withdrawn quickly without losing value. Cash and savings accounts are very liquid, while real estate is not.
+---
+Q: Which type of investment typically offers the lowest risk and the lowest potential return?
+A) Stock in a single new company
+B) U.S. Treasury bills
+C) Emerging market funds
+D) Collectible coins
+ANS: B
+TOPIC: Investing
+WHY: U.S. Treasury bills are backed by the federal government and have very low risk, so they pay lower returns. Single stocks and collectibles can gain more but can also lose value quickly.
+---
+Q: Diversification means:
+A) Putting all your money into one stock
+B) Buying only high-risk investments
+C) Selling investments as soon as prices fall
+D) Spreading money across different types of investments to reduce risk
+ANS: D
+TOPIC: Investing
+WHY: Diversification lowers risk because a loss in one investment may be balanced by gains in others. Putting all money in one stock is the opposite of diversification.
+---
+Q: In a 401(k) plan, a worker:
+A) Saves part of her pay in an account for retirement, often with an employer match
+B) Borrows money to buy a car
+C) Buys health insurance for her family
+D) Pays property taxes on her home
+ANS: A
+TOPIC: Investing
+WHY: A 401(k) is an employer-sponsored retirement plan funded by pre-tax or Roth contributions from the worker's pay. Many employers add matching contributions, which is a key benefit.
+---
+Q: Which type of loan is secured by property, such as a house or a car?
+A) Credit card
+B) Student loan
+C) Mortgage
+D) Payday loan
+ANS: C
+TOPIC: Managing Credit
+WHY: A mortgage is a loan secured by real estate, so the lender can take the property if the borrower defaults. Credit cards and payday loans are unsecured forms of credit.
+---
+Q: What does APR stand for on a loan or credit card statement?
+A) Annual principal reserve
+B) Annual percentage rate
+C) Approved payment record
+D) Automatic payment rebate
+ANS: B
+TOPIC: Managing Credit
+WHY: APR is the annual percentage rate, which shows the yearly cost of borrowing. Comparing APRs helps borrowers see the true cost of different loans.
+---
+Q: Which of these is the best way to build a strong credit history?
+A) Opening many credit cards at the same time
+B) Carrying a large balance on each card every month
+C) Paying debts late but always in full
+D) Paying all bills on time and keeping debt low
+ANS: D
+TOPIC: Managing Credit
+WHY: Consistent on-time payments and low balances show lenders that a borrower is reliable. Carrying large balances raises interest costs and can hurt a credit score.
+---
+Q: A debit card differs from a credit card because a debit card:
+A) Withdraws money directly from the owner's checking account
+B) Lets the owner borrow money from the bank
+C) Charges no fees of any kind
+D) Builds credit history automatically
+ANS: A
+TOPIC: Managing Credit
+WHY: A debit card takes money directly from the cardholder's bank account. A credit card is a loan that must be repaid, and using it responsibly builds credit history.
+---
+Q: Health insurance that has a higher deductible usually has:
+A) No monthly premium
+B) A higher monthly premium
+C) A lower monthly premium
+D) Coverage for car accidents only
+ANS: C
+TOPIC: Managing Risk
+WHY: A higher deductible means the insured pays more out of pocket before coverage begins, so the monthly premium is usually lower. Lower deductibles usually come with higher premiums.
+---
+Q: Which of these is a good way to reduce the risk of identity theft?
+A) Sharing your Social Security number online
+B) Creating strong passwords and reviewing bank statements regularly
+C) Carrying every credit card every day
+D) Using the same password for every account
+ANS: B
+TOPIC: Managing Risk
+WHY: Strong passwords and regular statement reviews help a person spot fraud and protect personal data. Reusing passwords and sharing a Social Security number make identity theft easier.

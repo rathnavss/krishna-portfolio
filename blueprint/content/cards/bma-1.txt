@@ -1,0 +1,127 @@
+What is operations management? | The management of the processes that transform inputs such as materials, labor, and capital into goods and services. | Operations
+The formula for labor productivity is total output divided by what? | Total input, usually labor hours or number of employees. | Operations
+A team produces 240 units in 8 labor hours. What is productivity per labor hour? | 30 units per labor hour (240 divided by 8). | Operations
+What is the break-even point formula in units? | Fixed costs divided by the contribution margin per unit (selling price minus variable cost per unit). | Operations
+Fixed costs are $12,000, price is $30, and variable cost is $18 per unit. What is the break-even point in units? | 1,000 units ($12,000 divided by $12 contribution margin). | Operations
+What is contribution margin per unit? | Selling price per unit minus variable cost per unit. | Operations
+How do fixed costs behave as production volume changes? | They stay the same in total within a relevant range, but decrease per unit as volume rises. | Operations
+How do variable costs behave as production volume changes? | They change in total in direct proportion to volume but stay roughly constant per unit. | Operations
+What are economies of scale? | Cost advantages that come from producing a larger volume, which lowers the average cost per unit. | Operations
+What are diseconomies of scale? | Increases in average cost per unit that happen when a business grows too large and coordination becomes inefficient. | Operations
+What is division of labor? | Splitting a production process into separate tasks so each worker can specialize and become more efficient. | Operations
+What is specialization in production? | Having workers, teams, or machines focus on a narrow set of tasks they do well. | Operations
+What is mass production? | Making large quantities of standardized products using assembly lines and specialized equipment. | Operations
+What is custom manufacturing? | Producing one-of-a-kind items built to a specific customer's requirements, usually at a higher cost per unit. | Operations
+What is a job shop? | A production setting that handles small batches of varied, customized products using general-purpose equipment. | Operations
+What is continuous processing? | A production method that runs nonstop to make large volumes of a standardized product, such as paper or chemicals. | Operations
+What is just-in-time (JIT) inventory? | An inventory system that orders materials only as they are needed in production, which keeps inventory holding costs low. | Operations
+What is a major risk of just-in-time inventory? | A supply delay or disruption can stop production because there is little or no backup inventory. | Operations
+What is safety stock? | Extra inventory kept on hand to cover unexpected demand or supply delays. | Operations
+What is economic order quantity (EOQ)? | The order size that minimizes the combined cost of ordering and holding inventory. | Operations
+In ABC inventory analysis, which items get the closest control? | Class A items, which are the small share of items that account for the largest share of inventory value. | Operations
+What does the inventory turnover ratio measure? | How many times inventory is sold and replaced during a period, calculated as cost of goods sold divided by average inventory. | Operations
+Cost of goods sold is $600,000 and average inventory is $100,000. What is inventory turnover? | 6 times per year. | Operations
+What is lead time in purchasing? | The time between placing an order and receiving the goods. | Operations
+What is a reorder point? | The inventory level that triggers a new order, based on lead time and usage rate. | Operations
+Which three factors are most important when selecting a supplier? | Price, quality, and reliability of delivery. | Operations
+What is supply chain management? | Coordinating the flow of materials, information, and money from suppliers through production to the final customer. | Operations
+What is the purchasing function responsible for? | Buying the materials, equipment, and services a business needs at the right price, quality, and time. | Operations
+What is reverse logistics? | Managing the flow of returned, repaired, or recycled goods back from customers through the supply chain. | Operations
+What is capacity planning? | Deciding how much production capability a business needs to meet expected demand. | Operations
+What is a bottleneck? | The step in a process with the lowest capacity, which limits the output of the whole process. | Operations
+What is throughput? | The amount of product or service a process completes in a given period. | Operations
+What is lean production? | A production approach focused on reducing waste and adding value from the customer's point of view. | Operations
+What is kaizen? | A Japanese practice of continuous, small improvements made by everyone in the organization. | Operations
+What is a kanban system? | A visual signal system, often using cards, that tells an upstream step when to produce more parts. | Operations
+What is Six Sigma? | A data-driven quality method that aims to reduce defects to about 3.4 per million opportunities. | Operations
+What is total quality management (TQM)? | A company-wide commitment to quality in which every employee and process focuses on meeting customer needs. | Operations
+What does ISO 9000 certify? | That a company's quality management system meets internationally recognized standards. | Operations
+What is benchmarking? | Comparing a company's processes and performance with the best practices of leading competitors or other organizations. | Operations
+What is a Gantt chart used for? | Scheduling tasks over time by showing each task as a bar with start dates, durations, and overlaps. | Operations
+What is a PERT chart? | A network diagram that shows task dependencies and helps find the critical path of a project. | Operations
+What is the critical path in a project? | The longest sequence of dependent tasks, which sets the shortest possible time to finish the project. | Operations
+What is a flowchart? | A diagram that uses symbols to show the steps and decisions in a process. | Operations
+What is production scheduling? | Planning when and in what order work will be done to meet delivery dates efficiently. | Operations
+What is a bill of materials? | A list of all the parts, materials, and quantities needed to manufacture a product. | Operations
+How does quality control differ from quality assurance? | Quality control finds defects after production through inspection, while quality assurance builds quality into the process to prevent defects. | Operations
+What is inspection in quality management? | Checking products against standards to separate acceptable items from defective ones. | Operations
+What is the difference between scrap and rework? | Scrap is defective product that is thrown away, while rework is defective product that is repaired to meet standards. | Operations
+In lean production, what is muda? | Waste, meaning any activity that uses resources without adding value for the customer. | Operations
+Why do companies cross-train employees? | So workers can cover for each other, reduce delays, and add flexibility when demand or staffing changes. | Operations
+What is a process layout? | A facility arrangement that groups similar equipment or functions together, suited to varied or custom products. | Operations
+What is a product layout? | A facility arrangement that puts equipment and workstations in the order of the production steps for one product. | Operations
+What is a cellular layout? | A facility arrangement that groups a small team and the machines it needs into a cell that completes a family of products. | Operations
+How do service operations differ from manufacturing operations? | Services are intangible and often produced and consumed at the same time, so they cannot be stored as inventory. | Operations
+What does perishability mean for services? | Service capacity, such as empty hotel rooms or unsold seats, cannot be saved for later and is lost if unused. | Operations
+What is inventory shrinkage? | The loss of inventory due to theft, damage, or record errors, shown as the gap between recorded and actual stock. | Operations
+What is a stockout? | A situation in which demand cannot be met because the item is out of stock, which can cost sales and customer trust. | Operations
+What is cycle counting? | Counting a small portion of inventory on a regular rotating schedule instead of counting everything at once. | Operations
+What is a perpetual inventory system? | A system that continuously updates inventory records each time goods are bought or sold. | Operations
+What is a physical inventory count? | Actually counting all goods on hand to verify the accuracy of inventory records. | Operations
+What does an enterprise resource planning (ERP) system do? | It integrates data and processes across departments, such as finance, inventory, and HR, into one shared system. | Operations
+What does material requirements planning (MRP) determine? | What materials and components are needed, in what quantities, and when, based on the production schedule. | Operations
+What is automation? | Using machines and control systems to perform work that people used to do, which raises speed and consistency. | Operations
+What is a benefit of using robots in production? | Robots can do repetitive or dangerous tasks with consistent quality and can run for long hours. | Operations
+What is a time study? | Observing and measuring how long a worker takes to complete a task to set a time standard. | Operations
+What is work measurement? | Analyzing tasks to set standards for how long they should take and how work can be improved. | Operations
+What is ergonomics? | Designing tools, equipment, and workplaces to fit the human body and reduce strain and injury. | Operations
+What is idle time? | Time when workers or machines are available but not producing because of delays, breakdowns, or lack of work. | Operations
+How does efficiency differ from effectiveness? | Efficiency is doing things right with minimal resources, while effectiveness is doing the right things to reach a goal. | Operations
+What is capacity utilization? | The percentage of a business's available capacity that is actually being used, calculated as actual output divided by maximum output. | Operations
+A plant can make 1,000 units but makes 800. What is capacity utilization? | 80% (800 divided by 1,000). | Operations
+What is cycle time? | The time it takes to complete one unit of work from start to finish in a process. | Operations
+What is batch production? | Making a set quantity of one product in a run before switching equipment to make another product. | Operations
+What is a make-or-buy decision? | Choosing whether to produce a part or service in-house or purchase it from an outside supplier. | Operations
+What is outsourcing? | Contracting work to an outside company, often to cut costs or gain specialized skills. | Operations
+What is offshoring? | Moving operations to another country, usually to lower labor or operating costs. | Operations
+What is takt time? | The pace of production needed to match customer demand, calculated as available production time divided by customer demand. | Operations
+What is strategic management? | The process of setting long-term direction and making decisions that help an organization reach its goals. | Strategic Management
+What is a mission statement? | A statement of the organization's purpose and reason for existing, focused on what it does and for whom. | Strategic Management
+What is a vision statement? | A statement describing where the organization wants to be in the future. | Strategic Management
+What is a SWOT analysis? | A tool that examines internal strengths and weaknesses and external opportunities and threats. | Strategic Management
+In SWOT, which factors are internal? | Strengths and weaknesses, because they are within the organization's control. | Strategic Management
+In SWOT, which factors are external? | Opportunities and threats, because they come from the outside environment. | Strategic Management
+What is a SMART goal? | A goal that is specific, measurable, achievable, relevant, and time-bound. | Strategic Management
+What is the first step in the strategic planning process? | Defining the mission, vision, and goals of the organization. | Strategic Management
+What is a corporate-level strategy? | The overall plan for which businesses or markets the whole company will compete in. | Strategic Management
+What is a business-level strategy? | The plan for how one business unit will compete in its specific market, such as by low cost or differentiation. | Strategic Management
+What is cost leadership strategy? | Competing by being the lowest-cost producer so the company can offer lower prices or earn higher margins. | Strategic Management
+What is differentiation strategy? | Competing by offering unique features, quality, or service that customers value and will pay more for. | Strategic Management
+What is a niche (focus) strategy? | Serving a small, specific market segment better than larger competitors can. | Strategic Management
+What is a functional-level strategy? | The plan for how a single department, such as marketing or finance, supports the overall strategy. | Strategic Management
+What is a market penetration strategy? | Trying to grow by selling more of the current product to current customers or markets. | Strategic Management
+What is market development? | Growing by selling current products in new markets or geographic areas. | Strategic Management
+What is product development? | Growing by creating new or improved products for current markets. | Strategic Management
+What is diversification in growth strategy? | Growing by entering new markets with new products, either related or unrelated to current business. | Strategic Management
+What is a joint venture? | A partnership in which two or more businesses share ownership of a new project or company. | Strategic Management
+What is a merger? | The combination of two companies into one new company. | Strategic Management
+What is an acquisition? | When one company buys another company. | Strategic Management
+What is an organizational structure? | The way a company divides work and arranges authority, roles, and reporting relationships. | Strategic Management
+What is a functional organizational structure? | Grouping employees by department function, such as marketing, finance, and operations. | Strategic Management
+What is a divisional organizational structure? | Grouping the company by product, region, or customer type, each with its own set of functions. | Strategic Management
+What is a matrix organizational structure? | A structure in which employees report to both a functional manager and a project or product manager. | Strategic Management
+What is a flat organizational structure? | One with few layers of management and a wide span of control, which gives employees more responsibility. | Strategic Management
+What is span of control? | The number of employees who report directly to one manager. | Strategic Management
+What is centralization? | Concentrating decision-making authority at the top levels of an organization. | Strategic Management
+What is decentralization? | Giving decision-making authority to lower levels and frontline managers. | Strategic Management
+What is a core competency? | A special skill or capability that a company performs better than competitors and that adds value for customers. | Strategic Management
+What is competitive advantage? | A factor that lets a company outperform competitors, such as lower costs, better quality, or strong brand loyalty. | Strategic Management
+What is a contingency plan? | A backup plan that describes what the organization will do if an unexpected event occurs. | Strategic Management
+What is an exit barrier in strategic planning? | A cost or other factor that makes it hard for a company to leave an industry, such as specialized equipment or long leases. | Strategic Management
+What is knowledge management? | Capturing, organizing, sharing, and using the knowledge and expertise of an organization so it creates value. | Knowledge Management
+What is tacit knowledge? | Knowledge that people hold in their heads from experience, such as skills and judgment, and that is hard to write down. | Knowledge Management
+What is explicit knowledge? | Knowledge that is written down or stored in documents, databases, or manuals so it can be shared easily. | Knowledge Management
+What is a knowledge management system? | A technology system that stores and shares an organization's information, documents, and expertise. | Knowledge Management
+What is a community of practice? | A group of people who share a common interest or job and regularly exchange knowledge and best practices. | Knowledge Management
+Why is knowledge management important when employees leave? | It keeps critical expertise and history in the company instead of losing it when a person leaves. | Knowledge Management
+What is a best-practice database? | A shared collection of proven methods and lessons that employees can reuse to avoid repeating mistakes. | Knowledge Management
+What is a lessons-learned document? | A record made after a project that says what worked, what failed, and what should be done differently next time. | Knowledge Management
+What is a knowledge audit? | A review that identifies what knowledge an organization has, where it is, and what gaps exist. | Knowledge Management
+What is succession planning? | Identifying and developing employees to replace key leaders or specialists when they leave. | Knowledge Management
+What is the difference between data, information, and knowledge? | Data are raw facts, information is organized and meaningful data, and knowledge is understanding gained from applying information. | Knowledge Management
+What is a wiki in a business setting? | A shared website that employees can edit together to build and update organizational knowledge. | Knowledge Management
+What is storytelling as a knowledge-sharing tool? | Passing on lessons and culture through narratives that make experience easier to remember and share. | Knowledge Management
+What is mentoring? | A relationship in which an experienced employee guides and shares knowledge with a less experienced colleague. | Knowledge Management
+What is a skills inventory? | A database of employees' skills, qualifications, and experience used for staffing and development decisions. | Knowledge Management
+What is a center of excellence? | A team or unit that holds specialized expertise and shares its methods and best practices across the organization. | Knowledge Management
+Why do organizations create after-action reviews? | To review a completed project quickly and capture improvements while the details are fresh. | Knowledge Management

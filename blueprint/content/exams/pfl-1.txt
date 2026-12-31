@@ -1,0 +1,179 @@
+Q: Which of these is considered unearned income?
+A) Hourly wages from a part-time job
+B) Interest earned on a savings account
+C) A yearly salary
+D) Tips received at a restaurant
+ANS: B
+TOPIC: Earning Income
+WHY: Unearned income comes from investments and assets, such as interest, dividends, and rent, rather than from working. Wages, salary, and tips are earned income from a job.
+---
+Q: Which tax is a payroll tax that funds retirement and disability benefits for workers?
+A) Property tax
+B) Sales tax
+C) Excise tax
+D) FICA (Social Security and Medicare)
+ANS: D
+TOPIC: Earning Income
+WHY: FICA is withheld from paychecks to fund Social Security and Medicare. Sales tax and excise tax are charged on purchases.
+---
+Q: A worker earns a salary of $48,000 per year. What is her gross monthly pay?
+A) $4,000
+B) $3,200
+C) $4,800
+D) $5,760
+ANS: A
+TOPIC: Earning Income
+WHY: Divide the annual salary by 12 months: $48,000 divided by 12 equals $4,000 per month. Dividing by 10 gives $4,800, which is the wrong number of months.
+---
+Q: Which factor usually has the greatest effect on a worker's lifetime income?
+A) The color of her car
+B) The number of friends she has
+C) Her education, skills, and experience
+D) The daily weather
+ANS: C
+TOPIC: Earning Income
+WHY: Education, skills, and work experience raise a worker's productivity and pay over time. Personal possessions and weather do not determine earning power.
+---
+Q: Gross pay minus deductions is called:
+A) Net worth
+B) Net pay
+C) Taxable income
+D) Gross income
+ANS: B
+TOPIC: Earning Income
+WHY: Net pay, or take-home pay, is the amount an employee actually receives after taxes and other deductions. Gross pay is the total earned before deductions.
+---
+Q: A spending plan that lists income and planned expenses is called a:
+A) Stock portfolio
+B) Credit report
+C) Tax return
+D) Budget
+ANS: D
+TOPIC: Spending
+WHY: A budget is a plan for how income will be spent, saved, and shared. A credit report summarizes borrowing history, not a spending plan.
+---
+Q: Which of these is a fixed expense for most families?
+A) Monthly rent
+B) Grocery bills
+C) Movie tickets and snacks
+D) Gasoline for the car
+ANS: A
+TOPIC: Spending
+WHY: Rent is the same amount each month, so it is a fixed expense. Groceries, entertainment, and gasoline change from month to month, so they are variable expenses.
+---
+Q: Before making a large purchase, a wise consumer should:
+A) Use the credit card with the highest interest rate
+B) Skip reading the contract
+C) Compare prices, quality, and total cost
+D) Ignore the return policy
+ANS: C
+TOPIC: Spending
+WHY: Comparing price, quality, and the full cost helps a consumer get the best value and avoid surprises. Ignoring contracts and return policies can lead to costly problems.
+---
+Q: Which of these is the safest place to keep money needed for an emergency?
+A) Individual stocks
+B) An FDIC-insured savings account
+C) Collectible trading cards
+D) A friend's new business
+ANS: B
+TOPIC: Saving
+WHY: FDIC-insured savings accounts protect deposits up to the insurance limit and allow quick withdrawals. Stocks and collectibles can lose value quickly and are not suitable for emergency funds.
+---
+Q: Jamie deposits $500 in an account that earns 4% simple annual interest. How much interest does she earn after 2 years?
+A) $20
+B) $4
+C) $80
+D) $40
+ANS: D
+TOPIC: Saving
+WHY: Simple interest equals principal times rate times time: $500 x 0.04 x 2 equals $40. Using only one year gives $20, which is too low.
+---
+Q: Which type of account usually requires a fixed term and pays a higher interest rate than a basic savings account?
+A) A certificate of deposit (CD)
+B) A checking account
+C) A money order
+D) A debit card
+ANS: A
+TOPIC: Saving
+WHY: A CD requires the money to stay on deposit for a set term, so the bank pays a higher rate. A checking account pays little or no interest and lets you withdraw at any time.
+---
+Q: Which statement best describes a mutual fund?
+A) A type of government savings bond
+B) A loan made to a single company
+C) A pool of money from many investors that buys a diversified group of securities
+D) A tax charged on investment income
+ANS: C
+TOPIC: Investing
+WHY: A mutual fund combines money from many investors to buy a diversified portfolio of stocks, bonds, or other securities. It is not a loan to one company or a tax.
+---
+Q: A person who owns common stock in a corporation is:
+A) Guaranteed a set dividend each year
+B) Guaranteed to get her money back
+C) A lender to the corporation
+D) A part-owner of the corporation
+ANS: D
+TOPIC: Investing
+WHY: Common stockholders own a share of the company and may receive dividends, but dividends are not guaranteed. Lenders, such as bondholders, are owed repayment; owners are not.
+---
+Q: The rule of 72 estimates how long it takes money to double. At a 6% annual return, about how many years will it take?
+A) 6
+B) 12
+C) 18
+D) 24
+ANS: B
+TOPIC: Investing
+WHY: Divide 72 by the annual return: 72 divided by 6 equals 12 years. Dividing the rate by 72 or multiplying gives the wrong estimate.
+---
+Q: Which of these investments is generally considered to have the highest risk?
+A) Individual stocks
+B) U.S. savings bonds
+C) Certificates of deposit
+D) Insured money market accounts
+ANS: A
+TOPIC: Investing
+WHY: Individual stocks can rise or fall sharply in value, so they carry more risk than insured or government-backed options. CDs and savings bonds are low-risk because their returns are stable and protected.
+---
+Q: A credit score is mainly used to measure:
+A) A person's yearly income
+B) The amount of money a person has saved
+C) The risk that a borrower will repay debt as agreed
+D) The amount of taxes a person owes
+ANS: C
+TOPIC: Managing Credit
+WHY: Lenders use credit scores to predict how likely a borrower is to repay money. A credit score does not measure income, savings, or taxes directly.
+---
+Q: Paying only the minimum payment on a credit card each month usually means:
+A) Paying more interest and taking longer to pay off the balance
+B) Paying no interest at all
+C) Increasing your credit limit automatically
+D) Having the remaining debt forgiven
+ANS: A
+TOPIC: Managing Credit
+WHY: Minimum payments are mostly interest, so the balance shrinks slowly and total interest grows. Paying more than the minimum reduces interest and pays off the debt faster.
+---
+Q: Which action is most likely to lower a person's credit score?
+A) Paying bills on time
+B) Keeping credit card balances low
+C) Having a long credit history
+D) Missing a credit card payment
+ANS: D
+TOPIC: Managing Credit
+WHY: Payment history is the largest factor in credit scores, so a missed payment hurts the score. Paying on time, keeping balances low, and a long history all help.
+---
+Q: Which type of insurance protects a renter's personal belongings from fire or theft?
+A) Auto insurance
+B) Renters insurance
+C) Health insurance
+D) Life insurance
+ANS: B
+TOPIC: Managing Risk
+WHY: Renters insurance covers a tenant's personal property and personal liability. Auto insurance covers vehicles, and health insurance pays medical costs.
+---
+Q: What is the main purpose of disability insurance?
+A) To pay for car repairs after an accident
+B) To pay for a home purchase
+C) To replace part of a worker's income if he cannot work because of illness or injury
+D) To pay for vacation travel
+ANS: C
+TOPIC: Managing Risk
+WHY: Disability insurance replaces a portion of income when a worker is unable to work due to illness or injury. It does not pay for repairs, homes, or vacations.

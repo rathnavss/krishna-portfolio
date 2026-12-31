@@ -1,0 +1,135 @@
+What is a central bank? | A national institution that manages a country's money supply and banking system | Financial Institutions
+What is the deposit multiplier effect? | Banks lend most of each deposit, and those loans become new deposits, expanding the money supply | Financial Institutions
+What is a bank reserve? | The share of deposits a bank keeps on hand or at the central bank instead of lending | Financial Institutions
+What is the Federal Open Market Committee (FOMC)? | The Federal Reserve body that sets the target federal funds rate through open market operations | Financial Institutions
+What are the three main tools of the Federal Reserve? | Open market operations, the discount rate and reserve requirements | Financial Institutions
+What is a commercial loan? | A loan to a business, such as a working capital loan or equipment loan | Financial Institutions
+What is a thrift institution? | A financial institution, such as a savings and loan, that mainly takes savings deposits and makes mortgages | Financial Institutions
+What is a broker-dealer? | A firm that trades securities for customers and sometimes for its own account | Financial Institutions
+How does ownership differ between a bank and a credit union? | A bank is owned by shareholders; a credit union is owned by its members | Financial Institutions
+What is a hedge fund? | A private investment fund for wealthy investors that often uses higher-risk strategies | Financial Institutions
+What is a pension fund? | A pool of money set aside and invested to pay retirement benefits to workers | Financial Institutions
+What is an insurance company's main business model? | Collecting premiums from many policyholders and paying claims from the pooled funds | Financial Institutions
+What is shadow banking? | Lending and credit services provided by nonbank firms outside regular bank supervision | Financial Institutions
+What does the Office of the Comptroller of the Currency (OCC) do? | It charters and supervises national banks in the United States | Financial Institutions
+What is the Consumer Financial Protection Bureau (CFPB)? | A U.S. agency that protects consumers in markets such as loans, credit cards and mortgages | Financial Institutions
+What is economics? | The study of how people and businesses use scarce resources to meet wants and needs | Economics
+What is scarcity? | The condition in which resources are limited but wants are unlimited | Economics
+What is a trade-off? | Giving up one benefit to gain another when making a choice | Economics
+What is the law of demand? | As price rises, quantity demanded falls, all else equal | Economics
+What is the law of supply? | As price rises, quantity supplied rises, all else equal | Economics
+What is equilibrium price? | The price at which quantity demanded equals quantity supplied | Economics
+What is a surplus? | When quantity supplied is greater than quantity demanded at a given price | Economics
+What is a shortage? | When quantity demanded is greater than quantity supplied at a given price | Economics
+What is elasticity of demand? | A measure of how much quantity demanded responds to a change in price | Economics
+A product with many substitutes tends to have what kind of demand? | Elastic demand | Economics
+What is a normal good? | A good whose demand rises when consumer income rises | Economics
+What is an inferior good? | A good whose demand falls when consumer income rises | Economics
+What is GDP? | Gross Domestic Product, the total value of final goods and services produced in a country in a period | Economics
+What is inflation? | A sustained rise in the general price level that reduces purchasing power | Economics
+What is deflation? | A sustained fall in the general price level | Economics
+What is the consumer price index (CPI)? | A measure that tracks price changes for a fixed basket of consumer goods and services | Economics
+What is fiscal policy? | The government's use of taxes and spending to influence the economy | Economics
+What is monetary policy? | Central bank actions on the money supply and interest rates to influence the economy | Economics
+What is a business cycle? | The recurring pattern of expansion, peak, contraction and trough in an economy | Economics
+What is a recession? | A significant decline in economic activity lasting more than a few months | Economics
+What is a depression? | A severe, prolonged recession with very high unemployment and falling output | Economics
+How is the unemployment rate calculated? | The percentage of the labor force that is jobless and actively looking for work | Economics
+What is structural unemployment? | Joblessness caused by a mismatch between workers' skills and the jobs available | Economics
+What is frictional unemployment? | Short-term joblessness while workers move between jobs or enter the workforce | Economics
+What is cyclical unemployment? | Joblessness caused by a downturn in the business cycle | Economics
+What is productivity? | Output produced per unit of input, such as output per worker hour | Economics
+What are the four factors of production? | Land, labor, capital and entrepreneurship | Economics
+What is a market economy? | An economy in which prices and private decisions, not government, direct most resources | Economics
+What is a command economy? | An economy in which the government decides what is produced and sets prices | Economics
+What is protectionism? | Using tariffs or quotas to shield domestic industries from foreign competition | Economics
+What is a resume? | A one-page summary of a person's skills, education and experience for job applications | Professional Development
+What is a cover letter? | A letter sent with a resume that explains why the applicant fits a specific job | Professional Development
+What is an elevator pitch? | A short, persuasive summary of who you are and what you offer, told in about 30 seconds | Professional Development
+What is the STAR method for interviews? | Answering by describing the Situation, Task, Action and Result | Professional Development
+What is a hard skill? | A teachable, measurable ability such as accounting software or data analysis | Professional Development
+What is a soft skill? | A personal quality such as teamwork, communication or time management | Professional Development
+What is networking? | Building professional relationships that can lead to career advice and opportunities | Professional Development
+What is an internship? | A short-term work experience that lets a student learn on the job | Professional Development
+What should you do right after a job interview? | Send a brief thank-you note within 24 hours | Professional Development
+What is a career portfolio? | A collection of work samples and achievements that shows a person's skills | Professional Development
+What is a job description? | A document listing the duties, requirements and working conditions of a job | Professional Development
+What is a performance review? | A scheduled meeting where a manager and employee discuss the employee's work and goals | Professional Development
+What is continuing education? | Learning after high school or college to keep skills current, such as certifications or workshops | Professional Development
+What is professional etiquette? | Courteous, expected workplace behavior such as punctuality and respecting others | Professional Development
+What is a mentor? | An experienced person who gives advice and guidance to someone with less experience | Professional Development
+Why should you research a company before an interview? | To ask smart questions and explain how your skills fit the company's needs | Professional Development
+What is a career pathway? | A sequence of related courses and jobs that lead toward a career goal | Professional Development
+What is a transferable skill? | A skill useful in many jobs, such as writing, problem solving or customer service | Professional Development
+What does SMART stand for in goal setting? | Specific, Measurable, Achievable, Relevant and Time-bound | Professional Development
+What should a professional online profile include? | A clear headline, relevant experience, skills and a professional photo | Professional Development
+What is a letter of resignation? | A formal letter stating that an employee is leaving a job and when | Professional Development
+What is a job application? | A form an applicant completes with personal, education and work history information | Professional Development
+What is a career fair? | An event where employers meet students to share job and internship openings | Professional Development
+What is a reference? | A person who can speak about an applicant's skills, character and work ethic | Professional Development
+What is lifelong learning? | Continuously updating knowledge and skills throughout a career | Professional Development
+What is risk management? | Identifying risks and choosing ways to reduce, transfer, avoid or accept them | Risk Management
+What are the four main ways to handle a business risk? | Avoid it, reduce it, transfer it through insurance, or accept it | Risk Management
+What is pure risk? | A risk that involves only the chance of loss with no chance of gain, such as fire | Risk Management
+What is speculative risk? | A risk that may bring either a gain or a loss, such as investing in a new product | Risk Management
+What is insurable risk? | A risk that is measurable, unexpected and not catastrophic for the insurer, so it can be insured | Risk Management
+What is risk transfer? | Shifting the cost of a possible loss to another party, usually through insurance | Risk Management
+What is risk avoidance? | Not doing the activity that creates the risk at all | Risk Management
+What is risk reduction? | Taking steps to lower the chance or size of a loss, such as installing sprinklers | Risk Management
+What is risk retention (self-insurance)? | Choosing to cover a loss with your own funds, often for small or predictable risks | Risk Management
+What is a deductible? | The amount a policyholder pays out of pocket before insurance covers a claim | Risk Management
+What is an insurance premium? | The amount paid, usually monthly or yearly, for an insurance policy | Risk Management
+What is an insurance claim? | A formal request for an insurer to pay for a covered loss | Risk Management
+What is liability? | Legal responsibility for harm or loss caused to another person or property | Risk Management
+What is a tort? | A civil wrong, such as negligence, that causes injury and leads to damages | Risk Management
+What is workers' compensation insurance? | Insurance that pays benefits to workers hurt on the job and covers employer liability | Risk Management
+What is business interruption insurance? | Coverage for lost income and extra costs when an event such as a fire halts operations | Risk Management
+What is product liability? | A company's legal responsibility for harm caused by a defective or unsafe product | Risk Management
+What is a business continuity plan? | A documented plan for keeping operations running or resuming quickly after a disruption | Risk Management
+What is a risk assessment? | Identifying potential hazards and rating how likely and how serious each one is | Risk Management
+What is enterprise risk management (ERM)? | A company-wide approach to identifying and managing all major risks together | Risk Management
+What is a surety bond? | A three-party guarantee that a contractor or other party will fulfill an obligation | Risk Management
+What is a fidelity bond? | Insurance that protects a business from financial loss caused by employee dishonesty | Risk Management
+What is a warranty? | A seller's promise that a product will meet stated standards and be repaired or replaced if not | Risk Management
+What is risk tolerance? | The amount of uncertainty a person or business is willing to accept | Risk Management
+Why do businesses use more than one supplier? | To reduce the risk that one supplier's failure will stop their own operations | Risk Management
+What is a contract? | A legally enforceable agreement between two or more parties | Business Law
+What are the elements of a valid contract? | Offer, acceptance, consideration, capacity and legality | Business Law
+What is consideration in a contract? | Something of value each party gives in exchange for the other's promise | Business Law
+What is a breach of contract? | Failing to do what a contract requires without a legal excuse | Business Law
+What is a remedy for breach of contract? | A court-ordered fix, such as damages, specific performance or cancellation | Business Law
+What is a statute of limitations? | A law that sets a deadline for filing a lawsuit after an event | Business Law
+What is negligence? | Failure to use reasonable care that causes harm to another party | Business Law
+What is intellectual property? | Creations of the mind, such as inventions, designs and brands, protected by law | Business Law
+What does a copyright protect? | Original works of authorship such as books, music, art and software | Business Law
+What does a patent protect? | A new invention or process, for a limited period of years | Business Law
+What is a trademark? | A word, symbol or design that identifies and distinguishes a company's brand | Business Law
+What is a trade secret? | Confidential business information, like a recipe or formula, that gives a competitive edge | Business Law
+What is the Fair Labor Standards Act (FLSA)? | The U.S. law that sets minimum wage, overtime rules and limits on child labor | Business Law
+What is Title VII of the Civil Rights Act of 1964? | A law that bans employment discrimination based on race, color, religion, sex or national origin | Business Law
+What is the Americans with Disabilities Act (ADA)? | A law requiring reasonable accommodation and access for people with disabilities | Business Law
+What does the FTC do? | The Federal Trade Commission enforces laws against unfair or deceptive business practices | Business Law
+What is the Equal Employment Opportunity Commission (EEOC)? | The agency that enforces federal laws against workplace discrimination | Business Law
+What does the Bankruptcy Code provide? | A legal process that helps overwhelmed debtors repay creditors or get debt relief | Business Law
+What is an LLC? | A limited liability company, whose owners are not personally liable for company debts | Business Law
+What is a non-disclosure agreement (NDA)? | A contract that bars parties from sharing confidential information | Business Law
+What is active listening? | Fully focusing on a speaker and reflecting back to confirm understanding | Communications
+What is nonverbal communication? | Conveying meaning through body language, facial expressions, tone and posture | Communications
+What is the feedback loop in communication? | The receiver's response that tells the sender the message was understood | Communications
+What are the parts of the communication process? | Sender, message, channel, receiver and feedback | Communications
+What is a barrier to communication? | Anything that distorts or blocks a message, such as noise, jargon or bias | Communications
+What is a memorandum (memo)? | A short internal message used to inform staff or announce decisions | Communications
+What is block format in a business letter? | All lines aligned to the left margin with no indentations | Communications
+What is a press release? | A short written statement that gives news to media outlets | Communications
+What is an executive summary? | A brief opening section that states the main points of a longer report | Communications
+What is netiquette? | Accepted rules of polite and professional behavior in online communication | Communications
+What is public speaking? | Delivering a planned message to an audience to inform or persuade | Communications
+What is an agenda for a meeting? | A written list of topics and times that guides the meeting | Communications
+What are minutes of a meeting? | The official written record of what was discussed and decided | Communications
+What is paraphrasing? | Restating another person's idea in your own words to show understanding | Communications
+What is a communication channel? | The medium used to send a message, such as email, phone or face-to-face talk | Communications
+What is the target audience in a presentation? | The specific group a speaker designs the message to reach | Communications
+What is an open-ended question? | A question that requires more than a yes or no answer | Communications
+Why should a business message be concise? | Busy readers are more likely to read and act on short, clear messages | Communications
+What is persuasion? | Communicating in a way that influences beliefs or actions | Communications
+What makes a professional voicemail greeting? | A short message that states the person's name, department and a request to leave details | Communications

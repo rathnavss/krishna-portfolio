@@ -1,0 +1,115 @@
+What is the difference between gross income and net income? | Gross income is total pay before deductions; net income (take-home pay) is the amount received after taxes and other deductions. | Earning Income
+What is human capital? | The skills, knowledge, education and experience a person has that raise their value in the labor market. | Earning Income
+What does "median income" mean? | The midpoint of incomes when all are ranked; half of workers earn more and half earn less. | Earning Income
+Why can median income be a better measure than mean income? | A few very high earners pull the mean upward, so the median better shows what a typical worker earns. | Earning Income
+What is a W-4 form used for? | An employee fills it out so the employer knows how much federal income tax to withhold from each paycheck. | Earning Income
+What is a W-2 form? | A yearly statement from an employer showing an employee's wages and taxes withheld; it is used to file a tax return. | Earning Income
+What is Form 1099-NEC? | A tax form that reports nonemployee compensation of $600 or more paid to an independent contractor. | Earning Income
+What does FICA stand for, and what does it fund? | Federal Insurance Contributions Act; it funds Social Security and Medicare through payroll taxes. | Earning Income
+What percentage of wages is withheld for Social Security, and up to what limit? | 6.2% of wages up to the annual Social Security wage base set by law. | Earning Income
+What percentage of wages is withheld for Medicare? | 1.45% of wages, with no wage limit. | Earning Income
+An employee earns $18 per hour and works 32 hours. What is the gross pay? | $576 | Earning Income
+How is overtime pay usually calculated for hourly workers? | Hours over 40 in a workweek are paid at 1.5 times the regular rate under the federal FLSA. | Earning Income
+An employee earns $16 per hour and works 44 hours in a week. What is the gross pay? | 40 hours at $16 ($640) plus 4 hours at $24 ($96) equals $736. | Earning Income
+What is the federal minimum wage, and can a state set a higher one? | The federal minimum wage is $7.25 per hour; states and some cities may set higher minimums. | Earning Income
+Are tips counted as taxable income? | Yes. Tips are taxable income and employees must report them to their employer. | Earning Income
+What is a progressive tax? | A tax that takes a larger percentage of income from higher-income earners, using rising tax brackets. | Earning Income
+What is a marginal tax rate? | The tax rate applied to the next dollar of income, or the rate on the highest bracket a person's income reaches. | Earning Income
+What is an average (effective) tax rate? | Total tax paid divided by total taxable income. | Earning Income
+A simplified tax system taxes 10% on the first $12,000 and 12% on income above $12,000. What is the tax on $20,000? | $1,200 plus 12% of $8,000 ($960) equals $2,160. | Earning Income
+In the same simplified system (10% on the first $12,000, 12% above), what is the marginal rate of someone earning $20,000? | 12% | Earning Income
+In that simplified system, what is the average tax rate on $20,000 of taxable income? | $2,160 divided by $20,000 equals 10.8%. | Earning Income
+What is the standard deduction? | A fixed dollar amount that reduces taxable income; most filers claim it instead of itemizing deductions. | Earning Income
+How does a tax deduction differ from a tax credit? | A deduction reduces taxable income; a credit reduces the tax owed dollar for dollar. | Earning Income
+Why is a $100 refundable tax credit worth more than a $100 deduction for someone in the 12% bracket? | The credit lowers tax owed by $100; the deduction lowers tax owed by only $12 (12% of $100). | Earning Income
+What is a refundable tax credit? | A credit that can reduce tax owed below zero and result in a refund, even for someone who paid little or no tax. | Earning Income
+What is the Earned Income Tax Credit (EITC)? | A refundable tax credit for low- and moderate-income workers that rewards and supplements earned income. | Earning Income
+What is a tax filing status, and name three common ones. | A category that sets tax rates and deductions; common ones are single, married filing jointly and head of household. | Earning Income
+Who is a dependent on a tax return? | A person, such as a qualifying child, whom another taxpayer financially supports and may claim for tax benefits. | Earning Income
+What form do most individual taxpayers use to file federal income tax? | Form 1040 | Earning Income
+What is the usual deadline to file a federal individual tax return? | April 15 of the following year, unless it falls on a weekend or holiday. | Earning Income
+What happens if too little tax is withheld during the year? | The taxpayer owes additional tax when filing and may owe a penalty for underpayment. | Earning Income
+What happens if too much tax is withheld during the year? | The taxpayer receives a refund of the overpaid amount. | Earning Income
+Is a tax refund "free money"? | No. It is a return of tax the taxpayer overpaid during the year through withholding. | Earning Income
+How does a traditional 401(k) contribution affect current taxable income? | Contributions are made with pre-tax dollars, so they lower taxable income now; withdrawals are taxed in retirement. | Earning Income
+How does a Roth 401(k) or Roth IRA differ for taxes? | Contributions are made with after-tax dollars, and qualified withdrawals in retirement are tax-free. | Earning Income
+What is a salary? | A fixed amount of pay per year, usually paid in regular installments regardless of exact hours worked. | Earning Income
+What is a commission? | Pay based on a percentage of sales an employee makes, often added to a base salary. | Earning Income
+What is piece-rate pay? | Pay based on the number of units produced or tasks completed rather than hours worked. | Earning Income
+What is a bonus? | Extra pay given for performance, results or company profits, beyond regular wages. | Earning Income
+An employee earns $20 per hour and works 40 hours per week for 50 weeks. What is the annual gross pay? | 40 x $20 x 50 equals $40,000. | Earning Income
+If an employee is paid biweekly, how many paychecks do they get in a year? | 26 | Earning Income
+If an employee is paid semimonthly, how many paychecks do they get in a year? | 24 | Earning Income
+What is direct deposit? | An employer sends wages electronically straight into an employee's bank account. | Earning Income
+Name three common deductions from a paycheck. | Federal (and state) income tax withholding, FICA taxes (Social Security and Medicare) and benefit premiums such as health insurance. | Earning Income
+What is total compensation? | The full value of a job: wages plus benefits such as insurance, paid time off and retirement matching. | Earning Income
+Why should a job offer compare total compensation, not just salary? | A lower salary with strong benefits and a retirement match can be worth more than a higher salary with few benefits. | Earning Income
+What is net pay if gross pay is $1,200 and deductions are $300? | Net pay is $1,200 minus $300, or $900. | Earning Income
+What are self-employment taxes used for? | To pay both the employee and employer shares of Social Security and Medicare, 15.3% of net self-employment earnings (up to the Social Security limit). | Earning Income
+How does a gig worker's tax situation differ from an employee's? | Gig workers are independent contractors; they receive 1099 forms, pay their own taxes and get no employer withholding or benefits. | Earning Income
+Which tax schedule does a self-employed person use to figure self-employment tax? | Schedule SE | Earning Income
+What is the difference between tax avoidance and tax evasion? | Tax avoidance is legal use of rules to reduce taxes; tax evasion is illegal hiding or misreporting of income. | Earning Income
+What is an IRS audit? | An examination of a taxpayer's records to check that income and deductions were reported correctly. | Earning Income
+What is the labor force participation rate? | The percentage of the civilian noninstitutional population age 16 and older that is working or actively looking for work. | Earning Income
+How is the unemployment rate calculated? | Unemployed people actively looking for work divided by the total labor force, times 100. | Earning Income
+What is frictional unemployment? | Short-term unemployment from people between jobs or entering the workforce. | Earning Income
+What is structural unemployment? | Unemployment caused by a mismatch between workers' skills or locations and the jobs available. | Earning Income
+What is cyclical unemployment? | Unemployment that rises during economic downturns when demand for goods and services falls. | Earning Income
+What is inflation? | A general rise in the price level over time, which reduces the purchasing power of money. | Earning Income
+If prices rise 3% in a year, what happens to the purchasing power of $1,000 held in cash? | It falls to about $971 worth of goods (a 3% loss of buying power). | Earning Income
+If a worker gets a 2% raise while inflation is 4%, what happens to real wages? | Real wages fall by about 2%; the raise does not keep up with rising prices. | Earning Income
+What is the difference between nominal wage and real wage? | Nominal wage is pay in current dollars; real wage is pay adjusted for inflation. | Earning Income
+What does the Consumer Price Index (CPI) measure? | The average change over time in the prices paid by urban consumers for a market basket of goods and services. | Earning Income
+Why is the demand for labor called a derived demand? | Employers hire workers only to produce goods and services that consumers demand. | Earning Income
+What is a labor union? | An organization of workers that negotiates with employers over pay, benefits and working conditions. | Earning Income
+What is collective bargaining? | The process where a union and employer negotiate a contract on wages, hours and working conditions. | Earning Income
+What is a strike? | A work stoppage where union members refuse to work to pressure an employer during a labor dispute. | Earning Income
+Why might a worker accept a lower salary for a job with a strong 401(k) match? | The employer match is extra compensation that grows tax-deferred and raises total compensation. | Earning Income
+What is an employer 401(k) match? | Employer money added to an employee's retirement account, usually matching a percentage of the employee's contributions. | Earning Income
+What are fringe benefits? | Non-wage compensation such as health insurance, paid leave, retirement contributions and life insurance. | Earning Income
+What is a scholarship, and is it taxable? | Money for education that does not need to be repaid; it is generally tax-free when used for tuition and required fees, but room and board may be taxable. | Earning Income
+What is the FAFSA? | The Free Application for Federal Student Aid, used to apply for grants, work-study and federal student loans. | Earning Income
+What is a Pell Grant? | A federal need-based grant for undergraduate students that does not have to be repaid. | Earning Income
+What is Federal Work-Study? | A financial aid program that provides part-time jobs for students with financial need to help pay for school. | Earning Income
+Why do workers with more education typically earn higher incomes? | Education builds human capital and skills that raise productivity, so employers pay more for those skills. | Earning Income
+What is passive income? | Money earned from investments or businesses with little active work, such as dividends, rent or royalties. | Earning Income
+What is unearned income? | Income from sources other than work, such as interest, dividends, capital gains or gifts. | Earning Income
+What is royalty income? | Payments to an owner for the use of their work or property, such as books, music, patents or franchises. | Earning Income
+Why should a job applicant research typical pay for the role before negotiating? | It gives a realistic range and market evidence to ask for fair pay with confidence. | Earning Income
+What is a pay period? | The recurring length of time, such as weekly, biweekly or monthly, over which pay is calculated. | Earning Income
+What is unemployment insurance? | A state-federal program that pays temporary benefits to eligible workers who lost a job through no fault of their own. | Earning Income
+What is the 50/30/20 budget rule? | A guideline to spend 50% of after-tax income on needs, 30% on wants and 20% on savings and debt repayment. | Spending
+What is a budget? | A plan that compares expected income with planned spending and saving for a set period. | Spending
+What is the difference between a need and a want? | A need is required for basic living and safety; a want improves life but is not required. | Spending
+What is a fixed expense? | A cost that stays the same each month, such as rent or a car payment. | Spending
+What is a variable expense? | A cost that changes from month to month, such as groceries or utilities. | Spending
+What is a cash flow statement? | A record of money coming in and going out over a period of time. | Spending
+What is discretionary income? | Money left after taxes and essential living costs, available for saving or spending on wants. | Spending
+What is the opportunity cost of a purchase? | The value of the next-best alternative you give up when you spend money on something. | Spending
+What is comparison shopping? | Checking prices, quality and features from several sellers before buying. | Spending
+How do you find the unit price of a 24-ounce bottle that costs $3.60? | Divide price by units: $3.60 / 24 = $0.15 per ounce. | Spending
+What is a sunk cost? | Money already spent that cannot be recovered, which should not affect future decisions. | Spending
+What is a SMART goal? | A goal that is Specific, Measurable, Attainable, Relevant and Time-bound. | Spending
+An item costs $80 and has a 7.5% sales tax. What is the total price? | $80 + $6 tax = $86. | Spending
+What is a deductible in an insurance policy? | The amount the policyholder pays out of pocket before insurance pays a claim. | Spending
+What is property tax? | A tax on the value of real estate, usually collected by local government to fund schools and services. | Spending
+What is an excise tax? | A tax on specific goods or activities, such as gasoline, tobacco or hotel stays. | Spending
+Is food prepared at the grocery store generally taxed the same as restaurant food? | Often no; grocery staples are frequently exempt from sales tax while prepared food and restaurant meals are taxed. | Spending
+What is a purchase warranty? | A seller's or maker's promise to repair or replace a product that fails within a set period. | Spending
+What is the difference between a debit card and a credit card when spending? | A debit card takes money directly from a checking account; a credit card borrows money that must be repaid. | Spending
+What is a budget deficit for a person? | When spending is greater than income for a period, requiring borrowing or savings to cover the gap. | Spending
+What is the first step in making a personal budget? | Track and list your income and current spending to see where money really goes. | Spending
+What is the total cost of ownership of a car? | The purchase price plus fuel, insurance, maintenance, repairs, registration and depreciation over the time you own it. | Spending
+Why is depreciation important when buying a new car? | A new car loses a large share of its value in the first years, so the true cost is higher than the sticker price. | Spending
+What is a lease? | A contract to use an asset for a period in exchange for payments, without owning it at the end. | Spending
+What is a mortgage escrow account? | A lender-held account where monthly payments for property taxes and insurance are collected and paid when due. | Spending
+What are closing costs in a home purchase? | Fees paid at the end of a real estate deal, such as loan fees, title search and appraisal costs. | Spending
+What is private mortgage insurance (PMI)? | Insurance required by lenders when a buyer puts down less than 20% on a home; it protects the lender, not the buyer. | Spending
+Why is renters insurance important for a renter? | It covers the renter's personal belongings and liability, which the landlord's policy does not cover. | Spending
+What is a spending plan? | Another name for a budget that sets limits for each category of spending. | Spending
+What is an impulse purchase? | Buying something quickly without planning or thinking it through, often driven by emotion. | Spending
+Name two ways to reduce spending on food. | Plan meals and use a shopping list, and cook at home instead of buying prepared food often. | Spending
+What is a recurring subscription? | A service that charges you repeatedly, usually monthly, until you cancel it. | Spending
+What is the time value of money? | The idea that money available now is worth more than the same amount later because it can earn interest. | Spending
+What is inflation's effect on long-term spending? | Prices rise over time, so the same income buys fewer goods and a budget must adjust for higher costs. | Spending
+What is a unit price label at a grocery store used for? | It shows the cost per ounce or other unit so shoppers can compare value between package sizes. | Spending

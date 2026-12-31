@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<script>(function(){var d=document.documentElement;try{var t=JSON.parse(localStorage.getItem('blueprint.theme.v1')||'{}');d.setAttribute('data-theme',t.theme||'blue');var m=t.mode||'light';if(m==='system'){m=(window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches)?'dark':'light';}d.setAttribute('data-mode',m);var a=t.anim===false||(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches);d.setAttribute('data-anim',a?'off':'on');}catch(e){d.setAttribute('data-theme','blue');d.setAttribute('data-mode','light');d.setAttribute('data-anim','on');}})();</script>
+<title>Blueprint — DECA prep for Rosemount High School</title>
+<meta name="description" content="Blueprint is a free DECA study app for Rosemount High School students: all 60 events, flashcards, mock exams, roleplay timers and competition tips. Works offline.">
+<meta name="theme-color" content="#0072ce">
+<meta name="application-name" content="Blueprint">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Blueprint">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="manifest" href="./manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="32x32" href="./icons/favicon-32.png">
+<link rel="apple-touch-icon" href="./icons/apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="192x192" href="./icons/icon-192.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Blueprint">
+<meta property="og:title" content="Blueprint — DECA prep for Rosemount High School">
+<meta property="og:description" content="Free DECA study app for Rosemount High School: all 60 events, flashcards, mock exams, roleplay timers and tips. Works offline.">
+<meta property="og:image" content="https://blueprint.freebuff.site/icons/icon-512.png">
+<meta property="og:image:width" content="512">
+<meta property="og:image:height" content="512">
+<meta property="og:image:alt" content="Blueprint app icon: white DECA diamond with a soft glow on a blueprint-blue grid">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Blueprint — DECA prep for Rosemount High School">
+<meta name="twitter:image" content="https://blueprint.freebuff.site/icons/icon-512.png">
+<link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="wrap">
+    <a class="brand" href="#/today" aria-label="Blueprint home">
+      <img src="./icons/icon-96.png" alt="" width="36" height="36">
+      <span><span class="name">Blueprint</span><span class="tag">Your DECA prep, drawn to scale</span></span>
+    </a>
+    <nav class="topnav" id="topnav" aria-label="Main"></nav>
+    <div class="top-actions">
+      <span class="offline-pill" id="offlinePill">Offline ready</span>
+      <a class="icon-btn" id="searchBtn" href="#/search" aria-label="Search" title="Search"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.6-3.6"/></svg></a>
+      <a class="icon-btn" id="settingsBtn" href="#/settings" aria-label="Settings" title="Settings"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="3.2"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.9l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.9-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.9.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.9 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.9l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.9.3h.1a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.9-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.9v.1a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg></a>
+    </div>
+  </div>
+</header>
+<main>
+  <div class="wrap" id="app"><div class="spinner"></div></div>
+</main>
+<footer class="site">
+  <div class="wrap">
+    <p class="disclaimer">Blueprint is a student-made study tool for Rosemount High School DECA and is not an official DECA Inc. product.</p>
+    <p class="small">Content follows the DECA Guide 2026-27. Rules, formats and blueprints can change. Always confirm with your chapter advisor or the <a href="https://www.deca.org/compete" target="_blank" rel="noopener">official DECA guidelines</a>. All study data is saved on this device only.</p>
+    <p class="founder">Built by Krishna Rathinavel Pandian, a Rosemount High School DECA member. He made it so Rosemount students have one simple place to prep for every DECA event, and because he wanted study tools that still work when the school Wi-Fi does not.</p>
+  </div>
+</footer>
+<nav class="bottomnav" id="bnav" aria-label="Primary"></nav>
+<div id="updateBar" class="update-bar hidden" role="status"><span>New version of Blueprint is ready.</span><button class="btn sm" id="updateReload" type="button">Reload</button><button class="update-x" id="updateClose" type="button" aria-label="Dismiss">✕</button></div>
+<div id="overlay"></div>
+<script defer src="./data/events.js"></script>
+<script defer src="./data/cards-core.js"></script>
+<script defer src="./data/cards-marketing.js"></script>
+<script defer src="./data/cards-finance.js"></script>
+<script defer src="./data/cards-hospitality.js"></script>
+<script defer src="./data/cards-entrepreneurship.js"></script>
+<script defer src="./data/cards-bma.js"></script>
+<script defer src="./data/cards-pfl.js"></script>
+<script defer src="./data/exams-a.js"></script>
+<script defer src="./data/exams-b.js"></script>
+<script defer src="./data/roleplays.js"></script>
+<script defer src="./data/projects.js"></script>
+<script defer src="./data/tips.js"></script>
+<script defer src="./data/judge-pool.js"></script>
+<script defer src="./data/prep-sheets.js"></script>
+<script defer src="./app.js"></script>
+</body>
+</html>

@@ -1,0 +1,198 @@
+---
+Q: Which research method is best for a hotel to learn what local event planners want in meeting space?
+A) Hold focus groups with local event planners
+B) Study last year's invoices
+C) Read the hotel's own brochure
+D) Count the hotel's rooms
+ANS: A
+TOPIC: Marketing-Information Management
+WHY: Focus groups give direct feedback from the target customers themselves. The hotel's brochure and old invoices do not show what planners want now.
+---
+Q: Segmenting a resort's market by traveler type (business, family, adventure) helps the resort to:
+A) Raise all prices at once
+B) Create targeted offers that fit each group's needs
+C) Avoid advertising completely
+D) Reduce its staff
+ANS: B
+TOPIC: Marketing-Information Management
+WHY: Segmentation lets the resort design packages and messages for each group. It does not by itself raise prices or reduce staffing.
+---
+Q: A travel agency places a paid ad in the local newspaper. This is an example of:
+A) Publicity
+B) Sales promotion
+C) Advertising
+D) Personal selling
+ANS: C
+TOPIC: Promotion
+WHY: Advertising is paid, nonpersonal promotion placed in a medium. Publicity is unpaid coverage, and personal selling is a direct conversation.
+---
+Q: A news story about a theme park's new roller coaster that the park did not pay for is:
+A) Advertising
+B) Sales promotion
+C) Personal selling
+D) Publicity
+ANS: D
+TOPIC: Promotion
+WHY: Publicity is media coverage the company does not pay for. If the park paid for the message and controlled it, it would be advertising.
+---
+Q: Giving front-line hotel employees the authority to solve guest problems on the spot is known as:
+A) Empowerment
+B) Micromanagement
+C) Downsizing
+D) Telecommuting
+ANS: A
+TOPIC: Customer Relations
+WHY: Empowerment lets employees make decisions quickly to satisfy guests. Micromanagement does the opposite by keeping all decisions with managers.
+---
+Q: Service recovery is:
+A) The process of hiring new staff
+B) The steps a business takes to fix a problem after a service failure
+C) The final step in cooking a meal
+D) The weekly staff schedule
+ANS: B
+TOPIC: Customer Relations
+WHY: Service recovery means responding to a failure, such as a cold meal or noisy room, to win back the guest. It happens after something goes wrong, not during routine service.
+---
+Q: A hotel loyalty program that rewards returning guests mainly aims to:
+A) Reduce taxes
+B) Replace staff
+C) Increase customer retention and repeat visits
+D) Raise food costs
+ANS: C
+TOPIC: Customer Relations
+WHY: Loyalty programs reward repeat business and make guests less likely to switch to a competitor. They do not cut taxes or replace employees.
+---
+Q: A music festival increases hotel demand in a city. This is an example of:
+A) A price ceiling
+B) A monopoly
+C) A supply shock
+D) Demand influenced by a local event
+ANS: D
+TOPIC: Economics
+WHY: Special events bring visitors and raise demand for rooms, often pushing rates up. A price ceiling is a legal limit on price, not a demand factor.
+---
+Q: A hotel gives rooms to a tour group at a discount on a busy night. The opportunity cost is:
+A) The value of customers turned away who would have paid the full rate
+B) The cost of cleaning the rooms
+C) The tax on the rooms
+D) The cost of advertising
+ANS: A
+TOPIC: Economics
+WHY: Opportunity cost is the value of the next-best option given up, here the full-rate guests. Cleaning and taxes are actual expenses, not the lost alternative.
+---
+Q: It is 3:00 p.m. in Minneapolis (Central Time). What time is it in Los Angeles (Pacific Time)?
+A) 5:00 p.m.
+B) 1:00 p.m.
+C) 2:00 p.m.
+D) 4:00 p.m.
+ANS: B
+TOPIC: Geography
+WHY: Pacific Time is two hours behind Central Time, so 3:00 p.m. becomes 1:00 p.m. Adding hours would move the wrong direction.
+---
+Q: The Rocky Mountains are located mainly in which region of the United States?
+A) Southern
+B) Mid-Atlantic
+C) Western
+D) New England
+ANS: C
+TOPIC: Geography
+WHY: The Rockies stretch through the western states from New Mexico to Montana. New England and the Mid-Atlantic are on the East Coast.
+---
+Q: A hotel has an average daily rate of $150 and sells 140 rooms tonight. What is its rooms revenue for the night?
+A) $21,000
+B) $30,000
+C) $14,000
+D) $2,100
+ANS: A
+TOPIC: Financial Analysis
+WHY: Rooms revenue is average daily rate times rooms sold: $150 x 140 = $21,000. Multiplying by all 200 rooms would count rooms that were not sold.
+---
+Q: A tour package sells for $500 and costs $400 to operate. What is the profit per package?
+A) $100
+B) $400
+C) $900
+D) $20
+ANS: A
+TOPIC: Financial Analysis
+WHY: Profit is price minus cost: $500 minus $400 equals $100. Adding the numbers would give total revenue plus cost, which is not profit.
+---
+Q: Which law prohibits discrimination against guests in public accommodations based on race, color, religion, sex, or national origin?
+A) Sherman Antitrust Act
+B) Civil Rights Act of 1964
+C) Fair Labor Standards Act
+D) Sarbanes-Oxley Act
+ANS: B
+TOPIC: Business Law
+WHY: Title II of the Civil Rights Act of 1964 bars discrimination in places of public accommodation such as hotels and restaurants. The other laws cover competition, wages, and corporate reporting.
+---
+Q: A hotel owes guests a duty of reasonable care, which means the hotel must:
+A) Guarantee every guest a perfect stay
+B) Always offer the lowest price in town
+C) Take reasonable steps to keep guests safe from foreseeable harm
+D) Provide free services to all guests
+ANS: C
+TOPIC: Business Law
+WHY: Businesses must act with the care an ordinary, prudent operator would use to prevent harm. The law does not require guaranteeing a perfect stay.
+---
+Q: When a server tells the kitchen about a guest's food allergy, the message should be:
+A) Saved until the end of the shift
+B) Shared only with the guest
+C) Written on the guest's bill only
+D) Clear, accurate, and immediate
+ANS: D
+TOPIC: Communications
+WHY: An allergy message must be correct and delivered right away so the kitchen can prevent a serious reaction. Delaying or hiding the message can put the guest in danger.
+---
+Q: In a hotel's written confirmation, the most important reservation details should be:
+A) Easy to find and clear
+B) Hidden in fine print
+C) Left out to save space
+D) Written in industry jargon
+ANS: A
+TOPIC: Communications
+WHY: Clear, easy-to-find details reduce errors and guest confusion. Fine print or jargon increases misunderstandings and complaints.
+---
+Q: A front desk agent feels angry after a rude guest. What is a healthy way to manage the emotion at work?
+A) Yell back at the guest
+B) Take a short pause and respond calmly and professionally
+C) Ignore all guests for the rest of the day
+D) Post about the guest online
+ANS: B
+TOPIC: Emotional Intelligence
+WHY: Self-management means calming yourself before responding so the situation does not escalate. Yelling or posting online damages the business and the employee.
+---
+Q: What is an effective way for a banquet captain to resolve a conflict between two servers?
+A) Take one worker's side without listening
+B) Write them both up at once
+C) Listen to both sides and help them agree on a fair solution
+D) Ignore the conflict
+ANS: C
+TOPIC: Emotional Intelligence
+WHY: Listening to both sides and seeking a fair solution builds trust and teamwork. Punishing both or ignoring the problem leaves the cause unresolved.
+---
+Q: Which action helps reduce employee turnover in a hotel?
+A) Scheduling back-to-back shifts with no breaks
+B) Cutting pay
+C) Ignoring employee complaints
+D) Offering training and clear paths for promotion
+ANS: D
+TOPIC: Human Resources Management
+WHY: Training and advancement opportunities show employees the company values them, which lowers turnover. Poor schedules and ignored complaints push workers to leave.
+---
+Q: A hotel buys a fire insurance policy. This is an example of:
+A) Transferring risk
+B) Avoiding risk
+C) Speculating
+D) Retaining risk
+ANS: A
+TOPIC: Risk Management
+WHY: Insurance shifts the financial risk of a loss to the insurer for a premium. Risk avoidance would mean not operating the hotel at all.
+---
+Q: A SWOT analysis for a new resort lists "an airport expansion nearby." This is best classified as:
+A) A strength
+B) An opportunity
+C) A weakness
+D) A threat
+ANS: B
+TOPIC: Strategic Management
+WHY: An opportunity is a favorable external condition the business can use, like more visitors arriving through the airport. A strength is an internal advantage the business already has.

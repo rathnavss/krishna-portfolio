@@ -1,0 +1,140 @@
+What is marketing research? | The systematic gathering, recording, and analyzing of data about problems related to the marketing of goods and services. | Marketing-Information Management
+What is primary data? | Data collected first-hand by the researcher for a specific study, such as through surveys, interviews, or focus groups. | Marketing-Information Management
+What is secondary data? | Data that already exists because it was collected for another purpose, such as census reports or industry studies. | Marketing-Information Management
+What is the difference between primary and secondary data? | Primary data is collected first-hand for the current problem; secondary data already exists and is cheaper and faster to obtain. | Marketing-Information Management
+What is a focus group? | A small group of people brought together to discuss a product or issue under the guidance of a moderator. | Marketing-Information Management
+What is a survey? | A research method that collects information from people by asking them questions, often in written or online form. | Marketing-Information Management
+What is a sample? | A smaller group selected from a larger population to represent it in research. | Marketing-Information Management
+What is a population in marketing research? | The entire group of people or items that a researcher wants to learn about. | Marketing-Information Management
+What is random sampling? | A sampling method in which every member of the population has an equal chance of being selected. | Marketing-Information Management
+What is a biased sample? | A sample that does not accurately represent the population because some groups are over- or under-represented. | Marketing-Information Management
+What is observation research? | Collecting data by watching and recording consumer behavior without directly asking them questions. | Marketing-Information Management
+What is an experiment in marketing research? | A research method that tests a cause-and-effect relationship by changing one variable and measuring the result. | Marketing-Information Management
+What is descriptive research? | Research that describes a situation or market, such as who customers are and what they buy. | Marketing-Information Management
+What is causal research? | Research that tests whether one factor causes a change in another factor. | Marketing-Information Management
+What is exploratory research? | Early, flexible research used to gain background information and define a problem. | Marketing-Information Management
+What is the marketing concept? | The idea that a business should satisfy customer needs and wants while making a profit. | Marketing-Information Management
+What is a target market? | The specific group of customers a business aims its products and marketing efforts at. | Marketing-Information Management
+What is market segmentation? | Dividing a broad market into smaller groups of buyers with similar characteristics or needs. | Marketing-Information Management
+What is demographic segmentation? | Dividing a market by measurable population traits such as age, income, gender, education, or ethnicity. | Marketing-Information Management
+What is geographic segmentation? | Dividing a market by location, such as region, city size, climate, or population density. | Marketing-Information Management
+What is psychographic segmentation? | Dividing a market by lifestyle, personality, values, and attitudes. | Marketing-Information Management
+What is behavioral segmentation? | Dividing a market by how customers act, such as usage rate, brand loyalty, or benefits sought. | Marketing-Information Management
+What is market share? | The percentage of total sales in a market that one company or product holds. | Marketing-Information Management
+What is the formula for market share? | Market share = (Company sales ÷ Total market sales) × 100. | Marketing-Information Management
+What is a marketing information system (MIS)? | An organized way to collect, store, analyze, and share marketing data so managers can make decisions. | Marketing-Information Management
+What is a database? | An organized collection of related data that can be searched and updated. | Marketing-Information Management
+What is data mining? | The process of analyzing large sets of data to find patterns and useful business insights. | Marketing-Information Management
+What is a trend? | A general direction in which a market, behavior, or condition is developing over time. | Marketing-Information Management
+What is a fad? | A short-lived enthusiasm for a product or style that rises and falls quickly. | Marketing-Information Management
+What is the difference between a trend and a fad? | A trend lasts longer and reflects a broader shift; a fad is a brief, intense popularity that fades fast. | Marketing-Information Management
+What is a customer profile? | A description of a typical customer that includes demographics, buying habits, and preferences. | Marketing-Information Management
+What is mystery shopping? | A research method where someone poses as a customer to evaluate the service and operations of a business. | Marketing-Information Management
+What is a test market? | A limited area where a company tries a new product or campaign to predict how it will perform in a wider market. | Marketing-Information Management
+What is a questionnaire? | A set of written questions used to gather information from respondents. | Marketing-Information Management
+What is a close-ended question? | A survey question that gives respondents specific answer choices to pick from. | Marketing-Information Management
+What is an open-ended question? | A survey question that lets respondents answer in their own words. | Marketing-Information Management
+What is response bias? | A tendency for people to answer in a way that is not accurate, such as saying what they think the researcher wants to hear. | Marketing-Information Management
+What is a leading question? | A survey question worded in a way that pushes the respondent toward a certain answer. | Marketing-Information Management
+A company sells $250,000 in a market with $2,000,000 in total sales. What is its market share? | 12.5% ($250,000 ÷ $2,000,000 = 0.125). | Marketing-Information Management
+What is the difference between internal and external data? | Internal data comes from within the company, such as sales records; external data comes from outside sources like government or industry reports. | Marketing-Information Management
+What is competitive intelligence? | The gathering and analysis of information about competitors to support better business decisions. | Marketing-Information Management
+What is a sales forecast? | An estimate of future sales for a product or company over a set period. | Marketing-Information Management
+What is the purpose of marketing research? | To provide accurate information that managers use to make better marketing decisions and reduce risk. | Marketing-Information Management
+What is a Likert scale? | A rating scale that asks respondents how much they agree or disagree with a statement. | Marketing-Information Management
+What is big data? | Extremely large and complex data sets that require special tools to analyze for patterns and insights. | Marketing-Information Management
+What is sample size? | The number of people or items included in a research sample. | Marketing-Information Management
+What is product/service management? | The marketing function that involves developing, maintaining, and improving products and services to meet customer needs. | Product/Service Management
+What is a product mix? | The total assortment of products and lines a company offers for sale. | Product/Service Management
+What is a product line? | A group of closely related products made or sold by the same company. | Product/Service Management
+What is a product item? | A single specific product within a product line. | Product/Service Management
+What is product width? | The number of different product lines a company offers. | Product/Service Management
+What is product depth? | The number of items offered within a single product line. | Product/Service Management
+What is the difference between product mix width and depth? | Width is how many different lines a company sells; depth is how many versions or items are in each line. | Product/Service Management
+What is the product life cycle? | The stages a product goes through from introduction to removal from the market: introduction, growth, maturity, and decline. | Product/Service Management
+What are the four stages of the product life cycle? | Introduction, growth, maturity, and decline. | Product/Service Management
+During which product life cycle stage do sales peak? | Maturity. | Product/Service Management
+What usually happens to profits in the decline stage? | Sales and profits fall, so companies may cut prices, reduce promotion, or discontinue the product. | Product/Service Management
+What is a brand? | A name, term, symbol, or design that identifies and distinguishes a company's products from others. | Product/Service Management
+What is brand equity? | The value a brand adds to a product, based on customer awareness, loyalty, and perceptions. | Product/Service Management
+What is brand loyalty? | A customer's consistent preference for and repeat purchase of a particular brand. | Product/Service Management
+What is brand awareness? | The extent to which consumers recognize or recall a brand. | Product/Service Management
+What is a brand name? | The word, letter, or group of words that identifies a brand. | Product/Service Management
+What is a trademark? | A legally protected word, symbol, or design that identifies a brand and is registered with the government. | Product/Service Management
+What is a generic brand? | A product with no brand name or a plain label that competes mainly on low price. | Product/Service Management
+What is a private brand? | A brand owned by a retailer or wholesaler rather than the manufacturer. | Product/Service Management
+What is co-branding? | The pairing of two or more brand names on a single product or promotion. | Product/Service Management
+What is brand extension? | Using an existing brand name to launch a new product in a different category. | Product/Service Management
+What is line extension? | Adding a new version of an existing product within the same product line. | Product/Service Management
+What is product positioning? | The image a company creates for a product in customers' minds relative to competing products. | Product/Service Management
+What is a unique selling proposition (USP)? | A feature or benefit that makes a product different from and better than its competitors. | Product/Service Management
+What is a product feature? | A physical or functional characteristic of a product, such as size or material. | Product/Service Management
+What is a product benefit? | The advantage or value a customer gets from a product feature. | Product/Service Management
+What is the difference between a feature and a benefit? | A feature is what the product has or does; a benefit is what that feature does for the customer. | Product/Service Management
+What is product packaging? | The container and design used to protect, transport, and promote a product. | Product/Service Management
+What are the three functions of packaging? | To protect the product, to make it easy to use or store, and to promote or inform. | Product/Service Management
+What is a label? | The part of a package that displays brand, product information, directions, and legal details. | Product/Service Management
+What is a product warranty? | A promise by the seller to repair or replace a defective product within a certain time. | Product/Service Management
+What is product quality? | How well a product meets customer expectations and design specifications. | Product/Service Management
+What is a prototype? | An early model of a new product used for testing and feedback before production. | Product/Service Management
+What is product obsolescence? | When a product becomes outdated or no longer wanted because of new technology or trends. | Product/Service Management
+What is planned obsolescence? | Intentionally designing products to become outdated or unusable within a certain period so customers buy again. | Product/Service Management
+What is product bundling? | Offering several products together as a package at one price. | Product/Service Management
+What is a product category? | A group of products that serve similar needs or compete in the same market. | Product/Service Management
+What is an augmented product? | The core product plus extra services and benefits, such as warranty, delivery, or installation. | Product/Service Management
+What is the core product? | The basic benefit or need-satisfying value that a customer gets from buying the product. | Product/Service Management
+What is new product development? | The process of creating a product from idea generation through screening, testing, and launch. | Product/Service Management
+What is a product failure? | When a new product does not meet sales or profit goals and is removed from the market. | Product/Service Management
+During the growth stage of the product life cycle, what happens to competitors? | Competitors enter the market because sales are rising, so competition increases. | Product/Service Management
+Which branding strategy uses one brand for all of a company's products? | Family (umbrella) branding. | Product/Service Management
+What is the first step in new product development? | Idea generation, which can come from customers, employees, research, or competitors. | Product/Service Management
+What is product differentiation? | Making a product appear distinct from competitors through features, quality, branding, or service. | Product/Service Management
+Which product mix decision focuses on how many items to offer within one line? | Product depth. | Product/Service Management
+What is promotion? | Any marketing activity that communicates with customers to inform, persuade, or remind them about a product. | Promotion
+What are the four elements of the promotional mix? | Advertising, personal selling, sales promotion, and public relations. | Promotion
+What is advertising? | Paid, nonpersonal communication about a product or company through mass media. | Promotion
+What is personal selling? | Direct person-to-person communication between a salesperson and a customer to make a sale. | Promotion
+What is sales promotion? | Short-term incentives, such as coupons or contests, to encourage quick purchases. | Promotion
+What is public relations (PR)? | Activities that build and maintain a favorable image of a company with the public. | Promotion
+What is publicity? | Free media coverage of a company or product that spreads information without being paid for. | Promotion
+What is the difference between advertising and publicity? | Advertising is paid and controlled by the company; publicity is unpaid and the company does not control the message. | Promotion
+What is a promotional campaign? | A coordinated series of promotional activities built around one theme to reach a marketing goal. | Promotion
+What is the AIDA model? | Attention, Interest, Desire, and Action: the stages a promotion aims to move a customer through. | Promotion
+What does the first "A" in AIDA stand for? | Attention (or Awareness): getting the customer to notice the message. | Promotion
+What is advertising media? | The channels used to deliver ads, such as TV, radio, social media, print, and billboards. | Promotion
+What is reach in advertising? | The number of different people or households exposed to an ad at least once. | Promotion
+What is frequency in advertising? | The number of times an average person sees or hears an ad in a set period. | Promotion
+What is cost per thousand (CPM)? | The cost of reaching 1,000 people or households with an advertisement. | Promotion
+What is the formula for CPM? | CPM = (Cost of ad ÷ Audience reached) × 1,000. | Promotion
+An ad costs $4,000 and reaches 200,000 people. What is the CPM? | $20 ($4,000 ÷ 200,000 × 1,000). | Promotion
+What is a target audience in promotion? | The specific group of people a promotional message is designed to reach. | Promotion
+What is an advertising slogan? | A short, memorable phrase that identifies a brand and its benefits in ads. | Promotion
+What is a logo? | A symbol, design, or graphic used to identify a brand or company. | Promotion
+What is point-of-purchase (POP) promotion? | Promotional display materials placed where customers make the purchase, such as at a checkout or shelf. | Promotion
+What is a coupon? | A sales promotion that offers a discount on a product when presented at purchase. | Promotion
+What is a rebate? | A sales promotion that refunds part of the purchase price after the customer buys and submits proof of purchase. | Promotion
+What is a premium in promotion? | A free or low-cost gift offered as an incentive to buy a product. | Promotion
+What is the difference between a sweepstakes and a contest? | Both are prize promotions; contests require skill and sweepstakes rely on chance. | Promotion
+What is product placement? | Paying to have a branded product appear in a movie, show, video game, or event. | Promotion
+What is digital marketing? | Promotion through online channels such as websites, social media, email, and search engines. | Promotion
+What is viral marketing? | Promotion that spreads quickly as people share messages with others online. | Promotion
+What is guerrilla marketing? | Unconventional, low-cost promotional tactics that surprise people to create buzz. | Promotion
+What is crisis communication? | The public relations process of responding to an unexpected event that threatens a company's reputation. | Promotion
+What is a press release? | A written statement given to the media to announce news about a company. | Promotion
+What is influencer marketing? | Partnering with people who have large online followings to promote a product to their audience. | Promotion
+What is the difference between push and pull promotion? | Push promotion targets channel members to get products to stores; pull promotion targets consumers to create demand. | Promotion
+What is an infomercial? | A long-form television ad designed to inform and persuade viewers to buy a product. | Promotion
+What is a media plan? | A plan that decides which media to use, when to run ads, and what budget to spend. | Promotion
+What is institutional advertising? | Advertising that promotes a company's image or a cause rather than a specific product. | Promotion
+What is a promotional budget? | The amount of money a company plans to spend on promotion for a set period. | Promotion
+Which promotional element gives immediate feedback from customers? | Personal selling. | Promotion
+Why do companies use sales promotions? | To create short-term interest, boost sales, clear inventory, and attract new customers. | Promotion
+What is a brand ambassador? | A person who represents a brand and promotes it to their community or online audience. | Promotion
+What is selling? | The marketing function that involves helping customers buy products that satisfy their needs. | Selling
+What are the steps of the selling process in order? | Approach, determine needs, present the product, overcome objections, close the sale, and follow up. | Selling
+What is the approach step in selling? | The first step, where the salesperson greets the customer and gets attention in a positive way. | Selling
+What is needs assessment in selling? | Asking questions and listening to find out what a customer needs and wants before presenting products. | Selling
+What is a feature-benefit statement? | A sales statement linking a product feature to the benefit it gives the customer. | Selling
+What is an objection in selling? | A customer's reason or concern for not buying, such as price or doubt about quality. | Selling
+What is the close in selling? | The step where the salesperson asks the customer to make the purchase decision. | Selling
+What is follow-up in selling? | Contacting the customer after the sale to check satisfaction and build a long-term relationship. | Selling

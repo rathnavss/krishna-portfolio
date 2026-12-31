@@ -1,0 +1,123 @@
+What is a service blueprint in hospitality? | A diagram of every step and staff contact in a service, used to find problems and improve the guest experience | Product/Service Management
+What is a product standard in a restaurant? | A written description of exactly how a dish should look, taste, and be portioned | Product/Service Management
+What is a menu engineering analysis? | A method that ranks menu items by profit and popularity to decide which to promote, change, or remove | Product/Service Management
+What is a signature item in a restaurant? | A unique dish or product the restaurant is known for and uses to stand out | Product/Service Management
+What is product differentiation? | Making a product clearly different from competitors so customers prefer it | Product/Service Management
+What is a service encounter? | A direct interaction between a customer and a service employee or system | Product/Service Management
+What is a value-added service in a hotel? | An extra service included for the same price, such as free breakfast or airport shuttle, to increase value | Product/Service Management
+What is the difference between a hotel's rack rate and a group rate? | Rack rate is the published standard room price; a group rate is a lower negotiated price for a block of rooms | Product/Service Management
+What is an all-inclusive resort? | A resort where meals, drinks, activities, and sometimes airfare are included in one price | Product/Service Management
+What is a boutique hotel? | A small, stylish hotel with unique design and personal service, often tied to its local area | Product/Service Management
+What is a tour itinerary? | A day-by-day list of a tour's stops, activities, times, and services | Product/Service Management
+What is a destination? | The place a traveler chooses to visit, which may be a city, region, resort, or attraction | Product/Service Management
+What is the largest continent by area? | Asia | Geography
+What is a peninsula? | A piece of land almost surrounded by water but still joined to the mainland, such as Florida | Geography
+Which country has the most people? | India, which passed China as the most populous country in 2023 | Geography
+What is the busiest airport in the United States by passenger traffic? | Hartsfield-Jackson Atlanta International Airport | Geography
+What is the tallest mountain in the world above sea level? | Mount Everest, on the border of Nepal and China | Geography
+What is the formula for food cost percentage? | Food cost ÷ food sales × 100 | Financial Analysis
+A restaurant has food sales of $20,000 and food cost of $6,000. What is the food cost percentage? | 30% ($6,000 ÷ $20,000 × 100) | Financial Analysis
+What is prime cost in a restaurant? | Food and beverage cost plus labor cost, the two largest costs a restaurant controls | Financial Analysis
+A restaurant has revenue of $50,000; food cost is $15,000 and labor is $15,000. What is prime cost as a percent of sales? | 60% (($15,000 + $15,000) ÷ $50,000) | Financial Analysis
+Which of these comes first on an income statement: revenue, expenses, or net profit? | Revenue comes first, then expenses are subtracted to find net profit | Financial Analysis
+What is net income (profit)? | Revenue minus all expenses; the money a business keeps after costs | Financial Analysis
+What is a fixed cost? Give a hospitality example. | A cost that stays the same no matter how many guests are served, such as rent or building insurance | Financial Analysis
+What is a variable cost? Give a hospitality example. | A cost that changes with the number of guests or items sold, such as food ingredients or laundry supplies | Financial Analysis
+What is contribution margin? | Selling price minus the variable cost of the item; the amount each sale puts toward fixed costs and profit | Financial Analysis
+A menu item sells for $12 and costs $4 in variable costs. What is the contribution margin? | $8 per item | Financial Analysis
+What is the formula for break-even point in units? | Fixed costs ÷ contribution margin per unit | Financial Analysis
+Fixed costs are $6,000 and contribution margin is $8 per unit. How many units are needed to break even? | 750 units ($6,000 ÷ $8) | Financial Analysis
+What is the formula for beverage cost percentage? | Beverage cost ÷ beverage sales × 100 | Financial Analysis
+A hotel has room revenue of $55,000 for the month and total expenses of $44,000. What is the profit? | $11,000 | Financial Analysis
+What is a budget? | A financial plan that estimates expected income and expenses for a set period | Financial Analysis
+What is the difference between a forecast and a budget? | A budget is a plan for income and spending; a forecast is an updated estimate based on current trends and data | Financial Analysis
+What is cost of goods sold (COGS)? | The direct cost of the products a business sold during a period | Financial Analysis
+What is the difference between gross profit and net profit? | Gross profit is revenue minus cost of goods sold; net profit subtracts all other expenses too | Financial Analysis
+What is an income statement? | A financial report that shows revenue, expenses, and profit or loss for a period | Financial Analysis
+What is a balance sheet? | A financial statement that shows assets, liabilities, and owner's equity at one point in time | Financial Analysis
+What is a cash flow statement? | A report that shows money coming into and going out of the business over a period | Financial Analysis
+Why is cash flow important to a seasonal hotel? | Even a profitable hotel can fail if it lacks cash to pay bills during slow months | Financial Analysis
+What is depreciation? | Spreading the cost of a large asset, such as a hotel building or kitchen equipment, over its useful life | Financial Analysis
+What is return on investment (ROI)? | Net profit divided by the cost of the investment, shown as a percentage | Financial Analysis
+What is a revenue center in a hotel? | A department that directly earns income, such as rooms or food and beverage | Financial Analysis
+What is a cost center in a hotel? | A department that supports the hotel but does not directly earn income, such as housekeeping or maintenance | Financial Analysis
+What is the main purpose of a profit and loss statement for a restaurant? | To show whether the restaurant earned a profit or loss and where money went | Financial Analysis
+Why do restaurants aim to keep labor cost around a set percentage of sales? | High labor cost cuts into profit; tracking it helps managers schedule staff to match expected sales | Financial Analysis
+What is a business law? | A rule made by a government that businesses and people must follow | Business Law
+What is a contract? | A legally binding agreement between two or more parties that can be enforced by law | Business Law
+What are the basic elements of a valid contract? | Offer, acceptance, consideration, capacity, and a legal purpose | Business Law
+What is consideration in a contract? | Something of value exchanged by each party, such as money for a service | Business Law
+Who can legally consent to a contract in most U.S. states? | A person of legal age, usually 18 or older, and mentally competent | Business Law
+What is a breach of contract? | Failing to do what was promised in a contract, such as a hotel canceling a booked room block without cause | Business Law
+What is a liability in hospitality? | A hotel's or restaurant's legal responsibility for harm, loss, or injury to a guest | Business Law
+What is negligence? | Failure to use reasonable care, which causes harm or injury to another person | Business Law
+Why do hotels post warning signs near pools and wet floors? | To warn guests of known risks and reduce the chance of being held liable for injuries | Business Law
+What is a warranty in a service or product? | A promise that a product or service meets certain standards, often with a right to repair or refund | Business Law
+What is deceptive advertising? | Advertising that is false or misleading and can trick consumers, which is illegal | Business Law
+What is a food safety inspection? | An official check by a health agency to make sure a food business follows safety laws | Business Law
+What is active listening? | Fully focusing on a speaker, showing attention, and confirming what they said | Communications
+What is paraphrasing? | Restating a speaker's message in your own words to check understanding | Communications
+What is non-verbal communication? | Communicating through body language, facial expressions, gestures, and tone instead of words | Communications
+What is an elevator pitch? | A short, clear explanation of an idea or business, usually under one minute, that sparks interest | Communications
+What are the parts of a business email? | Subject line, greeting, clear body, polite closing, and signature | Communications
+What is the difference between verbal and written communication? | Verbal uses spoken words, often with tone and body language; written uses text and needs to be clear without those cues | Communications
+What is a memo? | A short written message used inside a business to share information or instructions | Communications
+What is the purpose of a meeting agenda? | To list topics and times so a meeting stays focused and finishes on schedule | Communications
+What is constructive feedback? | Specific, helpful comments that focus on behavior and suggest how to improve | Communications
+What is a barrier to communication? | Anything that blocks a message from being understood, such as noise, jargon, or strong emotions | Communications
+What is jargon and why should service staff avoid it with guests? | Special words used by an industry or group; guests may not understand them, which causes confusion | Communications
+What is the main purpose of a business presentation? | To share information clearly and persuasively with an audience to inform or persuade them | Communications
+Why is eye contact important when speaking to a guest? | It shows confidence, honesty, and interest and helps the speaker read the guest's reaction | Communications
+What is the difference between passive, aggressive, and assertive communication? | Passive avoids standing up for oneself; aggressive ignores others' feelings; assertive states needs clearly and respectfully | Communications
+What is emotional intelligence (EI)? | The ability to recognize, understand, and manage your own emotions and the emotions of others | Emotional Intelligence
+What are the five parts of emotional intelligence? | Self-awareness, self-regulation, motivation, empathy, and social skills | Emotional Intelligence
+What is self-awareness? | Knowing your own emotions, strengths, weaknesses, and how they affect others | Emotional Intelligence
+What is self-regulation in emotional intelligence? | Controlling your impulses and emotions so you respond calmly instead of reacting without thinking | Emotional Intelligence
+What is empathy? | The ability to understand and share the feelings of another person | Emotional Intelligence
+What is social awareness? | The ability to notice and understand the emotions and needs of people around you | Emotional Intelligence
+What is relationship management in emotional intelligence? | Using awareness of emotions to build strong relationships, resolve conflict, and work well with others | Emotional Intelligence
+How can a hotel employee stay calm with an angry guest? | Take a breath, listen without reacting, and focus on solving the problem instead of winning the argument | Emotional Intelligence
+What is an example of empathy in guest service? | Telling a guest who missed a flight connection that you understand how stressful it is and then helping fix it | Emotional Intelligence
+What is stress management? | Using methods such as deep breathing, planning, and breaks to keep stress from taking control | Emotional Intelligence
+How does emotional intelligence help a team in the workplace? | It reduces conflict, improves communication, and helps team members support each other | Emotional Intelligence
+What is a common sign of low self-management at work? | Reacting with anger to criticism, blaming others, or snapping at coworkers under stress | Emotional Intelligence
+What is a growth mindset? | The belief that skills and abilities can improve with effort, practice, and feedback | Emotional Intelligence
+How can a restaurant manager give feedback so an employee stays motivated? | Give it privately, be specific, focus on the behavior, and suggest a clear way to improve | Emotional Intelligence
+Why does customer-facing work require high emotional intelligence? | Staff face many emotions from guests each day and must stay positive and professional while solving problems | Emotional Intelligence
+What is human resources management (HRM)? | The management of people in a business, including hiring, training, pay, and employee relations | Human Resources Management
+What is a job description? | A written summary of the duties, skills, and requirements of a job | Human Resources Management
+What is a job specification? | A description of the qualifications, such as education and experience, a person needs for a job | Human Resources Management
+What is onboarding? | The process of helping a new employee learn the job, the company, and its culture | Human Resources Management
+What is the difference between orientation and training? | Orientation introduces the company, policies, and culture; training teaches the skills needed to do the job | Human Resources Management
+What is a performance appraisal? | A formal review of an employee's work against standards, often used for feedback and raises | Human Resources Management
+What is the purpose of an employee handbook? | To give staff the company's rules, policies, and expectations in one place | Human Resources Management
+What is a labor union? | A group of workers who join together to bargain with management about pay and working conditions | Human Resources Management
+What is workplace harassment? | Unwelcome conduct based on a protected trait, such as race or sex, that creates a hostile work environment | Human Resources Management
+Why do hospitality businesses have high employee turnover? | Shift work, seasonal demand, lower pay, and high stress often lead staff to leave | Human Resources Management
+What is a schedule in a restaurant and why is it important? | A plan of which employees work which shifts; good scheduling controls labor cost and service quality | Human Resources Management
+What is the difference between firing and laying off an employee? | Firing is ending a job for cause or poor performance; laying off is ending a job because of business needs such as low demand | Human Resources Management
+What is risk management? | The process of finding, evaluating, and reducing risks that could harm a business | Risk Management
+What is a risk in business? | The chance of loss or harm, such as a guest injury, fire, or bad review | Risk Management
+What is risk transfer in hospitality? | Shifting risk to another party, often by buying insurance | Risk Management
+What is risk avoidance? | Removing an activity that creates risk, such as a hotel deciding not to offer a risky water sport | Risk Management
+What is risk reduction? | Taking steps to lower the chance or size of a loss, such as installing smoke alarms and sprinklers | Risk Management
+What is general liability insurance for a hotel? | Insurance that covers claims for injury to guests or damage to others' property | Risk Management
+What is a safety inspection in a hotel? | A check of rooms, equipment, and fire systems to find and fix hazards before an accident happens | Risk Management
+What is a carbon monoxide detector used for? | To warn of colorless, odorless carbon monoxide gas from fuel-burning equipment, which can be deadly | Risk Management
+What is a foodborne illness? | Sickness caused by eating food contaminated with harmful bacteria, viruses, or toxins | Risk Management
+Why should a restaurant keep a log of refrigerator temperatures? | To prove food was kept at safe temperatures and catch equipment problems early | Risk Management
+What is a crisis management plan? | A plan that tells staff what to do in an emergency, such as a fire, storm, or security threat | Risk Management
+What is the first step in creating a risk management plan? | Identify the possible risks and rank them by how likely and how serious they are | Risk Management
+What is strategic management? | Setting long-term goals for a business and planning how to reach them | Strategic Management
+What is a mission statement? | A short statement of a business's purpose, what it does, and who it serves | Strategic Management
+What is a vision statement? | A statement of where the business wants to be in the future | Strategic Management
+What is a business merger? | Two companies joining to become one business, often to grow faster or cut costs | Strategic Management
+What is a SMART goal? | A goal that is specific, measurable, achievable, relevant, and time-bound | Strategic Management
+What is a competitive advantage? | A factor that lets a business perform better than its competitors, such as location, service, or cost | Strategic Management
+What is market penetration strategy? | Trying to grow by selling more of the current product to current markets | Strategic Management
+What is diversification in business strategy? | Growing by adding new products or services for new markets, often to spread risk | Strategic Management
+What is pricing? | Setting the amount a customer pays for a product or service | Pricing
+What is cost-based pricing? | Setting price by adding a desired markup to the cost of making or providing the product | Pricing
+What is demand-based pricing in a hotel? | Setting room rates based on how much demand there is, charging more when demand is high and less when it is low | Pricing
+What is a psychological price? | A price set to affect how customers perceive it, such as $9.99 instead of $10 | Pricing
+What is price skimming? | Setting a high initial price for a new product and lowering it later, often to target early buyers | Pricing

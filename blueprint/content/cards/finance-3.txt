@@ -1,0 +1,130 @@
+What is customer relations? | All the activities a business uses to build and keep positive relationships with customers | Customer Relations
+What is customer lifetime value? | The total profit a customer is expected to bring over the whole relationship | Customer Relations
+Why is it usually cheaper to keep an existing customer than to find a new one? | Existing customers already know the business and cost less to serve and sell to | Customer Relations
+What is customer service? | Helping customers before, during and after a purchase so their needs are met | Customer Relations
+How should an employee handle a customer complaint? | Listen calmly, apologize, take ownership and offer a clear solution | Customer Relations
+What is the service recovery paradox? | When a customer whose problem was fixed well becomes more loyal than one who never had a problem | Customer Relations
+What is customer satisfaction measurement? | Using surveys, ratings or feedback to learn how well customers feel their needs are met | Customer Relations
+What is a customer relationship management (CRM) system? | Software that stores customer contact, purchase and service history for better service | Customer Relations
+What is customer loyalty? | A customer's tendency to keep buying from the same business and recommend it | Customer Relations
+What is a customer touchpoint? | Any point where a customer interacts with a business, such as a website, ad or store visit | Customer Relations
+What is an omni-channel customer experience? | A consistent, connected experience for customers across all the channels they use | Customer Relations
+How should a business respond to a negative online review? | Reply publicly in a calm, professional way and offer to resolve the issue privately | Customer Relations
+What is a reasonable customer expectation? | What a buyer fairly expects from a product or service based on promises and normal standards | Customer Relations
+Why should front-line employees have authority to resolve customer problems? | Fast decisions satisfy customers without making them wait for a manager | Customer Relations
+What is a customer persona? | A profile of a typical customer segment based on shared traits, needs and behaviors | Customer Relations
+What is emotional intelligence (EQ)? | The ability to recognize, understand and manage your own emotions and the emotions of others | Emotional Intelligence
+What is self-awareness in emotional intelligence? | Recognizing your own emotions, strengths and weaknesses and how they affect others | Emotional Intelligence
+What is self-regulation? | Controlling your impulses and emotions so that you respond thoughtfully | Emotional Intelligence
+What is empathy? | Understanding and sharing the feelings of another person | Emotional Intelligence
+What is social awareness? | Reading the emotions and needs of a group and understanding how others see a situation | Emotional Intelligence
+What is relationship management in emotional intelligence? | Using emotional skills to build trust, resolve conflict and work well with others | Emotional Intelligence
+How does active listening support emotional intelligence? | It shows respect and helps you understand the other person's feelings before you respond | Emotional Intelligence
+What is a trigger in conflict? | A word or action that causes a strong emotional reaction | Emotional Intelligence
+How can you stay calm during a tense conversation? | Pause, breathe deeply and focus on facts instead of reacting at once | Emotional Intelligence
+What is constructive criticism? | Specific, respectful feedback given to help someone improve | Emotional Intelligence
+How should you respond to constructive criticism? | Listen without getting defensive, ask questions and thank the person | Emotional Intelligence
+What is emotional hijacking? | When a strong emotion takes over and a person reacts before thinking | Emotional Intelligence
+What does motivation mean in emotional intelligence? | Using inner drive and optimism to keep working toward goals | Emotional Intelligence
+Why does empathy matter in business? | It builds trust, improves teamwork and helps businesses understand customer needs | Emotional Intelligence
+What is social skill in Goleman's emotional intelligence model? | The ability to build networks, manage change and persuade and lead others | Emotional Intelligence
+What is the dual effect of every accounting transaction? | Every transaction changes at least two accounts and keeps the accounting equation in balance | Accounting
+Which accounts are increased by debits? | Assets, expenses and withdrawals | Accounting
+Which accounts are increased by credits? | Liabilities, owner's equity and revenue | Accounting
+What is the normal balance of an asset account? | Debit | Accounting
+What is the normal balance of a liability account? | Credit | Accounting
+What is an account receivable? | Money a customer owes the business for goods or services sold on credit | Accounting
+What is an account payable? | Money a business owes a supplier for purchases made on credit | Accounting
+What is accrual accounting? | Recording revenue when earned and expenses when incurred, not when cash changes hands | Accounting
+What is cash-basis accounting? | Recording revenue and expenses only when cash is actually received or paid | Accounting
+What is a prepaid expense? | A cost paid in advance, such as insurance, recorded as an asset until it is used | Accounting
+What is unearned revenue? | Money received before goods or services are delivered, recorded as a liability | Accounting
+What is the closing process in accounting? | Moving temporary account balances for revenue, expenses and withdrawals into owner's equity at period end | Accounting
+What is retained earnings? | Profits a corporation keeps and reinvests instead of paying out as dividends | Accounting
+What is owner's equity? | The owner's claim on the assets of a business, equal to assets minus liabilities | Accounting
+What is a fiscal year? | A 12-month accounting period that may or may not match the calendar year | Accounting
+What is an asset? | A resource owned or controlled by a business that has future value, such as cash or equipment | Accounting
+What is a liability in accounting? | A debt or obligation a business owes to others | Accounting
+What is revenue? | Income earned from selling goods or services in the normal course of business | Accounting
+What is an expense? | A cost incurred to earn revenue, such as rent, wages or supplies | Accounting
+What is the difference between gross income and net income? | Gross income is revenue minus COGS; net income also subtracts operating expenses, interest and taxes | Accounting
+What is a worksheet in accounting? | A working paper used to organize adjustments and prepare financial statements | Accounting
+What is a journal in accounting? | The book of original entry where transactions are recorded in date order | Accounting
+What is posting in accounting? | Transferring amounts from the journal to the general ledger accounts | Accounting
+What is a contra account? | An account that offsets a related account, such as accumulated depreciation | Accounting
+What is accumulated depreciation? | The total depreciation recorded on an asset since it was purchased | Accounting
+What is the book value of an asset? | The asset's cost minus accumulated depreciation | Accounting
+What is inventory in accounting? | Goods a business holds for sale in the normal course of business | Accounting
+Which inventory method assumes the oldest costs are sold first? | FIFO, first in first out | Accounting
+Which inventory method assumes the newest costs are sold first? | LIFO, last in first out | Accounting
+What is the weighted average inventory method? | Assigning cost using the average cost of all units available for sale | Accounting
+What is the lower of cost or market rule? | Inventory is reported at the lower of its original cost or its current market value | Accounting
+What is an intangible asset? | A nonphysical asset with value, such as a patent, trademark or goodwill | Accounting
+What is goodwill in accounting? | The amount paid above the fair value of a company's net assets when it is acquired | Accounting
+What is liquidity? | How quickly an asset can be turned into cash without losing value | Accounting
+What is the statement of owner's equity? | A statement that shows changes in equity during a period from investments, profits and withdrawals | Accounting
+What is a stock? | A share of ownership in a corporation | Investments
+What is a bond? | A loan to a company or government that pays interest and repays principal at maturity | Investments
+What is a dividend? | A share of a company's profits paid to shareholders | Investments
+What is a capital gain? | Profit from selling an investment for more than its purchase price | Investments
+What is a capital loss? | A loss from selling an investment for less than its purchase price | Investments
+What is diversification? | Spreading money across different investments to reduce risk | Investments
+What is a mutual fund? | A pooled investment that buys a portfolio of stocks, bonds or other securities | Investments
+What is an index fund? | A fund designed to copy the performance of a market index | Investments
+What is an ETF? | An exchange-traded fund that holds a basket of securities and trades on an exchange like a stock | Investments
+What is a blue-chip stock? | Stock of a large, well-established company with a long record of stable earnings | Investments
+What is a growth stock? | Stock of a company expected to grow sales and earnings faster than average | Investments
+What is a value stock? | Stock selling at a low price relative to its earnings or assets | Investments
+What is a penny stock? | A very low-priced stock that trades with little regulation and high risk | Investments
+What is a stock exchange? | A marketplace where publicly traded securities are bought and sold | Investments
+What is the price-earnings (P/E) ratio? | Stock price divided by earnings per share | Investments
+What is a bull market? | A period of rising stock prices and investor optimism | Investments
+What is a bear market? | A period of falling stock prices, usually a drop of 20% or more | Investments
+What is market risk? | The risk that overall market moves will lower an investment's value | Investments
+What is a portfolio? | The collection of investments a person or fund holds | Investments
+What is asset allocation? | Dividing money among asset types like stocks, bonds and cash to balance risk and return | Investments
+What is dollar-cost averaging? | Investing a fixed amount at regular intervals regardless of price | Investments
+What is the risk-return trade-off? | Higher expected returns usually come with higher risk | Investments
+What is a Treasury bond? | A long-term debt security issued by the U.S. government that pays interest semiannually | Investments
+What is a municipal bond? | A bond issued by a state or local government, often with tax-free interest | Investments
+What is a broker? | A licensed professional who buys and sells securities for clients | Investments
+What is credit? | The ability to buy now and pay later, based on trust that the buyer will repay | Credit and Collections
+What are the five Cs of credit? | Character, capacity, capital, collateral and conditions | Credit and Collections
+Which C of credit measures the ability to repay from income? | Capacity | Credit and Collections
+What is collateral? | An asset pledged to a lender that can be taken if a loan is not repaid | Credit and Collections
+What is a credit score? | A number that estimates how likely a person is to repay debt, based on credit history | Credit and Collections
+What is the FICO score range? | 300 to 850 | Credit and Collections
+Which credit score factor usually has the largest weight? | Payment history | Credit and Collections
+What is an APR? | Annual Percentage Rate, the yearly cost of credit including interest and certain fees | Credit and Collections
+What is a secured credit card? | A card backed by a cash deposit that serves as the credit limit | Credit and Collections
+What is a grace period on a credit card? | The time after the statement date when the balance can be paid in full with no interest | Credit and Collections
+What is the minimum payment trap? | Paying only the minimum keeps debt growing because interest keeps adding up | Credit and Collections
+What is collections in credit management? | The process of following up on past-due accounts to get payment | Credit and Collections
+What is an aging of accounts receivable? | A report that groups owed balances by how long they have been unpaid | Credit and Collections
+What is a bad debt write-off? | Removing an account receivable that is judged uncollectible from the books | Credit and Collections
+What is the Fair Debt Collection Practices Act? | A U.S. law that limits how debt collectors may contact and treat consumers | Credit and Collections
+What is insurance? | A way to share risk in which many people pay premiums into a pool that pays for covered losses | Insurance
+What is life insurance? | Coverage that pays a benefit to beneficiaries when the insured person dies | Insurance
+What is term life insurance? | Life coverage for a set number of years with no cash value | Insurance
+What is whole life insurance? | Permanent life coverage that builds cash value over time | Insurance
+What is health insurance? | Coverage that helps pay for medical care and prescriptions | Insurance
+What is a co-pay? | A fixed amount a patient pays for a covered medical service | Insurance
+What is auto liability coverage? | Insurance that pays for harm to others when the insured driver is at fault | Insurance
+What is comprehensive auto insurance? | Coverage for damage to the insured's own car from events other than collisions, such as theft or storms | Insurance
+What is renter's insurance? | Coverage for a tenant's personal property and liability while renting a home | Insurance
+What is a beneficiary? | The person named to receive the payout from a life insurance policy or retirement account | Insurance
+What is underwriting? | The process an insurer uses to assess a risk and decide whether and at what price to cover it | Insurance
+What is coinsurance? | The percentage of a covered loss that the policyholder must pay after the deductible | Insurance
+What is an insurance rider? | An added policy clause that changes coverage, often adding protection for a fee | Insurance
+What is an actuary? | A professional who uses math and statistics to price risk and design insurance | Insurance
+What is the purpose of umbrella liability insurance? | Extra liability coverage above the limits of auto and home policies | Insurance
+What is a checking account? | A bank account used for everyday deposits, withdrawals and payments | Banking
+What is a savings account? | A bank account that pays interest and is meant for money set aside | Banking
+What is a certificate of deposit (CD)? | A savings deposit for a set term that pays a fixed interest rate, with a penalty for early withdrawal | Banking
+What is a money market account? | An interest-bearing bank account that usually requires a higher minimum balance and limits withdrawals | Banking
+What is an overdraft? | When a withdrawal takes an account balance below zero | Banking
+What is direct deposit? | An electronic payment that puts wages or benefits straight into a bank account | Banking
+What is an ACH transfer? | An electronic transfer of money between banks through the Automated Clearing House network | Banking
+What is a wire transfer? | An electronic payment that moves funds directly between banks, usually on the same day | Banking
+What is the prime rate? | The interest rate banks charge their most creditworthy customers, used as a base for many loans | Banking
+What is a bank routing number? | The nine-digit code that identifies the bank that holds an account | Banking

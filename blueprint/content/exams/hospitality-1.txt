@@ -1,0 +1,207 @@
+---
+Q: A hotel's property management system (PMS) is mainly used to:
+A) Design new menus
+B) Manage reservations, rooms, and guest accounts
+C) Repair elevators
+D) Print employee paychecks
+ANS: B
+TOPIC: Information Management
+WHY: A PMS handles bookings, room status, check-in and check-out, and billing. Menu design and maintenance are unrelated to this software.
+---
+Q: A loyalty program that stores guest preferences so staff can personalize future stays is an example of using:
+A) A purchase order
+B) A tax report
+C) A job description
+D) Guest history data
+ANS: D
+TOPIC: Information Management
+WHY: Guest history data records past stays and preferences so service can be personalized. A job description and a tax report do not hold guest preferences.
+---
+Q: Which information should a hotel request when a guest makes a reservation by phone?
+A) Name, dates, room preferences, and contact information
+B) The credit card number only
+C) The guest's age
+D) The guest's employer
+ANS: A
+TOPIC: Information Management
+WHY: The hotel needs the guest's name, stay dates, preferences, and a way to contact the guest. A card number alone cannot confirm or manage the reservation.
+---
+Q: A tour operator uses a global distribution system (GDS) mainly to:
+A) Cook food for guests
+B) Clean hotel rooms
+C) Book flights, hotels, and other travel products for clients
+D) Train new tour guides
+ANS: C
+TOPIC: Information Management
+WHY: A GDS is the computer network travel agents use to check availability and book travel products. It is a booking tool, not an operations or training tool.
+---
+Q: A restaurant compares this Friday's sales with the last four Fridays. This comparison is called:
+A) A trial balance
+B) A trend analysis
+C) A purchase order
+D) Job rotation
+ANS: B
+TOPIC: Information Management
+WHY: Looking for patterns over time is trend analysis, which helps managers forecast busy periods. A trial balance checks that accounts are in balance, not sales patterns.
+---
+Q: Which technology lets a guest unlock a hotel room with a smartphone?
+A) A point-of-sale terminal
+B) A walk-in cooler
+C) A deep fryer
+D) Keyless entry through a mobile app
+ANS: D
+TOPIC: Information Management
+WHY: Mobile key technology sends a digital key to the guest's phone for keyless entry. The other choices are kitchen or checkout equipment, not room entry systems.
+---
+Q: In food service, the term "mise en place" means:
+A) Cleaning the dining room after closing
+B) Taking the customer's order
+C) Having ingredients and tools prepared and in place before service
+D) Pricing the menu items
+ANS: C
+TOPIC: Operations
+WHY: Mise en place means "everything in its place" and refers to prepping food and equipment before service begins. Cleaning after closing is not preparation before service.
+---
+Q: FIFO (first in, first out) rotation in a restaurant kitchen means:
+A) Use the oldest stock first to reduce waste and spoilage
+B) Use the newest stock first
+C) Charge the first customers first
+D) Serve drinks before food
+ANS: A
+TOPIC: Operations
+WHY: FIFO uses the oldest food first so it does not expire and go to waste. Using the newest stock first leaves older items to spoil and is the opposite of FIFO.
+---
+Q: A hotel has 200 rooms and sells 140 of them tonight. What is the occupancy rate?
+A) 30%
+B) 140%
+C) 60%
+D) 70%
+ANS: D
+TOPIC: Operations
+WHY: Occupancy rate is rooms sold divided by rooms available: 140 / 200 = 70%. It can never be above 100 percent.
+---
+Q: Which action best helps a restaurant keep food costs under control?
+A) Serving larger portions
+B) Measuring portion sizes and tracking waste
+C) Ordering without checking inventory
+D) Raising menu prices every day
+ANS: B
+TOPIC: Operations
+WHY: Standard portions and tracking waste stop costly overuse and loss. Raising prices is a revenue decision and does not control the cost of ingredients.
+---
+Q: A step-on guide is:
+A) A guest who steps onto a stage
+B) A bus driver who works for a tour company
+C) A local expert who boards a tour bus to guide sightseeing in a city
+D) A travel agent who books the tour
+ANS: C
+TOPIC: Operations
+WHY: A step-on guide joins the tour bus at a destination and provides local commentary. The driver and the travel agent play different roles.
+---
+Q: The "back of house" in a restaurant includes:
+A) The kitchen and dishwashing areas
+B) The dining room
+C) The front entrance
+D) The parking lot
+ANS: A
+TOPIC: Operations
+WHY: Back of house refers to the work areas guests do not see, such as the kitchen and dish room. The dining room and entrance are part of the front of house.
+---
+Q: A hotel is overbooked on a busy weekend. What is the best way to handle walking a guest?
+A) Cancel the reservation with no notice
+B) Charge the guest an extra fee
+C) Send the guest home without help
+D) Relocate the guest to a comparable nearby hotel at the hotel's expense
+ANS: D
+TOPIC: Operations
+WHY: The hotel made the error, so it should cover the cost of a similar room nearby and offer an apology. Making the guest pay or adding fees turns a service failure into a complaint.
+---
+Q: Which of the following is a hospitality experience rather than a physical product?
+A) A souvenir coffee mug
+B) A hotel room key
+C) A guided sunset kayak tour
+D) A beach towel
+ANS: C
+TOPIC: Product/Service Management
+WHY: A kayak tour is an activity and service the guest experiences. Mugs, keys, and towels are physical goods the guest can hold.
+---
+Q: In hospitality, "intangible" means a service:
+A) Can be stored on a shelf
+B) Cannot be touched or tested before it is delivered
+C) Has no value
+D) Is always free of charge
+ANS: B
+TOPIC: Product/Service Management
+WHY: Services cannot be handled or tried before purchase, which makes them intangible and harder to judge in advance. Intangible does not mean the service lacks value.
+---
+Q: A restaurant's "menu mix" refers to:
+A) The variety of items offered and how each contributes to sales and profit
+B) The price of one dish
+C) Kitchen staff rotation
+D) Dining room layout
+ANS: A
+TOPIC: Product/Service Management
+WHY: Menu mix analysis shows which items sell well and which make the most profit. It is not the price of a single dish or the staff schedule.
+---
+Q: Perishability of hospitality services means that:
+A) Prices never change
+B) Service quality is always the same
+C) Guests must pay in advance
+D) Unsold hotel rooms and airline seats cannot be stored for later sale
+ANS: D
+TOPIC: Product/Service Management
+WHY: An empty room or seat tonight is lost revenue because it cannot be saved and sold tomorrow. Perishability is one reason hotels use yield management pricing.
+---
+Q: Which of the following is a "place" product in tourism?
+A) A frequent flyer program
+B) A travel insurance policy
+C) A beach resort destination
+D) An airline ticket
+ANS: C
+TOPIC: Product/Service Management
+WHY: A destination such as a beach resort is a place product that attracts visitors. Tickets, insurance, and loyalty programs are other categories of tourism products.
+---
+Q: Suggestive selling at a hotel front desk is best shown by:
+A) Offering the guest a room upgrade or late checkout at check-in
+B) Refusing a guest request
+C) Raising the room rate after check-in
+D) Calling other hotels for the guest
+ANS: A
+TOPIC: Selling
+WHY: Suggestive selling invites the guest to add or upgrade a service that improves the stay. Refusing a request or raising the rate is poor service.
+---
+Q: Upselling differs from suggestive selling because upselling:
+A) Suggests cheaper items
+B) Offers a higher-priced version of what the guest already requested
+C) Requires no customer contact
+D) Only happens online
+ANS: B
+TOPIC: Selling
+WHY: Upselling moves the guest to a better, higher-priced option, such as a suite instead of a standard room. Suggestive selling adds related items at any price level.
+---
+Q: When handling a guest's complaint at a restaurant, the best first step is to:
+A) Argue with the guest to protect the staff
+B) Offer a free meal before hearing the problem
+C) Call the police
+D) Listen attentively and apologize sincerely
+ANS: D
+TOPIC: Selling
+WHY: Listening and apologizing shows the guest that the business cares and helps staff find the real issue. Arguing makes the situation worse, and acting before listening may not solve the problem.
+---
+Q: The goal of a sales presentation in hospitality is to:
+A) Match the product's features to the guest's needs and benefits
+B) List every feature the company offers
+C) Pressure the guest to buy as fast as possible
+D) Lower the price as far as possible
+ANS: A
+TOPIC: Selling
+WHY: A good presentation links features to what the guest actually needs. Listing every feature or pushing for a fast sale ignores the guest's needs.
+---
+Q: A familiarization trip offered by a tour operator is used mainly to:
+A) Help travel agents experience a destination so they can sell it to clients
+B) Test the quality of the food
+C) Inspect tax records
+D) Hire new cooks
+ANS: A
+TOPIC: Selling
+WHY: A "FAM trip" gives travel agents first-hand knowledge of a destination so they can confidently recommend it. It is a sales tool, not an inspection or hiring event.

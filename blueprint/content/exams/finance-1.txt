@@ -1,0 +1,207 @@
+---
+Q: A company has current assets of $120,000 and current liabilities of $60,000. What is its current ratio?
+A) 0.5
+B) 1.5
+C) 2.0
+D) 3.0
+ANS: C
+TOPIC: Financial Analysis
+WHY: The current ratio is current assets divided by current liabilities: $120,000 / $60,000 = 2.0. Dividing liabilities by assets (0.5) is the wrong direction.
+---
+Q: The debt-to-equity ratio mainly measures a company's:
+A) Liquidity
+B) Leverage and financial risk
+C) Profitability
+D) Inventory efficiency
+ANS: B
+TOPIC: Financial Analysis
+WHY: Debt-to-equity compares borrowed money with owners' money, showing how much the firm relies on debt. Liquidity is measured by ratios such as the current ratio.
+---
+Q: A firm has net income of $36,000 and total assets of $300,000. What is its return on assets?
+A) 12%
+B) 8.3%
+C) 36%
+D) 1.2%
+ANS: A
+TOPIC: Financial Analysis
+WHY: Return on assets is net income divided by total assets: $36,000 / $300,000 = 0.12, or 12%. It shows how well the firm uses its assets to earn profit.
+---
+Q: Which ratio shows how quickly a company collects payments from customers who buy on credit?
+A) Inventory turnover
+B) Current ratio
+C) Debt ratio
+D) Accounts receivable turnover
+ANS: D
+TOPIC: Financial Analysis
+WHY: Accounts receivable turnover compares credit sales with the amount customers still owe, showing collection speed. Inventory turnover tracks goods sold, not payments collected.
+---
+Q: Gross profit equals:
+A) Sales minus operating expenses
+B) Sales minus cost of goods sold
+C) Net income plus taxes
+D) Total assets minus total liabilities
+ANS: B
+TOPIC: Financial Analysis
+WHY: Gross profit is what remains after the direct cost of the goods sold is subtracted from sales. Operating expenses are subtracted later to find operating profit.
+---
+Q: If total liabilities rise while total assets stay the same, owner's equity:
+A) Rises
+B) Falls
+C) Stays the same
+D) Doubles
+ANS: B
+TOPIC: Financial Analysis
+WHY: From Assets = Liabilities + Equity, if liabilities increase with assets fixed, equity must decrease. The accounting equation must always balance.
+---
+Q: A company reaches its break-even point when:
+A) Revenue equals total costs
+B) Profit reaches its maximum
+C) Variable costs drop to zero
+D) Fixed costs are paid with a loan
+ANS: A
+TOPIC: Financial Analysis
+WHY: Break-even is the sales level where revenue exactly covers fixed plus variable costs, so profit is zero. Max profit occurs above break-even.
+---
+Q: Working capital is calculated as:
+A) Total assets minus total liabilities
+B) Cash plus inventory
+C) Current assets minus current liabilities
+D) Revenue minus expenses
+ANS: C
+TOPIC: Financial Analysis
+WHY: Working capital measures the short-term funds available to run day-to-day operations. Total assets minus total liabilities is total equity, not working capital.
+---
+Q: Which financial statement shows cash inflows and outflows over a period of time?
+A) Balance sheet
+B) Income statement
+C) Statement of owner's equity
+D) Statement of cash flows
+ANS: D
+TOPIC: Financial-Information Management
+WHY: The statement of cash flows tracks cash received and paid during the period. The income statement records revenues and expenses, not cash movement.
+---
+Q: The balance sheet reports a company's financial position:
+A) Over a full year
+B) At a specific point in time
+C) Only when the company starts
+D) For the next budget year
+ANS: B
+TOPIC: Financial-Information Management
+WHY: A balance sheet is a snapshot of assets, liabilities, and equity on one date. Income and cash flow statements cover a period of time instead.
+---
+Q: A budget that plans revenue and expenses for a full fiscal year is called a(n):
+A) Capital budget
+B) Sales forecast
+C) Operating budget
+D) Cash audit
+ANS: C
+TOPIC: Financial-Information Management
+WHY: An operating budget plans the day-to-day revenue and expenses for a period such as a year. A capital budget plans major long-term purchases like buildings and equipment.
+---
+Q: Which of the following is an asset on a balance sheet?
+A) Accounts payable
+B) Notes payable
+C) Owner's equity
+D) Accounts receivable
+ANS: D
+TOPIC: Financial-Information Management
+WHY: Accounts receivable is money customers owe the company, so it is a resource the company owns. Accounts payable and notes payable are liabilities, and equity is the owner's claim.
+---
+Q: Comparing your company's financial ratios with the industry average is called:
+A) Budgeting
+B) Benchmarking
+C) Auditing
+D) Forecasting
+ANS: B
+TOPIC: Financial-Information Management
+WHY: Benchmarking measures performance against a standard such as competitors or the industry average. Auditing checks records for accuracy; it is not a comparison with rivals.
+---
+Q: Which action best shows professionalism during a job interview?
+A) Arriving early with a printed resume
+B) Chewing gum to stay calm
+C) Using slang to sound friendly
+D) Checking your phone when a question is slow
+ANS: A
+TOPIC: Professional Development
+WHY: Arriving early and bringing a resume shows preparation and respect for the interviewer's time. Chewing gum, slang, and phone use all hurt a professional impression.
+---
+Q: Continuing education and industry certifications mainly help a finance professional to:
+A) Avoid working in teams
+B) Lower personal credit scores
+C) Reduce company sales
+D) Keep skills current and improve career prospects
+ANS: D
+TOPIC: Professional Development
+WHY: Certifications such as CFP or CPA show updated knowledge and open higher-level jobs. They do not replace teamwork or affect company sales directly.
+---
+Q: An effective way to build a professional network is to:
+A) Attend industry events and follow up with the contacts you meet
+B) Send connection requests only to strangers
+C) Avoid asking questions at meetings
+D) Work alone on every task
+ANS: A
+TOPIC: Professional Development
+WHY: Networking works through meeting people and building real relationships by following up. Staying isolated or contacting only strangers does not build trust.
+---
+Q: Which of the following is a SMART goal?
+A) "Do better in finance this year"
+B) "Make more money someday"
+C) "Study a lot more often"
+D) "Save $50 per month for 6 months toward a $300 emergency fund"
+ANS: D
+TOPIC: Professional Development
+WHY: A SMART goal is specific, measurable, achievable, relevant, and time-bound, like saving $50 a month for 6 months. The other goals have no clear amount or deadline.
+---
+Q: Which of the following is an example of a speculative risk?
+A) A fire damaging a warehouse
+B) An employee getting injured at work
+C) Buying stock that may lose value
+D) A car accident on a delivery route
+ANS: C
+TOPIC: Risk Management
+WHY: Speculative risk involves the chance of gain or loss, as with an investment. Fire, injury, and accidents can only cause loss, so they are pure risks.
+---
+Q: What is the best way for a business to manage the risk of a key employee leaving?
+A) Ignore the risk because it may never happen
+B) Cancel all insurance policies
+C) Stop documenting company procedures
+D) Cross-train other employees on essential tasks
+ANS: D
+TOPIC: Risk Management
+WHY: Cross-training makes sure critical tasks can still be done if one person leaves. Ignoring the risk or hiding procedures makes the business more vulnerable.
+---
+Q: Insurance transfers risk from the:
+A) Insurer to the policyholder
+B) Policyholder to the insurer
+C) Government to the business
+D) Customer to the bank
+ANS: B
+TOPIC: Risk Management
+WHY: The policyholder pays a premium, and the insurer agrees to cover specified losses. The risk moves to the insurer in exchange for that premium.
+---
+Q: Which of the following is an example of risk control rather than risk financing?
+A) Installing a fire sprinkler system
+B) Purchasing collision insurance
+C) Paying an insurance deductible
+D) Setting aside a cash reserve for losses
+ANS: A
+TOPIC: Risk Management
+WHY: Risk control tries to prevent or reduce losses, like a sprinkler putting out a fire. Insurance, deductibles, and reserves are risk financing because they pay for losses after they occur.
+---
+Q: Which institution is owned by its members and generally offers lower loan rates to those members?
+A) Commercial bank
+B) Investment bank
+C) Credit union
+D) Pension fund
+ANS: C
+TOPIC: Financial Institutions
+WHY: A credit union is a nonprofit financial cooperative owned by its members. Commercial banks are for-profit companies owned by shareholders.
+---
+Q: Which Federal Reserve tool is used most often to adjust the money supply in the short term?
+A) Raising federal income taxes
+B) Open market operations
+C) Setting stock market prices
+D) Printing paper checks
+ANS: B
+TOPIC: Financial Institutions
+WHY: Open market operations, the buying and selling of government securities, are the Fed's main day-to-day tool. Taxes are set by Congress, and the Fed does not set stock prices.

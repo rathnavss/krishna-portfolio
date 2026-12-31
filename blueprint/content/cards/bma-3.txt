@@ -1,0 +1,126 @@
+When should a business contact a customer after a complaint is resolved? | During a follow-up, to confirm the fix worked and show the customer that the business cares. | Customer Relations
+What is a satisfaction survey used for? | To measure how customers feel about a product or service and find areas to improve. | Customer Relations
+How does a positive customer experience affect a business's reputation? | Happy customers spread positive word of mouth, which improves the business's image and brings in new customers. | Customer Relations
+What is economics? | The study of how people and organizations use limited resources to produce and distribute goods and services. | Economics
+What is scarcity? | The condition in which resources are limited while wants are unlimited. | Economics
+What is opportunity cost? | The value of the next-best alternative given up when a choice is made. | Economics
+What is the law of demand? | As the price of a good rises, the quantity demanded falls, all other things held equal. | Economics
+What is the law of supply? | As the price of a good rises, the quantity supplied rises, all other things held equal. | Economics
+What is market equilibrium? | The point where quantity demanded equals quantity supplied, setting the market price. | Economics
+What is a shortage? | A situation in which quantity demanded is greater than quantity supplied at the current price. | Economics
+What is a surplus? | A situation in which quantity supplied is greater than quantity demanded at the current price. | Economics
+What is gross domestic product (GDP)? | The total market value of all final goods and services produced in a country in a given year. | Economics
+What is inflation? | A general and sustained rise in the price level of goods and services over time. | Economics
+What is deflation? | A general and sustained fall in the price level of goods and services. | Economics
+Who is hurt most by unexpected inflation? | People on fixed incomes and lenders, because their money buys less or is paid back in cheaper dollars. | Economics
+What is a recession? | A period of significant decline in economic activity lasting more than a few months. | Economics
+What is a budget surplus for a government? | When government revenue is greater than government spending in a given period. | Economics
+What is a budget deficit for a government? | When government spending is greater than government revenue in a given period. | Economics
+Which tool is fiscal policy? | Government decisions about taxes and spending. | Economics
+Which tool is monetary policy? | Central bank decisions about interest rates and the money supply. | Economics
+What are the four factors of production? | Land, labor, capital, and entrepreneurship. | Economics
+What is emotional intelligence? | The ability to recognize, understand, manage, and use emotions in yourself and others. | Emotional Intelligence
+What are the main components of emotional intelligence? | Self-awareness, self-regulation, motivation, empathy, and social skills. | Emotional Intelligence
+What is self-awareness? | Recognizing your own emotions, strengths, weaknesses, and how they affect others. | Emotional Intelligence
+What is self-regulation? | Managing your impulses and emotions so you respond thoughtfully instead of reacting. | Emotional Intelligence
+What is empathy? | The ability to understand and share the feelings of another person. | Emotional Intelligence
+What are social skills in emotional intelligence? | The ability to communicate, build relationships, and manage conflict well with others. | Emotional Intelligence
+Why does emotional intelligence matter for managers? | Managers who understand emotions build trust, resolve conflict better, and motivate their teams. | Emotional Intelligence
+How is a stressful situation at work best handled? | Staying calm, pausing, and choosing a professional response instead of reacting emotionally. | Emotional Intelligence
+What is constructive criticism? | Feedback that is specific, respectful, and focused on behavior and improvement rather than attacking the person. | Emotional Intelligence
+How should you respond to constructive criticism? | Listen without getting defensive, ask questions, thank the person, and act on the useful parts. | Emotional Intelligence
+What is a conflict? | A disagreement or clash between people with different goals, values, or interests. | Emotional Intelligence
+What is a win-win conflict resolution approach? | Finding a solution that meets the needs of both parties so each feels satisfied. | Emotional Intelligence
+What is a win-lose approach to conflict? | One party gets what it wants while the other party loses. | Emotional Intelligence
+What is an "I" message in conflict resolution? | A statement that describes your feelings and needs without blaming the other person, such as "I feel frustrated when...". | Emotional Intelligence
+What is a hostile work environment? | A workplace where harassment or intimidation makes it difficult for employees to do their jobs. | Emotional Intelligence
+What is burnout? | A state of physical and emotional exhaustion caused by long-term stress or overwork. | Emotional Intelligence
+What is a way to manage workplace stress? | Prioritize tasks, take breaks, set realistic goals, and ask for help when needed. | Emotional Intelligence
+Why is trust important in a team? | It helps members communicate openly, take risks, and rely on each other, which improves performance. | Emotional Intelligence
+What is a growth mindset? | The belief that abilities can be improved through effort, practice, and learning from mistakes. | Emotional Intelligence
+How can a manager motivate employees besides pay? | By recognizing good work, giving praise, offering growth opportunities, and involving them in decisions. | Emotional Intelligence
+How do you read nonverbal cues in a meeting? | Notice body language and facial expressions to sense how others feel and adjust your message. | Emotional Intelligence
+How should a difficult conversation be started? | In a calm, private setting with a clear statement of the issue, with the goal of finding a solution together. | Emotional Intelligence
+What is financial analysis? | Examining financial data and statements to judge a company's performance and make decisions. | Financial Analysis
+What are the four main financial statements? | Income statement, balance sheet, statement of cash flows, and statement of owners' equity. | Financial Analysis
+What does the income statement show? | Revenue and expenses over a period, and whether the company made a profit or loss. | Financial Analysis
+What does the balance sheet show? | A company's assets, liabilities, and owners' equity at a specific point in time. | Financial Analysis
+What is the accounting equation? | Assets equal liabilities plus owners' equity. | Financial Analysis
+What is the statement of cash flows? | A financial statement that shows cash inflows and outflows from operating, investing, and financing activities over a period. | Financial Analysis
+What is the current ratio? | Current assets divided by current liabilities, which measures a company's ability to pay short-term debts. | Financial Analysis
+Current assets are $150,000 and current liabilities are $75,000. What is the current ratio? | 2.0 (150,000 divided by 75,000). | Financial Analysis
+What does the debt-to-equity ratio measure? | How much a company uses debt compared with owners' equity, which shows financial leverage. | Financial Analysis
+What is return on investment (ROI)? | Net profit divided by the cost of the investment, expressed as a percentage. | Financial Analysis
+What is gross profit? | Revenue minus cost of goods sold. | Financial Analysis
+What is net profit? | Revenue minus all expenses, including cost of goods sold, operating expenses, interest, and taxes. | Financial Analysis
+What is a fixed asset? | A long-term resource such as land, buildings, or equipment used in operations and not sold to customers. | Financial Analysis
+What is a current asset? | An asset expected to be converted to cash or used within one year, such as inventory or accounts receivable. | Financial Analysis
+What is a liability? | A debt or obligation the business owes to others, such as loans or accounts payable. | Financial Analysis
+What is owners' equity? | The owner's claim on the assets of the business after all liabilities are subtracted. | Financial Analysis
+What is a profit margin? | Net income divided by revenue, showing how much profit the company keeps from each dollar of sales. | Financial Analysis
+What is amortization? | Spreading the cost of an intangible asset, such as a patent, over its useful life. | Financial Analysis
+What is information management? | Collecting, storing, organizing, and protecting information so it is accurate and available to the people who need it. | Information Management
+What is a database? | An organized collection of related data that can be searched, sorted, and updated. | Information Management
+What is a record in a database? | A complete set of information about one person, item, or transaction, made of fields. | Information Management
+What is a field in a database? | A single piece of data about an item, such as a last name or a phone number. | Information Management
+What is data validation? | Checking data for accuracy and completeness before it is entered or used. | Information Management
+What is data security? | Protecting information from unauthorized access, loss, or damage. | Information Management
+What is a firewall? | A security system that blocks unauthorized access to a computer network. | Information Management
+What is phishing? | A scam in which criminals trick people into giving up personal or financial information, often through fake emails. | Information Management
+What is a backup? | A saved copy of data kept in a separate place so it can be restored if the original is lost or damaged. | Information Management
+What is confidentiality of information? | Keeping private information secret and sharing it only with people who are authorized to see it. | Information Management
+Why is information accuracy important to a business? | Wrong information leads to poor decisions, wasted money, and lost customer trust. | Information Management
+What is the purpose of a management information system (MIS)? | To collect and report the information managers need to plan, control, and make decisions. | Information Management
+How can the spread of a computer virus be prevented? | Using updated antivirus software, avoiding unknown links, and keeping systems patched. | Information Management
+What is marketing? | The process of planning and executing the conception, pricing, promotion, and distribution of products to satisfy customer needs. | Marketing
+What are the four Ps of the marketing mix? | Product, price, place, and promotion. | Marketing
+What is target marketing? | Focusing marketing efforts on a specific group of customers with similar needs. | Marketing
+What is market segmentation? | Dividing a market into groups based on shared characteristics such as demographics or behavior. | Marketing
+What is a product's positioning? | The image a brand holds in customers' minds compared with competitors. | Marketing
+What is the product life cycle? | The stages a product goes through: introduction, growth, maturity, and decline. | Marketing
+What is branding? | Creating a name, symbol, and identity for a product that sets it apart from competitors. | Marketing
+What is a marketing channel? | The path a product takes from producer to final consumer. | Marketing
+What is professional development? | Activities that improve an employee's skills, knowledge, and career growth. | Professional Development
+What is a career ladder? | A series of jobs that show the steps for advancing in a career. | Professional Development
+What is networking? | Building professional relationships with people who can help with career information, advice, and opportunities. | Professional Development
+What is a mentor? | An experienced person who gives guidance and advice to someone with less experience. | Professional Development
+What is a professional portfolio? | A collection of work samples and achievements that shows a person's skills to employers. | Professional Development
+What is the purpose of a resume? | To summarize a person's education, experience, and skills to get an interview. | Professional Development
+What should a cover letter do? | Introduce the applicant, explain interest in the job, and show how the applicant's skills match the position. | Professional Development
+Why is continuing education important in business? | It keeps employees' skills current as technology, laws, and markets change. | Professional Development
+What is project management? | Planning, organizing, and managing resources to complete a project on time, within budget, and to scope. | Project Management
+What are the three project constraints (triple constraint)? | Scope, time, and cost. | Project Management
+What is a project charter? | A document that formally authorizes a project and states its purpose, goals, and boundaries. | Project Management
+What is a project scope? | The defined work and deliverables included in a project, and what is excluded. | Project Management
+What is scope creep? | When a project grows beyond its original goals because of unplanned changes or additions. | Project Management
+What is a milestone? | A significant point or event in a project that marks progress, with no duration of its own. | Project Management
+What is a deliverable? | A tangible product or result that must be produced by the end of a project or phase. | Project Management
+What is a work breakdown structure (WBS)? | A chart that divides a project into smaller tasks and work packages. | Project Management
+What is a project stakeholder? | Anyone who is affected by or has an interest in a project, such as customers, sponsors, or employees. | Project Management
+What is a risk register? | A document that lists project risks, their likelihood, impact, and planned responses. | Project Management
+What is a post-project review? | A meeting held after a project ends to evaluate results and identify lessons learned. | Project Management
+What is the role of a project manager? | Planning the work, leading the team, monitoring progress, and communicating with stakeholders. | Project Management
+What happens if a critical path task is delayed by two days? | The whole project is likely delayed by two days unless the delay can be recovered. | Project Management
+What is crashing a project schedule? | Adding resources or paying overtime to shorten the project duration, usually at a higher cost. | Project Management
+What is quality management? | The activities a company uses to ensure its products and services consistently meet or exceed customer expectations. | Quality Management
+What is quality? | The degree to which a product or service meets customer needs and expectations. | Quality Management
+What is continuous improvement? | An ongoing effort to find and make small improvements in processes, products, and services. | Quality Management
+What is a quality circle? | A small group of employees who meet regularly to find and solve work-related quality problems. | Quality Management
+What is root cause analysis? | A method for finding the underlying reason a problem occurs so it can be fixed permanently. | Quality Management
+What is a cause-and-effect (fishbone) diagram? | A chart used to identify the possible causes of a problem by grouping them into categories. | Quality Management
+What is a Pareto chart? | A bar chart that ranks causes by frequency, based on the idea that a few causes create most problems. | Quality Management
+What is a control chart? | A graph that tracks a process over time to show whether it stays within acceptable limits. | Quality Management
+What is a defect rate? | The percentage of products produced that fail to meet quality standards. | Quality Management
+What is reengineering? | Redesigning a business process from the ground up to achieve major improvements in cost, speed, or quality. | Quality Management
+What is customer-focused quality? | Defining quality by how well a product meets what the customer actually wants and values. | Quality Management
+What is risk management? | Identifying, assessing, and controlling risks to reduce the chance or impact of losses. | Risk Management
+What are the four ways to handle risk? | Avoid, reduce, transfer, and accept. | Risk Management
+What is risk avoidance? | Taking action to eliminate a risk completely by not doing the risky activity. | Risk Management
+What is risk transfer? | Shifting the financial impact of a risk to another party, such as by buying insurance. | Risk Management
+What is risk acceptance? | Choosing to live with a risk because the cost of reducing it is greater than the potential loss. | Risk Management
+What is insurance? | A contract in which a company pays for covered losses in exchange for regular payments called premiums. | Risk Management
+What is a deductible? | The amount the policyholder must pay out of pocket before insurance covers a claim. | Risk Management
+What is business interruption insurance? | Coverage that replaces lost income when a business must close temporarily because of a covered event. | Risk Management
+What is a surety bond? | A guarantee from a third party that a business will fulfill an obligation, such as completing a contract. | Risk Management
+What is an entrepreneur? | A person who starts and runs a business, takes on risk, and seeks opportunity for profit. | Entrepreneurship
+What is a business plan? | A written document that describes a business idea, its market, operations, and financial goals. | Entrepreneurship

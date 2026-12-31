@@ -1,0 +1,179 @@
+Q: A new business owner wants to protect the unique logo used on her products. Which form of intellectual property applies?
+A) Patent
+B) Copyright
+C) Trademark
+D) Trade secret
+ANS: C
+TOPIC: Entrepreneurship
+WHY: A trademark protects a word, name, symbol, or design that identifies goods, such as a logo. A patent protects inventions, and a copyright protects original creative works like songs and books.
+---
+Q: Which of these is a key part of a business plan's executive summary?
+A) A concise overview of the business concept and goals
+B) Detailed monthly bookkeeping entries
+C) The full list of employee tax forms
+D) A copy of every supplier receipt
+ANS: A
+TOPIC: Entrepreneurship
+WHY: The executive summary briefly presents the business idea, goals, and key points so a reader can understand the plan quickly. Bookkeeping details belong in the financial section, not the summary.
+---
+Q: What does a SWOT analysis identify for a new venture?
+A) Only the company's financial ratios
+B) Only customer complaints
+C) The four Ps of marketing
+D) Internal strengths and weaknesses plus external opportunities and threats
+ANS: D
+TOPIC: Entrepreneurship
+WHY: SWOT stands for Strengths, Weaknesses, Opportunities, and Threats. Strengths and weaknesses are internal, while opportunities and threats are external conditions.
+---
+Q: A small bakery wants to know the minimum number of cupcakes it must sell to cover all fixed and variable costs. Which tool should it use?
+A) Balance sheet
+B) Break-even analysis
+C) Bank reconciliation
+D) Payroll register
+ANS: B
+TOPIC: Operations
+WHY: Break-even analysis shows the sales quantity where total revenue equals total costs. A balance sheet shows financial position, not the break-even point.
+---
+Q: Which inventory method records the oldest costs as the first ones sold?
+A) LIFO
+B) Specific identification
+C) Weighted average
+D) FIFO
+ANS: D
+TOPIC: Operations
+WHY: FIFO means first in, first out, so the oldest inventory costs are recorded as the first costs of goods sold. LIFO does the opposite and records the newest costs first.
+---
+Q: A furniture maker builds each piece only after a customer places an order. Which production approach is this?
+A) Make-to-order
+B) Make-to-stock
+C) Mass production
+D) Continuous production
+ANS: A
+TOPIC: Operations
+WHY: Make-to-order production starts only after a customer order arrives, which reduces finished-goods inventory. Make-to-stock builds goods in advance to fill expected demand.
+---
+Q: A company has current assets of $60,000 and current liabilities of $25,000. What is its current ratio?
+A) 0.42
+B) 1.40
+C) 2.40
+D) 3.50
+ANS: C
+TOPIC: Financial Analysis
+WHY: The current ratio is current assets divided by current liabilities: $60,000 divided by $25,000 equals 2.40. Dividing liabilities by assets gives 0.42, which is the wrong order.
+---
+Q: Which financial statement shows revenues and expenses over a specific period?
+A) Balance sheet
+B) Income statement
+C) Statement of owner's equity
+D) Trial balance
+ANS: B
+TOPIC: Financial Analysis
+WHY: The income statement reports revenues minus expenses to show net income or loss for a period. A balance sheet shows assets, liabilities, and equity at one point in time.
+---
+Q: An entrepreneur invests $10,000 of her own money in her business. On the balance sheet, this increases:
+A) Liabilities
+B) Expenses
+C) Revenue
+D) Owner's equity
+ANS: D
+TOPIC: Financial Analysis
+WHY: An owner's investment increases the owner's equity in the business. It is not a liability because the business does not owe the money to a creditor, and it is not revenue from sales.
+---
+Q: Dividing a market into groups based on age, income, and education is called:
+A) Demographic segmentation
+B) Geographic segmentation
+C) Product positioning
+D) Mass marketing
+ANS: A
+TOPIC: Marketing
+WHY: Demographic segmentation uses population characteristics such as age, income, and education. Geographic segmentation uses location instead of personal characteristics.
+---
+Q: Before writing a marketing plan, a new coffee shop should first:
+A) Buy advertising space
+B) Hire additional staff
+C) Identify its target market
+D) Build a company website
+ANS: C
+TOPIC: Marketing
+WHY: A marketing plan starts with knowing who the target market is, because product, price, place, and promotion decisions depend on those customers. Advertising and websites are tactics chosen after the target is clear.
+---
+Q: What is a niche market?
+A) A market with no competition at all
+B) A small, specialized segment of a market
+C) The largest market for a product
+D) A market controlled by the government
+ANS: B
+TOPIC: Marketing
+WHY: A niche market is a small, focused segment with specific needs that larger firms may not serve. It is smaller than the mass market, and competitors often still exist.
+---
+Q: A start-up wants to collect data directly from potential customers about a new product idea. Which method gives primary marketing research?
+A) Government census data
+B) Industry trade reports
+C) Competitor websites
+D) A customer survey the start-up designs
+ANS: D
+TOPIC: Marketing-Information Management
+WHY: Primary research is collected first-hand for the specific problem, such as a survey the company writes and sends out. Census data and trade reports are secondary data because someone else already gathered them.
+---
+Q: Which of the following is secondary marketing research data?
+A) Published sales statistics from a trade association
+B) Responses from the company's own focus group
+C) Results from a survey the owner designed
+D) Observations recorded by the owner's staff
+ANS: A
+TOPIC: Marketing-Information Management
+WHY: Secondary data already exist because another organization collected them, such as a trade association's published statistics. Focus groups, designed surveys, and staff observations are primary research.
+---
+Q: The stage of the product life cycle in which sales peak and then begin to level off is:
+A) Introduction
+B) Growth
+C) Maturity
+D) Decline
+ANS: C
+TOPIC: Product/Service Management
+WHY: In the maturity stage, sales reach their peak and then flatten as the market becomes saturated. The growth stage has rapidly rising sales, and decline has falling sales.
+---
+Q: Which element of the product mix refers to the number of product lines a company offers?
+A) Depth
+B) Width
+C) Consistency
+D) Positioning
+ANS: B
+TOPIC: Product/Service Management
+WHY: Width describes how many different product lines a company carries. Depth describes how many items, versions, or variations are offered within each product line.
+---
+Q: A new business offers a free trial to the first 50 customers. This is an example of:
+A) Personal selling
+B) Public relations
+C) Direct mail
+D) Sales promotion
+ANS: D
+TOPIC: Promotion
+WHY: A free trial is a short-term incentive designed to encourage purchases, which is a sales promotion. Public relations builds goodwill through unpaid media coverage, not a limited-time offer.
+---
+Q: The first step in the personal selling process is usually to:
+A) Prospect and qualify customers
+B) Handle objections
+C) Close the sale
+D) Follow up after the sale
+ANS: A
+TOPIC: Selling
+WHY: A salesperson must first find potential customers and qualify them before approaching them. Handling objections, closing, and follow-up all happen later in the process.
+---
+Q: A company prices a new product low to gain market share quickly. This strategy is called:
+A) Price skimming
+B) Prestige pricing
+C) Penetration pricing
+D) Bundle pricing
+ANS: C
+TOPIC: Pricing
+WHY: Penetration pricing sets a low introductory price to attract buyers and build market share fast. Price skimming does the opposite by starting with a high price and lowering it later.
+---
+Q: A business that buys products from manufacturers and sells them to retailers is a:
+A) Retailer
+B) Wholesaler
+C) Consumer
+D) Franchisee
+ANS: B
+TOPIC: Channel Management
+WHY: A wholesaler is a middleman that buys in large quantities from producers and sells to retailers or other businesses. A retailer sells directly to the final consumer.

@@ -1,0 +1,207 @@
+---
+Q: A sporting goods store wants to learn why customers leave without buying. Which research method is best for this purpose?
+A) Secondary data from industry reports
+B) Exit surveys of customers who did not buy
+C) The store's past sales records
+D) A competitor's social media advertisements
+ANS: B
+TOPIC: Marketing-Information Management
+WHY: Exit surveys collect primary data directly from the people who left, so they reveal the actual reasons. Past sales records and industry reports cannot explain why an individual customer walked out.
+---
+Q: Which of the following is an example of primary marketing data?
+A) U.S. Census Bureau population figures
+B) An industry trade journal article
+C) A survey the business conducts with its own customers
+D) A government economic report
+ANS: C
+TOPIC: Marketing-Information Management
+WHY: Primary data are collected first-hand by the business for its own specific purpose. Census figures, trade articles, and government reports are secondary data because someone else already collected them.
+---
+Q: A marketer divides a market by age, income, and lifestyle. This process is called:
+A) Mass marketing
+B) Product positioning
+C) Test marketing
+D) Market segmentation
+ANS: D
+TOPIC: Marketing-Information Management
+WHY: Market segmentation is the process of dividing a broad market into smaller groups with shared characteristics. Positioning and test marketing happen after segmentation, not instead of it.
+---
+Q: Which research method uses a small group of people led by a moderator to discuss a product in depth?
+A) Scanner data analysis
+B) Mail survey
+C) Focus group
+D) Mystery shopping
+ANS: C
+TOPIC: Marketing-Information Management
+WHY: A focus group gathers detailed opinions and feelings from a small guided discussion. Scanner data and surveys collect numbers or short answers rather than in-depth discussion.
+---
+Q: Which stage of the product life cycle is marked by rising sales and growing competition?
+A) Introduction
+B) Maturity
+C) Growth
+D) Decline
+ANS: C
+TOPIC: Product/Service Management
+WHY: In the growth stage sales climb quickly and competitors enter the market. Maturity comes later, when sales level off and competition is most intense.
+---
+Q: A company sells shampoo, conditioner, and styling gel. Together these related products form a:
+A) Product line
+B) Product mix
+C) Brand extension
+D) Marketing mix
+ANS: A
+TOPIC: Product/Service Management
+WHY: A product line is a group of closely related products offered by one company. The product mix is the total of all product lines the company sells.
+---
+Q: Adding a new flavor to an existing snack brand is an example of:
+A) Brand extension
+B) Licensing
+C) Co-branding
+D) Line extension
+ANS: D
+TOPIC: Product/Service Management
+WHY: A line extension adds a new item within an existing product line. A brand extension would use the brand name in a different product category, such as snacks sold as clothing.
+---
+Q: In the new-product development process, which step comes directly after idea generation?
+A) Test marketing
+B) Product launch
+C) Business analysis
+D) Idea screening
+ANS: D
+TOPIC: Product/Service Management
+WHY: Ideas are filtered in idea screening before money is spent on business analysis and test marketing. Screening removes weak ideas early to avoid wasting resources.
+---
+Q: Which element of the promotional mix involves paying for nonpersonal communication through mass media?
+A) Personal selling
+B) Advertising
+C) Sales promotion
+D) Public relations
+ANS: B
+TOPIC: Promotion
+WHY: Advertising is paid, nonpersonal promotion delivered through media such as TV, radio, and online platforms. Publicity is not paid for, and personal selling is face-to-face.
+---
+Q: A short-term incentive such as a coupon or a mail-in rebate is an example of:
+A) Publicity
+B) Advertising
+C) Sales promotion
+D) Personal selling
+ANS: C
+TOPIC: Promotion
+WHY: Sales promotions give buyers a short-term reason to act now. Advertising builds awareness over time and is not a short-term incentive.
+---
+Q: A manufacturer gives retailers a display allowance to encourage them to stock and feature its product. This is:
+A) A pull strategy
+B) Institutional advertising
+C) Publicity
+D) A push strategy
+ANS: D
+TOPIC: Promotion
+WHY: A push strategy directs promotional effort at channel members so they will stock and sell the product. A pull strategy aims promotion at final consumers to create demand.
+---
+Q: Which step of the personal selling process comes immediately after handling objections?
+A) Closing the sale
+B) Prospecting
+C) The approach
+D) The preapproach
+ANS: A
+TOPIC: Selling
+WHY: Once objections are answered, the salesperson asks for the sale. Prospecting and the preapproach happen at the start of the process, before contact with the customer.
+---
+Q: A customer mostly cares about saving time. Which statement to this customer is a benefit rather than a feature?
+A) "The blender has a 20-inch blade."
+B) "The blender is made of stainless steel."
+C) "The blender cuts prep time in half so you can serve more customers each hour."
+D) "The blender weighs four pounds."
+ANS: C
+TOPIC: Selling
+WHY: A benefit explains what the feature does for the customer. Blade size, material, and weight are features; they do not by themselves show the customer the value.
+---
+Q: A company prices a new product low to gain market share quickly. This strategy is called:
+A) Price skimming
+B) Penetration pricing
+C) Prestige pricing
+D) Bundle pricing
+ANS: B
+TOPIC: Pricing
+WHY: Penetration pricing sets a low introductory price to build sales volume and market share fast. Price skimming does the opposite by starting high.
+---
+Q: A pizza shop sets its price by adding a desired profit to the cost of making the pizza. This is:
+A) Competition-based pricing
+B) Value-based pricing
+C) Cost-plus pricing
+D) Loss-leader pricing
+ANS: C
+TOPIC: Pricing
+WHY: Cost-plus pricing starts with the cost of the product and adds a markup. Competition-based and value-based pricing rely on rival prices or what customers believe the product is worth.
+---
+Q: A business buys large quantities from producers and sells them to retailers. This business is a:
+A) Retailer
+B) Agent
+C) Broker
+D) Wholesaler
+ANS: D
+TOPIC: Channel Management
+WHY: A wholesaler buys in bulk and resells to retailers or other businesses. An agent or broker arranges sales but usually does not take ownership of the goods.
+---
+Q: Intensive distribution is most appropriate for which type of product?
+A) Luxury watches
+B) Convenience goods such as gum and soda
+C) Custom-built machinery
+D) Fine jewelry
+ANS: B
+TOPIC: Channel Management
+WHY: Intensive distribution places products in as many outlets as possible, which suits low-cost items people buy often and quickly. Luxury and custom products usually use exclusive or selective distribution.
+---
+Q: A customer complains about a late delivery. What is the best first step for the business?
+A) Explain the company's refund policy in detail
+B) Offer a discount before hearing the problem
+C) Listen carefully and acknowledge the problem
+D) Explain that the shipping company is to blame
+ANS: C
+TOPIC: Customer Relations
+WHY: Listening and acknowledging the complaint shows respect and helps the business learn the real issue. Deflecting blame or rushing to a policy makes the customer feel ignored.
+---
+Q: Opportunity cost is best defined as:
+A) The money spent on a purchase
+B) The value of the next-best alternative given up
+C) The total fixed cost of running a business
+D) The price charged to customers
+ANS: B
+TOPIC: Economics
+WHY: Opportunity cost is what you give up when you choose one option over another. The price paid is the accounting cost; the lost alternative is the opportunity cost.
+---
+Q: A store has revenue of $50,000 and expenses of $42,000. What is its profit?
+A) $8,000
+B) $42,000
+C) $92,000
+D) $4,000
+ANS: A
+TOPIC: Financial Analysis
+WHY: Profit is revenue minus expenses: $50,000 minus $42,000 equals $8,000. Adding the two numbers would give total cash flow through the business, not profit.
+---
+Q: In business writing, the "you" attitude means:
+A) Using industry jargon to sound expert
+B) Writing from the reader's point of view and focusing on the reader's needs
+C) Using long paragraphs to include every detail
+D) Placing the main point at the very end
+ANS: B
+TOPIC: Communications
+WHY: The "you" attitude puts the reader's interests and perspective first. Jargon and buried main points make a message harder for the reader to use.
+---
+Q: Emotional intelligence in the workplace is the ability to:
+A) Memorize product facts quickly
+B) Increase sales in a short time
+C) Win arguments with coworkers
+D) Recognize and manage your own emotions and understand the feelings of others
+ANS: D
+TOPIC: Emotional Intelligence
+WHY: Emotional intelligence covers self-awareness, self-control, and empathy for others. Winning arguments or memorizing facts does not describe managing emotions.
+---
+Q: The Federal Trade Commission mainly protects consumers from:
+A) Unfair or deceptive trade practices
+B) Unsafe workplace conditions
+C) Environmental pollution
+D) Bank failures
+ANS: A
+TOPIC: Business Law
+WHY: The FTC enforces consumer protection laws against deceptive advertising and unfair business practices. Workplace safety is handled by OSHA and bank failures by other regulators.

@@ -1,0 +1,179 @@
+Q: What is the process of buying the materials and services a business needs to operate called?
+A) Marketing
+B) Purchasing
+C) Auditing
+D) Distributing
+ANS: B
+TOPIC: Operations
+WHY: Purchasing is the operations function that obtains the goods and services a business needs. Marketing promotes and sells products, and auditing checks financial records.
+---
+Q: Which statement best describes just-in-time (JIT) inventory?
+A) Ordering large amounts of stock a few times a year
+B) Keeping extra safety stock in case of delays
+C) Buying only from the supplier with the lowest price
+D) Ordering materials just before they are needed in production
+ANS: D
+TOPIC: Operations
+WHY: Just-in-time inventory aims to reduce holding costs by receiving materials just before they are used. JIT works best when suppliers are reliable, because there is little backup stock.
+---
+Q: Which tool shows the sequence of steps in a work process, including where delays happen?
+A) Process flowchart
+B) Balance sheet
+C) Organizational chart
+D) Press release
+ANS: A
+TOPIC: Operations
+WHY: A process flowchart maps each step of a process so workers can find bottlenecks and delays. An organizational chart shows who reports to whom, not the flow of work.
+---
+Q: Which of these is a fixed cost for a manufacturer, no matter how many units it produces?
+A) Raw materials
+B) Hourly wages of production workers
+C) Monthly warehouse rent
+D) Packaging for each unit
+ANS: C
+TOPIC: Operations
+WHY: Fixed costs stay the same within a relevant range of production, such as monthly rent. Raw materials, hourly production wages, and packaging are variable costs that rise with output.
+---
+Q: Lean production mainly focuses on:
+A) Increasing inventory levels
+B) Adding more steps to each task
+C) Hiring more managers at every level
+D) Reducing waste and improving efficiency
+ANS: D
+TOPIC: Operations
+WHY: Lean production seeks to cut waste such as excess inventory, waiting time, and defects while adding value for customers. Building up extra inventory is the opposite of lean thinking.
+---
+Q: A business's plan for how it will compete and reach its long-term goals is its:
+A) Strategy
+B) Roster
+C) Invoice
+D) Slogan
+ANS: A
+TOPIC: Strategic Management
+WHY: Strategy is the overall plan that guides how a business competes and uses its resources to reach long-term goals. A slogan is only a short phrase used in advertising.
+---
+Q: A SWOT analysis examines strengths, weaknesses, opportunities, and:
+A) Turnover
+B) Targets
+C) Threats
+D) Timeline
+ANS: C
+TOPIC: Strategic Management
+WHY: SWOT stands for Strengths, Weaknesses, Opportunities, and Threats. Threats and opportunities are external factors, while strengths and weaknesses are internal.
+---
+Q: Which practice best helps a company keep knowledge when an experienced employee retires?
+A) Delete the employee's old files
+B) Document processes and train others before the employee leaves
+C) Give the employee a large bonus
+D) Reduce communication between teams
+ANS: B
+TOPIC: Knowledge Management
+WHY: Documenting processes and cross-training capture the employee's knowledge so it stays with the company. A bonus may reward the employee but does not preserve what she knows.
+---
+Q: Which of these is an example of on-the-job training?
+A) A printed employee handbook
+B) A company newsletter
+C) A job posting on a website
+D) A mentor guiding a new employee during real work tasks
+ANS: D
+TOPIC: Human Resources Management
+WHY: On-the-job training happens while the employee performs actual work under guidance. A handbook is a reference document, not hands-on training.
+---
+Q: A job description usually includes:
+A) The company's current stock price
+B) Duties, responsibilities, and qualifications for a position
+C) The paychecks of all employees
+D) The company's marketing plan
+ANS: B
+TOPIC: Human Resources Management
+WHY: A job description explains what the job involves and what qualifications a worker needs. It does not list other employees' pay or the company's stock price.
+---
+Q: Which federal law requires most employers to provide safe working conditions and protect workers from hazards?
+A) Sherman Antitrust Act
+B) Equal Pay Act
+C) Occupational Safety and Health Act (OSHA)
+D) Fair Credit Reporting Act
+ANS: C
+TOPIC: Human Resources Management
+WHY: OSHA sets workplace safety standards and requires employers to protect workers from hazards. The Sherman Antitrust Act deals with competition, not workplace safety.
+---
+Q: A contract in which one party agrees not to reveal confidential business information is a:
+A) Non-disclosure agreement
+B) Lease agreement
+C) Purchase order
+D) Promissory note
+ANS: A
+TOPIC: Business Law
+WHY: A non-disclosure agreement (NDA) keeps confidential information private. A lease covers renting property, and a promissory note is a written promise to repay a loan.
+---
+Q: Which law prohibits employment discrimination based on race, color, religion, sex, or national origin?
+A) Sherman Antitrust Act
+B) Sarbanes-Oxley Act
+C) Clean Air Act
+D) Civil Rights Act of 1964 (Title VII)
+ANS: D
+TOPIC: Business Law
+WHY: Title VII of the Civil Rights Act of 1964 bans job discrimination based on race, color, religion, sex, or national origin. The Clean Air Act controls pollution, not hiring.
+---
+Q: Which is the most professional way to communicate bad news to a customer?
+A) Ignore the customer until they stop calling
+B) Explain the situation clearly and offer a solution
+C) Blame another employee
+D) Send an angry email
+ANS: B
+TOPIC: Communications
+WHY: Professional communication is honest, clear, and focused on solutions. Blaming others or ignoring the customer damages trust and makes the problem worse.
+---
+Q: A store's policy that allows customers to return a product within 30 days with a receipt is an example of:
+A) Trade credit
+B) Sales promotion
+C) A customer service policy
+D) Brand licensing
+ANS: C
+TOPIC: Customer Relations
+WHY: A return policy sets service standards that shape the customer experience. Sales promotion is a short-term incentive such as a coupon, not a standing service rule.
+---
+Q: In a market economy, prices are mainly set by:
+A) Supply and demand
+B) A central government agency
+C) One large seller
+D) Labor unions alone
+ANS: A
+TOPIC: Economics
+WHY: In a market economy, buyers and sellers interact and prices adjust based on supply and demand. Government price setting is a feature of a command economy.
+---
+Q: A manager notices that a team member is upset after making a mistake. What is the best first step?
+A) Ignore it and hope it goes away
+B) Tell the whole team about the mistake
+C) Assign the employee more work
+D) Listen with empathy, then discuss how to fix the issue
+ANS: D
+TOPIC: Emotional Intelligence
+WHY: Empathy and open communication help the employee feel supported and focus on correcting the problem. Publicly embarrassing the employee damages trust.
+---
+Q: A business has total assets of $250,000 and total liabilities of $90,000. What is its owner's equity?
+A) $90,000
+B) $250,000
+C) $160,000
+D) $340,000
+ANS: C
+TOPIC: Financial Analysis
+WHY: Using Assets = Liabilities + Owner's Equity, equity equals $250,000 minus $90,000, or $160,000. Adding the numbers gives $340,000, which is incorrect.
+---
+Q: What is the best reason to back up business data regularly?
+A) To make files larger
+B) To recover important information if a device fails
+C) To slow down the network
+D) To avoid paying for software
+ANS: B
+TOPIC: Information Management
+WHY: Backups allow a business to restore important files after a computer crash, theft, or cyberattack. Backups protect data; they do not make it larger or replace software licensing.
+---
+Q: In a project schedule, the critical path is:
+A) The longest sequence of dependent tasks, which sets the shortest time to finish the project
+B) The shortest task on the list
+C) Any task that can be delayed without affecting the finish date
+D) The total budget for the project
+ANS: A
+TOPIC: Project Management
+WHY: The critical path is the longest chain of dependent tasks and determines the minimum project duration. Any delay on a critical-path task delays the whole project.

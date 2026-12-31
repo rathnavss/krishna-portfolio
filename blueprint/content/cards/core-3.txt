@@ -1,0 +1,130 @@
+What is capacity in a contract? | The legal ability of a person to understand and enter a contract, such as being of legal age and mentally sound. | Business Law
+Why is a contract with a minor often voidable? | The law protects minors, so they can usually cancel the contract. | Business Law
+What is legality in a contract? | The contract's purpose must be lawful. An agreement to do something illegal is not enforceable. | Business Law
+What is a breach of contract? | Failing to do what was promised in a contract without a legal excuse. | Business Law
+What is a remedy? | The legal solution a court gives to the harmed party, such as money damages. | Business Law
+What are liquidated damages? | An amount of money agreed upon in advance and paid if a contract is breached. | Business Law
+What is a tort? | A wrongful act or negligence that harms another person or their property and is not a crime. | Business Law
+What is negligence? | Failure to use reasonable care, which causes harm to another person. | Business Law
+What is product liability? | The legal responsibility of a business for harm caused by a defective product. | Business Law
+What is a warranty? | A promise by a seller about the quality or condition of a product. | Business Law
+What is an implied warranty? | A warranty created automatically by law, such as that a product works for its normal purpose. | Business Law
+What is the Better Business Bureau (BBB)? | A private organization that collects complaints and builds trust between businesses and customers. | Business Law
+What is antitrust law? | Laws that protect competition by stopping monopolies and unfair business practices. | Business Law
+What is intellectual property? | Creations of the mind, such as inventions, brands, and written works, that are protected by law. | Business Law
+What does a patent protect? | An invention, giving the inventor the exclusive right to make and sell it for a set time. | Business Law
+What does a trademark protect? | A brand name, logo, or slogan that identifies a business or product. | Business Law
+What does a copyright protect? | Original works such as books, music, and art. | Business Law
+What is business ethics? | The standards of right and wrong that guide behavior in business. | Business Law
+What is a conflict of interest? | A situation where a person's personal interest could unfairly affect their work duties. | Business Law
+What is whistleblowing? | Reporting illegal or unethical behavior inside an organization to people who can act on it. | Business Law
+What is operations? | The part of a business that turns inputs into goods and services. | Operations
+What is production? | The process of making goods or providing services from resources. | Operations
+What is inventory? | The goods and materials a business keeps on hand for sale or use. | Operations
+What is just-in-time (JIT) inventory? | Ordering materials only as needed so little or no inventory is stored. | Operations
+What is a benefit of just-in-time inventory? | Lower storage costs and less money tied up in inventory. | Operations
+What is a risk of just-in-time inventory? | A delay from a supplier can stop production because there is no backup stock. | Operations
+What is quality control? | Checking products to make sure they meet standards. | Operations
+What is total quality management (TQM)? | A method where every employee works to improve quality and satisfy customers continuously. | Operations
+What is Six Sigma? | A data-based method to reduce defects and variation in a process. | Operations
+What is a supply chain? | All the steps and businesses that move a product from raw materials to the final customer. | Operations
+What is logistics? | Planning and managing the movement and storage of goods and materials. | Operations
+What is a supplier? | A business that provides materials or products to another business. | Operations
+What is capacity? | The maximum amount a business can produce in a set time with its current resources. | Operations
+What is a bottleneck? | The step in a process that slows everything down because it has the least capacity. | Operations
+How do you fix a bottleneck? | Add workers, equipment, or time at that step, or move work to another step. | Operations
+What is lean production? | A method that focuses on reducing waste while still meeting customer needs. | Operations
+What is waste in operations? | Any step that uses resources but does not add value for the customer. | Operations
+What is a workflow? | The series of steps needed to complete a task or process. | Operations
+What is scheduling? | Planning when tasks, workers, and equipment will be used. | Operations
+What is safety in the workplace? | Rules and practices that protect workers from injury, often enforced by OSHA in the United States. | Operations
+What is OSHA? | The Occupational Safety and Health Administration, the US agency that sets and enforces workplace safety rules. | Operations
+What is a purchase order? | A document a buyer sends to a seller to request goods on stated terms. | Operations
+What is an invoice? | A bill from a seller that lists goods or services sold and the amount due. | Operations
+What is a packing slip? | A list inside a shipment that shows what items are included. | Operations
+Why is accurate inventory tracking important? | It prevents running out of stock and avoids tying up money in extra stock. | Operations
+What is risk? | The chance that a loss or unwanted event will happen. | Risk Management
+What is risk management? | The process of identifying, assessing, and handling risks to a business. | Risk Management
+What are the four main ways to handle risk? | Avoid, reduce, transfer, and retain the risk. | Risk Management
+What does it mean to avoid a risk? | Stop the activity that causes the risk, such as not selling a dangerous product. | Risk Management
+What does it mean to reduce a risk? | Take steps to lower the chance or size of a loss, such as adding safety training. | Risk Management
+What does it mean to transfer a risk? | Shift the risk to someone else, usually by buying insurance. | Risk Management
+What does it mean to retain a risk? | Accept the risk and plan to pay for any loss yourself. | Risk Management
+What is insurance? | A contract where a company pays for certain losses in exchange for regular payments. | Risk Management
+What is a premium? | The amount a person or business pays for an insurance policy, usually monthly or yearly. | Risk Management
+What is a deductible? | The amount the insured person must pay out of pocket before insurance covers a loss. | Risk Management
+What is a policy limit? | The most an insurance company will pay for a covered loss. | Risk Management
+What is an economic risk? | A risk caused by changes in the economy, such as inflation or a recession. | Risk Management
+What is a natural risk? | A risk caused by nature, such as floods, storms, or earthquakes. | Risk Management
+What is a human risk? | A risk caused by people, such as theft, fraud, accidents, or poor decisions. | Risk Management
+What is liability insurance? | Insurance that covers a business if it is sued for harm to others. | Risk Management
+Why does a business need a business interruption plan? | To keep operating or recover quickly if a disaster stops normal business. | Risk Management
+What is business continuity planning? | Preparing backup plans, supplies, and locations so a business can keep running during a crisis. | Risk Management
+What is a risk assessment? | A review that identifies possible risks and rates how likely and how serious each one is. | Risk Management
+What is a contingency plan? | A backup plan that tells a business what to do if an unexpected event happens. | Risk Management
+Why do businesses require employees to follow safety rules? | To reduce human risk such as accidents and to meet legal safety standards. | Risk Management
+What is cybersecurity risk? | The risk of data loss or theft from hacking, phishing, or weak passwords. | Risk Management
+What is a simple way a business can reduce cybersecurity risk? | Train employees, use strong passwords, update software, and back up data. | Risk Management
+What is human resources management? | The work of recruiting, training, and supporting employees to meet business goals. | Human Resources Management
+What is recruiting? | Finding and attracting qualified people to apply for a job. | Human Resources Management
+What is job analysis? | The process of studying a job to list its duties, skills, and working conditions. | Human Resources Management
+What is a job description? | A written summary of a job's title, duties, and requirements. | Human Resources Management
+What is onboarding? | Training and support for new employees to help them adjust to the job and company. | Human Resources Management
+What is on-the-job training? | Learning a job by doing it under the guidance of an experienced worker. | Human Resources Management
+What is a performance appraisal? | A formal review of an employee's work, usually done once or twice a year. | Human Resources Management
+What is compensation? | The pay and benefits an employee receives for their work. | Human Resources Management
+What is a wage? | Pay based on the number of hours worked or the amount produced. | Human Resources Management
+What is a salary? | A fixed amount of pay for a set period, such as per year, no matter how many hours are worked. | Human Resources Management
+What are employee benefits? | Extra items given to employees beyond pay, such as health insurance or paid vacation. | Human Resources Management
+What is employee turnover? | The rate at which employees leave a business and are replaced. | Human Resources Management
+What is a high turnover rate often a sign of? | Possible problems with pay, management, or working conditions. | Human Resources Management
+What is the Fair Labor Standards Act (FLSA)? | The US law that sets minimum wage, overtime rules, and limits on child labor. | Human Resources Management
+What is the Equal Employment Opportunity Commission (EEOC)? | The US agency that enforces laws against job discrimination. | Human Resources Management
+What is discrimination in the workplace? | Treating a worker unfairly because of traits such as race, age, sex, or religion. | Human Resources Management
+What is sexual harassment? | Unwelcome sexual comments or behavior that makes the workplace hostile or offensive. | Human Resources Management
+What is a labor union? | A group of workers who join together to bargain with employers about pay and conditions. | Human Resources Management
+What is collective bargaining? | The process where a union and employer negotiate a contract on wages and working conditions. | Human Resources Management
+What is workplace diversity? | Having employees with different backgrounds, skills, and perspectives in a company. | Human Resources Management
+What is strategic management? | The process of setting long-term goals and plans to reach them. | Strategic Management
+What is a mission statement? | A short statement of a business's purpose and what it does for customers. | Strategic Management
+What is a vision statement? | A statement of where the business wants to be in the future. | Strategic Management
+What is a SMART goal? | A goal that is specific, measurable, achievable, relevant, and time-bound. | Strategic Management
+Why are SMART goals better than vague goals? | They are clear and measurable, so progress can be tracked. | Strategic Management
+What is a strategy? | A plan of action a business uses to reach its goals and beat competitors. | Strategic Management
+What is a strategic plan? | A long-term plan that sets a business's direction, usually for three to five years. | Strategic Management
+What is a tactical plan? | A short-term plan that sets the specific actions needed to carry out a strategy. | Strategic Management
+What is a competitive advantage? | A factor that lets a business perform better than its competitors, such as lower costs or better quality. | Strategic Management
+What is a core value? | A basic belief that guides how a business and its employees act. | Strategic Management
+What is a key performance indicator (KPI)? | A measure used to track how well a business is reaching its goals. | Strategic Management
+What is a benchmark? | A standard set by looking at the best practices of other businesses to compare and improve performance. | Strategic Management
+What is a decision-making model? | A step-by-step process for choosing the best option, such as defining the problem, listing options, and evaluating them. | Strategic Management
+What is the first step in solving a business problem? | Define the problem clearly. | Strategic Management
+Why is it important for all employees to understand the mission statement? | It helps them make decisions that support the same goals. | Strategic Management
+What is organizational structure? | The way a business divides work, sets authority, and coordinates its people. | Strategic Management
+What is information management? | The process of collecting, storing, organizing, and using information to help a business. | Information Management
+What is the difference between data and information? | Data are raw facts and figures. Information is data that has been organized and given meaning. | Information Management
+What is a database? | An organized collection of related data that can be searched and updated easily. | Information Management
+What is data confidentiality? | Keeping private information secret and available only to people with the right to see it. | Information Management
+What is information security? | Protecting data from loss, theft, or damage. | Information Management
+What is a password best practice? | Use long, unique passwords and never share them. | Information Management
+What is phishing? | A scam that tricks people into giving private information through fake emails or websites. | Information Management
+What is a data backup? | A copy of important files kept in a safe place so data can be restored if lost. | Information Management
+Why should a business back up its data often? | A device failure, theft, or cyber attack could otherwise destroy important records. | Information Management
+What is cloud storage? | Keeping files on internet servers so they can be reached from different devices. | Information Management
+What is a record retention policy? | Rules that state how long a business keeps different types of documents and when to destroy them. | Information Management
+Why should businesses limit who can access sensitive data? | It lowers the risk of leaks and mistakes. | Information Management
+What is professional development? | Learning and training that improve a person's skills and career growth. | Professional Development
+What is a resume? | A short written summary of a person's education, skills, and work experience. | Professional Development
+What is a cover letter? | A letter sent with a resume that explains why the applicant wants the job and fits the company. | Professional Development
+What is a career portfolio? | A collection of work samples and achievements that shows a person's skills. | Professional Development
+What is time management? | Planning and controlling how you spend your time to finish tasks efficiently. | Professional Development
+What is a to-do list? | A written list of tasks to complete, often ordered by importance. | Professional Development
+What is prioritization? | Deciding which tasks are most important and should be done first. | Professional Development
+Why is continuing education useful in a career? | It keeps skills current and can open new career opportunities. | Professional Development
+What is an entrepreneur? | A person who starts and runs a business, takes on risk, and tries to make a profit. | Entrepreneurship
+What is a business plan? | A written document that describes a business idea, its market, and financial plans. | Entrepreneurship
+What is a small business? | A business that is independently owned, operates on a small scale, and is not dominant in its industry. | Entrepreneurship
+What is a startup? | A new business, often built around a new idea or product, that aims to grow quickly. | Entrepreneurship
+What is the accounting cycle? | The series of steps from recording transactions to preparing financial statements. | Financial-Information Management
+What is double-entry accounting? | A system where every transaction is recorded in at least two accounts so debits equal credits. | Financial-Information Management
+What is a general ledger? | The main accounting record that holds all the accounts of a business. | Financial-Information Management

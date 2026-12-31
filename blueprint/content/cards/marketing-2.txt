@@ -1,0 +1,140 @@
+What is a sales presentation? | The step where the salesperson shows how the product meets the customer's needs using features and benefits. | Selling
+What is a trial close? | A question that tests whether the customer is ready to buy before the final close. | Selling
+What is an assumptive close? | A closing technique that assumes the customer will buy and moves directly to details like delivery or payment. | Selling
+What is an alternative-choice close? | A closing technique that offers the customer two positive choices, such as which model or color, both leading to a sale. | Selling
+What is a direct close? | A closing technique that simply and clearly asks the customer to buy. | Selling
+What is a standing-room-only close? | A closing technique that stresses limited availability or time to motivate quick action. | Selling
+What is a summary close? | A closing technique that reviews the product's main benefits before asking for the sale. | Selling
+What is the boomerang technique for handling objections? | Turning a customer's objection into a reason to buy by showing the objection is actually a benefit. | Selling
+What is the question technique for handling objections? | Asking the customer questions to clarify the objection and uncover its real cause. | Selling
+What is the denial technique for handling objections? | Politely showing the customer that the objection is based on wrong information, using facts. | Selling
+What is the superior-point technique for handling objections? | Acknowledging a competitor's advantage but showing other benefits that are more important to the customer. | Selling
+What is the show-off technique for handling objections? | Turning an objection into a demonstration that proves the product's value. | Selling
+What is cold calling? | Contacting potential customers who have not shown prior interest, often by phone or in person. | Selling
+What is a prospect? | A potential customer who may need the product and has the ability to buy. | Selling
+What is prospecting? | The process of finding and qualifying potential customers. | Selling
+What is qualifying a lead? | Checking whether a prospect has the need, money, and authority to buy. | Selling
+What are the three qualifications of a good prospect? | Need for the product, ability to pay, and authority to make the buying decision. | Selling
+What is a lead? | The name or contact information of a person or company that might be interested in a product. | Selling
+What is a referral? | A prospect recommended by an existing customer or contact. | Selling
+What is the pre-approach in selling? | Gathering information about a prospect before contacting them. | Selling
+What is consultative selling? | A selling approach that focuses on understanding the customer's problem and offering tailored solutions. | Selling
+What is relationship selling? | Building long-term customer relationships based on trust to generate repeat business. | Selling
+What is team selling? | Multiple salespeople with different expertise working together to serve one customer. | Selling
+What is upselling? | Encouraging a customer to buy a more expensive or upgraded version of a product. | Selling
+What is cross-selling? | Suggesting related or additional products a customer may need along with the main purchase. | Selling
+What is a sales quota? | A target amount or number of sales a salesperson is expected to reach in a period. | Selling
+What is a sales commission? | Pay tied to how much a salesperson sells, often a percentage of sales. | Selling
+What is a sales territory? | A geographic area or group of customers assigned to a salesperson. | Selling
+What is the ABC method of time management for sales? | Prioritizing prospects by value: A accounts are most valuable, B medium, and C least valuable. | Selling
+How do you calculate a sales close ratio? | Close ratio = (Number of sales ÷ Number of prospects contacted) × 100. | Selling
+What is after-sale service? | The help a company gives customers after purchase, such as support, repairs, or returns. | Selling
+What is a buying signal? | A clue from the customer, such as asking about price or delivery, that shows they are ready to buy. | Selling
+What is price? | The amount of money a customer pays for a product or service. | Pricing
+What are common pricing objectives? | Profit, sales volume, market share, and image or status. | Pricing
+What is cost-based pricing? | Setting price by adding a desired profit to the cost of making and selling the product. | Pricing
+What is markup? | The amount added to the cost of an item to set its selling price. | Pricing
+What is the formula for markup in dollars? | Markup = Selling price − Cost. | Pricing
+What is markup percentage based on cost? | Markup % = (Markup ÷ Cost) × 100. | Pricing
+An item costs $20 and sells for $30. What is the markup percentage on cost? | 50% (($30 − $20) ÷ $20 = 0.50). | Pricing
+What is markup percentage based on selling price? | Markup % = (Markup ÷ Selling price) × 100. | Pricing
+An item costs $20 and sells for $30. What is the markup as a percentage of selling price? | 33.3% ($10 ÷ $30). | Pricing
+What is markdown? | A reduction in the selling price of an item, often to clear older inventory. | Pricing
+What is the formula for markdown in dollars? | Markdown = Original selling price − New selling price. | Pricing
+What is the formula for markdown percentage? | Markdown % = (Markdown ÷ Original selling price) × 100. | Pricing
+A $50 item is marked down to $40. What is the markdown percentage? | 20% ($10 ÷ $50). | Pricing
+What is gross margin? | The difference between sales revenue and the cost of goods sold. | Pricing
+What is the formula for gross margin? | Gross margin = Sales − Cost of goods sold. | Pricing
+What is the formula for gross margin percentage? | (Sales − Cost of goods sold) ÷ Sales × 100. | Pricing
+Sales are $100,000 and cost of goods sold is $60,000. What is the gross margin percentage? | 40% (($100,000 − $60,000) ÷ $100,000). | Pricing
+What is the break-even point? | The point where total revenue equals total costs and the business makes no profit or loss. | Pricing
+What is the formula for break-even in units? | Break-even units = Fixed costs ÷ (Selling price per unit − Variable cost per unit). | Pricing
+Fixed costs are $10,000, price is $25, and variable cost is $15. What is break-even in units? | 1,000 units ($10,000 ÷ $10). | Pricing
+What is odd-even pricing? | Setting a price ending in an odd number, such as $19.99, to make it seem lower. | Pricing
+What is prestige pricing? | Setting a high price to suggest high quality or status. | Pricing
+What is price skimming? | Setting a high initial price for a new product, then lowering it over time. | Pricing
+What is penetration pricing? | Setting a low initial price for a new product to gain market share quickly. | Pricing
+What is competitive pricing? | Setting prices based on what competitors charge. | Pricing
+What is loss-leader pricing? | Pricing a few items very low to attract customers who then buy other, more profitable items. | Pricing
+What is promotional pricing? | Temporarily lowering prices to boost sales during a special period. | Pricing
+What is bundle pricing? | Selling several products together for one lower combined price. | Pricing
+What is price elasticity of demand? | How much the quantity demanded changes when the price changes. | Pricing
+Demand for a product where a price increase sharply reduces sales is called what? | Elastic demand. | Pricing
+What is cost of goods sold (COGS)? | The direct cost of the goods a business sells in a period, including materials and production. | Pricing
+What is price lining? | Setting a limited number of prices for a line of products, such as $10, $20, and $30. | Pricing
+What is channel management (distribution)? | The marketing function of moving products from producers to final customers through intermediaries. | Channel Management
+What is a channel of distribution? | The path a product takes from producer to final consumer, including all businesses in between. | Channel Management
+What are intermediaries? | Businesses that help move products between producers and consumers, such as wholesalers and retailers. | Channel Management
+What is a wholesaler? | A business that buys large quantities from producers and sells smaller quantities to retailers or businesses. | Channel Management
+What is a retailer? | A business that sells products directly to final consumers. | Channel Management
+What is a direct channel? | A distribution channel with no intermediaries, where the producer sells directly to the consumer. | Channel Management
+What is an indirect channel? | A distribution channel that includes one or more intermediaries between producer and consumer. | Channel Management
+What is an agent or broker? | A middleman who brings buyers and sellers together and earns a commission without taking ownership of goods. | Channel Management
+What is a distribution center? | A warehouse designed to receive, store, and quickly ship products to stores or customers. | Channel Management
+What is warehousing? | Storing goods in a safe place until they are needed for sale or shipment. | Channel Management
+What is inventory? | The goods a business keeps on hand for sale or for use in production. | Channel Management
+What is inventory shrinkage? | The loss of inventory due to theft, damage, or errors. | Channel Management
+What is just-in-time (JIT) inventory? | An inventory system where goods arrive just as they are needed, reducing storage costs. | Channel Management
+What is a stockout? | When a business runs out of a product that customers want to buy. | Channel Management
+What is order processing? | The steps of receiving, checking, and filling a customer order. | Channel Management
+What is transportation in distribution? | Moving goods from one place to another by truck, rail, ship, air, or pipeline. | Channel Management
+Which mode of transportation is the fastest and most expensive? | Air. | Channel Management
+Which mode of transportation is most flexible for door-to-door delivery? | Truck (motor carrier). | Channel Management
+What is a common carrier? | A transportation company that offers service to the general public for a fee. | Channel Management
+What is private carriage? | A company using its own trucks or vehicles to move its own goods. | Channel Management
+What is a freight forwarder? | A business that arranges transportation and consolidates shipments for other companies. | Channel Management
+What is material handling? | The movement of goods within a warehouse, such as loading, unloading, and moving stock. | Channel Management
+What is a purchase order? | A document a buyer sends to a seller to request goods and set terms. | Channel Management
+What is a packing slip? | A document included with a shipment that lists the items and quantities sent. | Channel Management
+What is an invoice? | A bill from the seller to the buyer listing products, quantities, prices, and payment terms. | Channel Management
+What is a bill of lading? | A document that serves as a receipt for goods and a contract for their transportation. | Channel Management
+What is exclusive distribution? | Selling a product through only one or a few outlets in a market to protect brand image. | Channel Management
+What is intensive distribution? | Making a product available in as many outlets as possible, used for convenience goods. | Channel Management
+What is selective distribution? | Using a limited number of outlets in a market to balance coverage and control. | Channel Management
+Which distribution intensity suits a luxury watch best? | Exclusive distribution. | Channel Management
+Which distribution intensity suits candy and gum? | Intensive distribution. | Channel Management
+What is a supply chain? | All the businesses and steps involved in producing and delivering a product to the customer. | Channel Management
+What is third-party logistics (3PL)? | A company that handles shipping, warehousing, or fulfillment for another business. | Channel Management
+What is a reverse channel? | The path used to return goods from consumers back to the seller or producer, such as returns and recycling. | Channel Management
+What is customer relations? | The marketing function of building and maintaining positive relationships with customers. | Customer Relations
+What is customer service? | The activities a business provides to meet customer needs before, during, and after a purchase. | Customer Relations
+What is customer satisfaction? | How well a product or service meets or exceeds a customer's expectations. | Customer Relations
+What is customer loyalty? | A customer's willingness to keep buying from the same business and recommend it to others. | Customer Relations
+What is a customer relationship management (CRM) system? | Software used to store customer information and manage interactions to improve relationships. | Customer Relations
+What is customer lifetime value? | The total profit a business expects to earn from a customer over the whole relationship. | Customer Relations
+What is churn? | The rate at which customers stop buying from a business. | Customer Relations
+What is a customer complaint? | An expression of dissatisfaction by a customer about a product or service. | Customer Relations
+What is the first step in handling a customer complaint? | Listen carefully and let the customer explain the problem without interrupting. | Customer Relations
+Why should a business resolve complaints quickly? | It keeps customers satisfied, protects the company's reputation, and can create loyal repeat customers. | Customer Relations
+What is service recovery? | The actions a business takes to fix a problem after a service failure and win back the customer. | Customer Relations
+What is a win-back strategy? | Efforts to bring back customers who have stopped buying, such as special offers. | Customer Relations
+What is a moment of truth in customer service? | Any point where a customer interacts with the business and forms an impression. | Customer Relations
+What is the difference between a product and a service? | A product is a tangible good; a service is an intangible action or experience. | Customer Relations
+What are the four characteristics of services? | Intangibility, inseparability, variability, and perishability. | Customer Relations
+What does intangibility of services mean? | Services cannot be seen, touched, or stored before purchase. | Customer Relations
+What does perishability of services mean? | Services cannot be saved for later, so unused capacity like empty seats is lost forever. | Customer Relations
+What does variability of services mean? | Service quality can vary from one provider or time to another. | Customer Relations
+What is an intangible? | Something that cannot be touched or physically owned, such as advice or a haircut. | Customer Relations
+What is a customer touchpoint? | Any contact a customer has with a business, such as an ad, store visit, or support call. | Customer Relations
+What is a service guarantee? | A promise to customers about service quality, such as a refund if standards are not met. | Customer Relations
+What does customer-centric mean? | A business approach that puts customer needs at the center of every decision. | Customer Relations
+What is economics? | The study of how people and businesses use limited resources to satisfy unlimited wants. | Economics
+What is scarcity? | The condition where resources are limited but wants are unlimited. | Economics
+What is opportunity cost? | The value of the next best alternative given up when a choice is made. | Economics
+What is supply? | The amount of a good or service producers are willing to offer at various prices. | Economics
+What is demand? | The amount of a good or service consumers are willing and able to buy at various prices. | Economics
+What is the law of demand? | As price rises, quantity demanded falls; as price falls, quantity demanded rises. | Economics
+What is the law of supply? | As price rises, producers are willing to supply more; as price falls, they supply less. | Economics
+What is equilibrium price? | The price where quantity supplied equals quantity demanded. | Economics
+What happens when demand is greater than supply? | A shortage occurs, which tends to push prices up. | Economics
+What is a shortage? | When quantity demanded is greater than quantity supplied at a given price. | Economics
+What is a surplus? | When quantity supplied is greater than quantity demanded at a given price. | Economics
+What are the factors of production? | Land, labor, capital, and entrepreneurship. | Economics
+What is capital in economics? | The tools, machines, and money used to produce goods and services. | Economics
+What is the difference between a need and a want? | A need is something required for survival; a want is something desired but not essential. | Economics
+What is a market economy? | An economy where prices and private ownership guide production and buying decisions. | Economics
+What is inflation? | A general rise in prices over time that reduces the buying power of money. | Economics
+What is a recession? | A period of slowed economic activity with falling output and rising unemployment. | Economics
+What are complementary goods? | Products that are used together, so a rise in demand for one raises demand for the other. | Economics
+What is suggestive selling? | Recommending additional or upgraded products to customers, used often in retail and food service. | Selling
+What is telemarketing? | Using the telephone to sell products or gather sales leads. | Selling

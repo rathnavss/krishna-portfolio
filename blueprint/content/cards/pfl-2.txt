@@ -1,0 +1,115 @@
+What is a financial plan? | A set of goals and steps that guides spending, saving, borrowing and investing over time. | Spending
+What is the envelope budgeting method? | A budgeting method that divides cash into categories (envelopes) and stops spending when an envelope is empty. | Spending
+What are irregular expenses, and why should a budget include them? | Costs that occur only occasionally, like car repairs or gifts; saving monthly for them prevents surprise debt. | Spending
+A family has monthly take-home pay of $4,000 and follows the 50/30/20 rule. How much goes to wants? | 30% of $4,000 equals $1,200. | Spending
+A person budgets $600 a month for groceries and has spent $420 after three weeks. How much is left for the last week? | $180 | Spending
+What is phantom spending? | Small, frequent purchases (like a daily drink) that add up over time and are often overlooked in budgets. | Spending
+A daily $5 coffee costs about how much per year (365 days)? | $1,825 | Spending
+What is a store credit card? | A card issued by a particular store; it often offers discounts but usually has high interest rates. | Spending
+What is a buy now, pay later (BNPL) plan? | A short-term payment plan that splits a purchase into installments, often interest-free but with late fees and spending risk. | Spending
+What is a personal budget surplus? | When income is greater than spending for a period, leaving money to save or invest. | Spending
+How can a consumer check if a charity is legitimate before donating? | Research the charity on sites like Charity Navigator or the IRS tax-exempt database and ask how donations are used. | Spending
+What is inflation's effect on a fixed budget? | Fixed income buys fewer goods as prices rise, so spending categories must be adjusted. | Spending
+What is the value of waiting 24 hours before a large purchase? | It gives time to cool off, compare alternatives and avoid an impulse buy. | Spending
+What does "living within your means" mean? | Spending no more than your income so you do not need to borrow for regular expenses. | Spending
+What is a hidden cost when renting an apartment? | Costs beyond rent, such as utilities, renters insurance, application fees, parking and move-in deposits. | Spending
+What is a financial goal? | A specific target for money, such as saving $3,000 for a car in 18 months. | Spending
+What is the 28/36 rule for housing? | A guideline that housing costs should be no more than 28% of gross monthly income and total debt no more than 36%. | Spending
+A family earns $5,000 gross per month. Under the 28% rule, what is the most they should spend on housing? | 28% of $5,000 equals $1,400 per month. | Spending
+What is a cost-benefit analysis for a purchase? | Comparing the total benefits of a purchase with its total costs before deciding. | Spending
+What is a warranty extension or protection plan usually worth? | Often little, because it costs extra and covers risks that may already be covered or unlikely. | Spending
+What is the purpose of an emergency fund? | To cover unexpected expenses and income loss so you avoid high-interest debt. | Saving
+How many months of expenses should an emergency fund usually hold? | Three to six months of essential living expenses. | Saving
+A student has monthly essential expenses of $800. What is a 4-month emergency fund? | $3,200 | Saving
+Why should an emergency fund be kept in a liquid account? | You need fast access to the money, so it should be in a savings or checking account without withdrawal penalties. | Saving
+What does liquidity mean in finance? | How quickly and easily an asset can be turned into cash without losing value. | Saving
+What is "paying yourself first"? | Setting aside savings as soon as income arrives, before spending on anything else. | Saving
+What is simple interest? | Interest earned only on the principal: Interest = Principal x Rate x Time. | Saving
+Find the simple interest on $1,000 at 4% for 3 years. | $1,000 x 0.04 x 3 = $120. | Saving
+What is compound interest? | Interest earned on both the principal and on previously earned interest. | Saving
+What is the compound interest formula? | A = P(1 + r/n)^(nt), where P is principal, r is annual rate, n is compounding per year and t is years. | Saving
+How much does $1,000 become in 2 years at 5% compounded annually? | $1,000 x 1.05 x 1.05 = $1,102.50. | Saving
+How much does $1,000 become in 1 year at 4% compounded quarterly? | $1,000 x (1 + 0.01)^4 = about $1,040.60. | Saving
+What is the annual percentage yield (APY)? | The effective annual rate of return that accounts for compounding frequency. | Saving
+Why can an account with a lower stated rate but more frequent compounding earn more? | More frequent compounding produces more interest on interest, raising the effective APY. | Saving
+What is the Rule of 72? | Divide 72 by the annual interest rate to estimate the years it takes money to double. | Saving
+Using the Rule of 72, about how long does money take to double at 6%? | 72 / 6 = 12 years. | Saving
+At 8% annual return, about how long does it take money to double? | 72 / 8 = about 9 years. | Saving
+What is principal? | The original amount of money deposited or borrowed, not including interest. | Saving
+What is a savings account? | A deposit account that pays interest and is insured by the FDIC or NCUA, suited to short-term goals. | Saving
+What is a certificate of deposit (CD)? | A savings product that pays a fixed rate for a set term; withdrawing early usually costs a penalty. | Saving
+What is a money market account? | A deposit account that pays higher interest than a basic savings account and may limit withdrawals. | Saving
+How much deposit insurance does the FDIC provide per depositor, per insured bank? | $250,000 | Saving
+What does NCUA insure? | Deposits at federally insured credit unions, up to $250,000 per depositor. | Saving
+What is a credit union? | A not-for-profit financial cooperative owned by its members that offers savings and loans. | Saving
+What is a bank? | A for-profit financial institution that accepts deposits and makes loans. | Saving
+What is the difference between a checking account and a savings account? | Checking is designed for frequent transactions and bill paying; savings is for growing funds you do not need to spend often. | Saving
+What is an overdraft fee? | A charge when you spend more than the money in your account. | Saving
+What is a minimum balance requirement? | A rule that an account must keep a set amount in it, often to avoid a monthly fee. | Saving
+What is a savings goal? | A specific amount of money saved for a purpose by a certain time. | Saving
+How can automatic transfer help saving? | It moves money into savings regularly and automatically, making saving consistent and easy. | Saving
+What is the difference between saving and investing? | Saving protects money for short-term needs with low risk; investing accepts more risk for the chance of higher long-term growth. | Saving
+What is an opportunity cost of keeping too much cash in a low-interest savings account? | The higher returns the money could earn in other assets, and the loss of buying power to inflation. | Saving
+What is inflation risk for savers? | The risk that interest earned is lower than inflation, so savings lose purchasing power. | Saving
+If a savings account pays 2% while inflation is 3%, what is the real return? | About -1%, a real loss in purchasing power. | Saving
+What is a savings bond? | A low-risk U.S. government bond, such as Series EE or Series I, that pays interest and is backed by the federal government. | Saving
+What is a Treasury bill (T-bill)? | A short-term U.S. government security sold at a discount and repaid at face value at maturity. | Saving
+What is a sinking fund? | Money set aside regularly for a known future expense, such as a car or a trip. | Saving
+A student saves $50 a month for 12 months. How much is saved, not counting interest? | $600 | Saving
+What is interest rate risk for a bond or CD holder? | The risk that rates rise and their lower-rate investment becomes less attractive or worth less. | Saving
+Why is saving for retirement starting early so powerful? | Compounding gives early savings many more years to grow. | Saving
+$100 saved monthly at 0% interest for 40 years totals how much? | $100 x 12 x 40 = $48,000. | Saving
+What is an annual percentage rate (APR) versus APY for a savings account? | APR is the stated yearly rate without compounding; APY includes the effect of compounding and shows true yearly earnings. | Saving
+What is a "rainy day fund" versus an emergency fund? | A rainy day fund is smaller savings for minor surprises; an emergency fund is larger and for serious events like job loss. | Saving
+What is the benefit of separating savings from checking? | It reduces the temptation to spend and makes goals easier to track. | Saving
+What is a joint account? | A bank account owned by two or more people who can each deposit and withdraw. | Saving
+What is a custodial account for a minor? | A bank or brokerage account managed by an adult for a child's benefit until the child reaches legal age. | Saving
+What is a term deposit? | Another name for a CD; money is deposited for a fixed time at a fixed rate. | Saving
+What is a yield? | The income an investment earns, usually shown as a percentage of its price or value per year. | Saving
+What is a high-yield savings account? | An online savings account that usually pays a higher interest rate than a traditional branch savings account. | Saving
+Why do online banks often pay higher savings rates? | They have lower overhead costs and pass some savings on to customers as higher interest. | Saving
+What is a withdrawal limit on savings accounts? | A rule that limits how many times per month you can take money out of certain savings accounts. | Saving
+What is the first savings goal most financial planners recommend? | A small starter emergency fund of about $500 to $1,000 before paying down debt and investing more. | Saving
+What is the difference between depositing and investing money? | A deposit places money in an insured account for safekeeping and interest; investing buys assets that can gain or lose value. | Saving
+Why do banks pay interest to savers? | Banks use deposited money to make loans and earn income, so they pay savers interest for the use of their funds. | Saving
+Name an example of a financial emergency that an emergency fund covers. | A medical bill, a major car repair or sudden loss of income. | Saving
+What is investing? | Using money to buy assets like stocks, bonds or real estate with the goal of earning a return over time. | Investing
+What is a stock? | A share of ownership in a company that may pay dividends and rise or fall in value. | Investing
+What is a bond? | A loan to a government or company that pays the investor interest over time and repays the principal at maturity. | Investing
+What is a dividend? | A share of a company's profits paid to stockholders, usually in cash. | Investing
+What is a capital gain? | The profit made when an investment is sold for more than it cost. | Investing
+What is a capital loss? | The loss when an investment is sold for less than it cost. | Investing
+What is a mutual fund? | A company that pools money from many investors to buy a diversified portfolio of stocks, bonds or other assets. | Investing
+What is an index fund? | A fund that tries to match the performance of a market index, such as the S&P 500, with low fees. | Investing
+What is an exchange-traded fund (ETF)? | A fund that holds a basket of securities and trades on an exchange like a stock. | Investing
+What is diversification? | Spreading money across different investments to reduce risk. | Investing
+Why does diversification reduce risk? | Different investments rarely move the same way, so losses in one may be offset by gains in others. | Investing
+What is the risk-return tradeoff? | Investments with higher potential returns generally carry higher risk of loss. | Investing
+What is a brokerage account? | An account at a firm that lets you buy and sell investments such as stocks, bonds and funds. | Investing
+What is a stock exchange? | A market where stocks are bought and sold, such as the New York Stock Exchange or NASDAQ. | Investing
+What is a ticker symbol? | A short letter code that identifies a stock on an exchange, such as AAPL. | Investing
+What is a bull market? | A period when stock prices are generally rising and investor confidence is high. | Investing
+What is a bear market? | A period when stock prices fall substantially, often defined as a drop of 20% or more from recent highs. | Investing
+What is market volatility? | The degree to which prices move up and down over time. | Investing
+What is a portfolio? | The collection of all investments owned by a person or fund. | Investing
+What is asset allocation? | Dividing a portfolio among asset types like stocks, bonds and cash to balance risk and return. | Investing
+What is a blue-chip stock? | A share of a large, well-established, financially strong company. | Investing
+What is a growth stock? | A stock of a company expected to grow earnings faster than average, often paying little or no dividend. | Investing
+What is a value stock? | A stock that trades at a low price relative to its earnings or assets, believed to be underpriced. | Investing
+What is an income stock? | A stock chosen for steady dividend payments rather than fast growth. | Investing
+What is an IPO (initial public offering)? | The first sale of a company's stock to the public. | Investing
+What is a penny stock? | A very low-priced stock, often from small companies, that carries high risk and low liquidity. | Investing
+What is short selling? | Borrowing shares to sell now and buying them back later, hoping the price falls. | Investing
+What is a stock split? | When a company increases its number of shares while lowering the price per share, with no change in total value. | Investing
+What is a P/E ratio? | Price per share divided by earnings per share; it shows how much investors pay for each dollar of earnings. | Investing
+A stock trades at $40 and earns $2 per share. What is its P/E ratio? | 40 / 2 = 20. | Investing
+What is market capitalization? | The total value of a company's shares: share price times number of shares outstanding. | Investing
+What is a shareholder's voting right? | The right to vote on major company matters, such as electing the board of directors. | Investing
+What is a Roth IRA? | A retirement account funded with after-tax dollars; qualified withdrawals in retirement are tax-free. | Investing
+What is a traditional IRA? | A retirement account where contributions may be tax-deductible and withdrawals are taxed as ordinary income. | Investing
+What is a 529 plan? | A tax-advantaged savings plan for education expenses. | Investing
+What is the main advantage of starting to invest early? | Compounding gives returns more time to earn returns, so small amounts can grow large. | Investing
+What is a speculative investment? | A high-risk investment with uncertain returns, made hoping for a large gain. | Investing
+How are short-term and long-term capital gains taxed differently? | Short-term gains (assets held one year or less) are taxed as ordinary income; long-term gains (held more than a year) get lower rates. | Investing
+What is a real estate investment? | Buying property to earn rental income or profit from its increase in value. | Investing
+What is a commodity? | A basic raw material, such as oil, corn or gold, that can be bought and sold in markets. | Investing

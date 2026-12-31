@@ -1,0 +1,40 @@
+export default {
+  key: 'bma', label: 'Business Management and Administration',
+  money: ['$200', '$500', '$1,000', '$2,500', '$5,000', '10 percent of the budget'],
+  periods: ['two weeks', '30 days', 'the first quarter', 'the first school term'],
+  reasons: ['it removes the cause of the problem instead of the symptom', 'it treats employees and customers fairly', 'it gives the manager a clear measure to follow', 'it protects the business and its people from risk', 'it builds trust across the team', 'it can be documented and repeated by anyone', 'it saves time and money every week once it starts', 'it matches the rules and the business goals'],
+  contexts: [
+    { rp: 'rp16', biz: 'the office supply store', role: 'the store manager', aud: 'the employees on the sales floor', metric: 'policy complaints and staff retention', channel: 'the employee handbook and a team meeting' },
+    { rp: 'rp17', biz: 'the online retailer', role: 'the customer service manager', aud: 'the customer service team', metric: 'turnover and customer satisfaction scores', channel: 'the support chat and weekly team huddles' },
+    { rp: 'rp18', biz: 'the school lunch line project', role: 'the project lead', aud: 'students, staff and administrators', metric: 'wait time and student feedback', channel: 'the school announcements and a project board' },
+    { rp: 'rp31', biz: 'the school-supply distributor', role: 'the operations manager', aud: 'the warehouse picking team', metric: 'picking error rate and orders shipped on time', channel: 'the warehouse aisle signs and shift meetings' },
+    { rp: 'rp32', biz: 'the neighborhood hardware store', role: 'the store manager', aud: 'the summer applicants and current staff', metric: 'fair hiring outcomes and staff trust', channel: 'the job posting and a written hiring process' },
+    { rp: 'rp35', biz: 'the community food drive', role: 'the project manager', aud: 'student volunteers and donors', metric: 'items collected and volunteer hours', channel: 'collection bins and school announcements' },
+    { rp: 'rp36', biz: 'the winter coat drive', role: 'the project manager', aud: 'families, students and donors', metric: 'coats collected and families served', channel: 'school flyers and the shelter newsletter' },
+    { rp: 'rp37', biz: 'the senior center garden project', role: 'the project lead', aud: 'senior residents and volunteers', metric: 'beds built and resident sign-ups', channel: 'the center bulletin and volunteer sign-up sheet' },
+    { rp: 'rp38', biz: 'the budgeting workshop for ninth graders', role: 'the project lead', aud: 'ninth-grade students and teachers', metric: 'students who finish the workshop quiz', channel: 'classroom sessions and a take-home worksheet' },
+    { rp: 'rp39', biz: 'the paycheck and credit workshop', role: 'the program coordinator', aud: 'adult learners', metric: 'attendance and follow-up goal completion', channel: 'the learning center front desk and phone reminders' },
+    { rp: 'rp40', biz: 'the middle school savings challenge', role: 'the branch manager', aud: 'middle school students and families', metric: 'students who complete the challenge', channel: 'school assemblies and a savings tracker card' },
+    { biz: 'a downtown retail store', role: 'the store manager', aud: 'part-time sales staff', metric: 'sales per hour and staff retention', channel: 'the weekly schedule and staff notices' },
+    { biz: 'a regional delivery company', role: 'the operations supervisor', aud: 'drivers and dispatchers', metric: 'deliveries on time and route cost', channel: 'the dispatch board and shift huddles' },
+    { biz: 'a small nonprofit', role: 'the executive director', aud: 'staff and volunteers', metric: 'hours served and donor retention', channel: 'the volunteer portal and a monthly newsletter' },
+    { biz: 'the city parks office', role: 'the project coordinator', aud: 'residents and local volunteers', metric: 'projects completed and resident feedback', channel: 'the city website and community meetings' }
+  ],
+  topics: {
+    'Operations': { goal: 'make the daily workflow reliable and fast', lv: ['a simple checklist for each step', 'a layout change that shortens walking distance', 'a shift plan that matches busy times', 'a weekly workflow review with staff'] },
+    'Human Resources Management': { goal: 'treat employees fairly and keep good people', lv: ['a written hiring and interview process', 'a 30-day onboarding plan', 'a clear conflict-of-interest policy', 'a regular one-on-one feedback routine'] },
+    'Strategic Management': { goal: 'align the team behind one clear goal', lv: ['a one-page plan with three measurable goals', 'a monthly progress review', 'a short survey of customer and staff needs', 'a simple decision rule for priorities'] },
+    'Business Law': { goal: 'keep decisions legal and fair', lv: ['a plain-language policy handbook', 'a written conflict-of-interest rule', 'a signed acknowledgment form for staff', 'a quick legal check before new practices'] },
+    'Communications': { goal: 'keep every team member informed', lv: ['a short daily huddle', 'a one-page weekly update', 'a shared message board for shifts', 'a clear chain for who to tell when something goes wrong'] },
+    'Knowledge Management': { goal: 'keep know-how in the business when people leave', lv: ['a shared step-by-step guide for key tasks', 'a short video library for training', 'a buddy system for new hires', 'a simple lessons-learned log'] },
+    'Quality Management': { goal: 'reduce errors and keep standards high', lv: ['a simple error log with weekly review', 'a two-person check on orders', 'clear photo examples of the standard', 'a short survey of customer satisfaction'] },
+    'Customer Relations': { goal: 'build trust with the people the business serves', lv: ['a same-day reply rule for complaints', 'a short service recovery script', 'a customer feedback board', 'a simple thank-you follow-up'] },
+    'Economics': { goal: 'make good choices as costs and demand change', lv: ['a monthly review of supplier prices', 'a short look at local demand trends', 'a budget adjustment for the next season', 'a simple cost-benefit list for new ideas'] },
+    'Financial Analysis': { goal: 'use numbers to guide the project budget', lv: ['a simple budget sheet with actual versus planned', 'a cost-per-outcome calculation', 'a monthly cash check', 'a short break-even review'] },
+    'Project Management': { goal: 'deliver the project on time and on budget', lv: ['a short timeline with clear milestones', 'a task board with names and due dates', 'a weekly 15-minute stand-up', 'a simple risk list with backup plans'] },
+    'Entrepreneurship': { goal: 'find new ways to serve the community or customers', lv: ['a small pilot with one partner group', 'a simple budget for a new idea', 'a survey of unmet customer needs', 'a short proposal for the leadership team'] },
+    'Risk Management': { goal: 'protect people, property and records', lv: ['a clear emergency and safety plan', 'a review of insurance and waivers', 'a simple data privacy rule', 'a backup plan for losing a key supplier'] },
+    'Information Management': { goal: 'keep records accurate, private and easy to find', lv: ['a single shared folder structure', 'a clear rule for who can edit each file', 'a monthly records audit', 'a simple dashboard of project numbers'] },
+    'Professional Development': { goal: 'help every team member grow', lv: ['a personal development plan for each staff member', 'a monthly skills workshop', 'a cross-training schedule', 'a short mentorship pairing with senior staff'] }
+  }
+};

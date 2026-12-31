@@ -1,0 +1,119 @@
+What is the primary purpose of a hotel's front office? | To check guests in and out, manage reservations, and handle guest requests and billing | Operations
+In lodging, what does ADR stand for? | Average Daily Rate: total room revenue divided by the number of rooms sold | Operations
+A 200-room hotel sells 150 rooms and earns $24,000 in room revenue. What is the ADR? | $160 ($24,000 ÷ 150 rooms sold) | Operations
+A 200-room hotel sells 150 rooms. What is its occupancy percentage? | 75% (150 ÷ 200 × 100) | Operations
+What is RevPAR and how is it calculated? | Revenue Per Available Room: room revenue divided by available rooms, or ADR × occupancy rate | Operations
+A hotel has 120 rooms and sells 90 at an ADR of $100. What is RevPAR? | $75 (90 × $100 ÷ 120, or $100 × 75% occupancy) | Operations
+What is the difference between RevPAR and ADR? | ADR measures the average price per sold room; RevPAR measures revenue per available room, including unsold rooms | Operations
+What does the rooms division of a hotel include? | The front office, housekeeping, reservations, and sometimes security and guest services | Operations
+What is the purpose of a night audit in a hotel? | To reconcile daily transactions, balance accounts, and produce the daily operating report | Operations
+What is a walk-in guest? | A traveler who arrives without a reservation and asks for a room on the spot | Operations
+What is overbooking in a hotel and why do hotels do it? | Selling more reservations than rooms, based on expected no-shows and cancellations, to reduce empty rooms | Operations
+What is a no-show? | A guest with a reservation who never arrives and does not cancel | Operations
+What is the purpose of a property management system (PMS) in a hotel? | Software that manages reservations, check-in, billing, housekeeping status, and reporting | Operations
+What does turn-down service mean in a hotel? | Evening service that prepares the room for sleep, such as folding linens, replacing towels, and leaving a treat | Operations
+What is the standard sequence for cleaning a guest room? | Knock and announce, open the door, check the room, then clean from top to bottom and from the farthest point to the door | Operations
+What is the difference between check-in and check-out time? | Check-in is the earliest time a guest may occupy a room; check-out is the time by which the guest must leave | Operations
+What is a guaranteed reservation? | A reservation secured by a credit card or deposit, so the hotel holds the room and may charge a fee if the guest does not arrive | Operations
+What is a concierge's main job? | To help guests with dining, tickets, tours, transportation, and other local services | Operations
+What is a cover in a restaurant? | One guest served at a table; used to count customers | Operations
+What is mise en place in food service? | French for "everything in place": preparing and arranging ingredients and tools before service | Operations
+What is the main purpose of a standardized recipe? | To produce a consistent product with the same taste, portion size, and cost every time | Operations
+What is batch cooking? | Preparing food in small amounts at scheduled times so it stays fresh during service | Operations
+What is FIFO in food storage and why is it used? | First In, First Out: older stock is used before newer stock to reduce spoilage and waste | Operations
+What is the danger zone for food temperature? | The range of about 40°F to 140°F (4°C to 60°C), where bacteria grow fastest | Operations
+What is the internal temperature needed for cooked poultry? | 165°F (74°C) | Operations
+What is HACCP and what is its purpose? | Hazard Analysis Critical Control Point: a system to identify and prevent food safety hazards at key steps | Operations
+What is cross-contamination in food service? | Harmful bacteria moving from one food or surface to another, such as raw meat to ready-to-eat food | Operations
+What is the role of an expediter in a restaurant? | The person who coordinates orders between the kitchen and servers and checks each plate before it leaves | Operations
+In restaurant service, from which side of the guest are items usually served and cleared? | From the guest's right, unless the style of service says otherwise | Operations
+What is a table d'hote menu? | A menu with complete meals at a set price, usually with a choice of items in each course | Operations
+What is an a la carte menu? | A menu where each item is priced and ordered separately | Operations
+What does front of house mean in a restaurant? | The areas and staff that interact with guests, such as hosts, servers, and dining areas | Operations
+What does back of house mean in a restaurant? | The kitchen, dish room, storage, and other areas guests do not usually see | Operations
+What is a tour operator? | A company that combines and sells travel packages, such as transportation, hotels, and activities, often at one price | Operations
+What is the difference between a travel agent and a tour operator? | A travel agent sells and books travel for clients; a tour operator creates and runs the travel packages | Operations
+What is a familiarization (FAM) tour? | A free or low-cost trip for travel agents or writers to experience a destination so they can promote it | Operations
+What is a site inspection in event planning? | A visit to a venue to check its space, layout, capacity, and services before booking | Operations
+What is a banquet event order (BEO)? | A document that lists all details of a group event, such as menu, room setup, times, and billing | Operations
+What is the critical path in event planning? | The longest chain of tasks that must be done in order, which decides the earliest possible finish date | Operations
+What is the main purpose of a room block for a group booking? | To reserve a set number of rooms at a special rate for the group | Operations
+What is the purpose of a pre-shift meeting in a restaurant? | To share information about specials, reservations, changes, and assignments before service begins | Operations
+What is a mystery shopper? | A person who visits a business as a customer and later reports on service and quality | Operations
+What is data? | Raw facts and figures that have little meaning until they are organized or processed | Information Management
+What is information? | Data that has been processed and organized so it is useful for decisions | Information Management
+What is the difference between data and information? | Data is unprocessed facts; information is processed data that has meaning and value | Information Management
+What is a database management system (DBMS)? | Software that stores, organizes, and lets users query and update data in a database | Information Management
+What is a record in a database? | A complete set of related fields about one item, such as all data about one guest | Information Management
+What is a field in a database? | A single piece of data about an item, such as a guest's last name | Information Management
+What is a primary key in a database? | A field that uniquely identifies each record, such as a guest ID number | Information Management
+What is a query in a database? | A request that pulls specific data that match chosen criteria | Information Management
+What does CRS stand for in the travel industry? | Central Reservation System: a system that holds and distributes reservation inventory to agents and websites | Information Management
+What is a global distribution system (GDS)? | A computerized network that travel agents use to book airlines, hotels, car rentals, and other travel products | Information Management
+What is channel manager software used for in a hotel? | Sending room rates and availability to many online travel agencies and booking sites at once to prevent double bookings | Information Management
+What is a point of sale (POS) system in a restaurant? | A computer system that records orders, sends them to the kitchen, and processes payment | Information Management
+Why do hotels connect their PMS to the POS system? | So restaurant and room charges can be posted directly to guest bills | Information Management
+What is the difference between a local area network (LAN) and a wide area network (WAN)? | A LAN connects devices in one building or area; a WAN connects networks across cities or countries | Information Management
+What is cloud computing in hospitality? | Using internet-hosted services and storage instead of, or in addition to, on-site computers | Information Management
+What is a benefit of cloud-based hotel software for a small hotel? | No large upfront equipment cost and access from many devices, with software updates handled by the vendor | Information Management
+What is a data backup and why is it important? | A saved copy of data stored separately so it can be restored after loss, damage, or a cyber attack | Information Management
+What is a credit card token in a payment system? | A code that replaces the real card number so the guest's card data is safer | Information Management
+What is the purpose of the Payment Card Industry Data Security Standard (PCI DSS)? | To set rules for protecting credit card data held by businesses | Information Management
+What is an e-ticket? | An electronic airline ticket stored in the airline's system that the passenger uses to check in | Information Management
+What is a boarding pass and what information does it show? | A document or barcode that confirms a passenger's seat, flight, gate, and boarding time | Information Management
+What is a folio in a hotel? | The record of a guest's charges and payments during a stay | Information Management
+What does room status show in a hotel system? | Whether each room is occupied, vacant, clean, dirty, out of order, or inspected | Information Management
+What is a VPN and why would a business use it? | A virtual private network that encrypts internet traffic so remote workers can connect safely | Information Management
+What is phishing? | A scam that tricks people into giving passwords or personal data through fake emails or messages | Information Management
+What is ransomware? | Malicious software that locks a business's files and demands payment to unlock them | Information Management
+Why do restaurants collect guest email addresses? | To send promotions, surveys, and reservation reminders and build customer relationships | Information Management
+What is a customer relationship management (CRM) system? | Software that stores guest contact details, preferences, and history to improve service and marketing | Information Management
+What is a knowledge management system in a hotel? | A way to capture and share staff knowledge, such as procedures and guest preferences, across the company | Information Management
+What is a decision support system (DSS)? | An information system that helps managers analyze data and choose between options | Information Management
+What is a management information system (MIS)? | A system that turns transaction data into regular reports managers use to run the business | Information Management
+What is an executive information system (EIS)? | A simplified dashboard that gives top managers quick views of key performance data | Information Management
+What is predictive analytics in hospitality? | Using past data and models to forecast things such as demand, pricing, and no-shows | Information Management
+What privacy rule should hotels follow with guest data? | Collect only what is needed, keep it secure, and share it only as allowed by law and the guest's consent | Information Management
+What is an opt-in when collecting guest email addresses? | The guest's clear permission to receive messages from the business | Information Management
+Why is data accuracy important in hospitality information systems? | Wrong data causes billing errors, missed reservations, bad decisions, and unhappy guests | Information Management
+What is a server in a computer network? | A computer that stores data and provides services to other computers, called clients | Information Management
+What is bandwidth and why does it matter for a hotel? | The amount of data a connection can carry at one time; it limits how many guests can use Wi-Fi at good speed | Information Management
+What is a guest profile in a CRM? | A record of a guest's contact details, preferences, past stays, and spending | Information Management
+What is a product in marketing? | Anything offered to a market to satisfy a need or want, including goods, services, and ideas | Product/Service Management
+What is the difference between a good and a service? | A good is a physical object; a service is an action or experience that is performed for the customer | Product/Service Management
+What are the four characteristics of services? | Intangibility, inseparability, variability, and perishability | Product/Service Management
+What does intangibility mean for a service such as a hotel stay? | The guest cannot touch or test the service before buying, so the hotel must manage expectations and build trust | Product/Service Management
+What does inseparability mean for hospitality services? | The service is produced and consumed at the same time, so the staff and the guest are both part of the service | Product/Service Management
+What does variability of service mean? | Service quality can change from one employee, shift, or visit to another, so training and standards matter | Product/Service Management
+What does perishability mean for a hotel room? | An unsold room tonight cannot be stored and sold later, so hotels use pricing and promotion to fill rooms | Product/Service Management
+What is a product line in hospitality? | A group of related products or services offered by one business, such as a hotel's room types | Product/Service Management
+What is a product mix? | The complete set of products and services a business offers, such as rooms, restaurant, spa, and events | Product/Service Management
+What is a value proposition? | A clear statement of the benefit a product gives customers and why it is better than the competition | Product/Service Management
+What is a unique selling proposition (USP)? | The one feature or benefit that makes a product different and better than competing products | Product/Service Management
+What is a brand? | A name, design, symbol, or combination that identifies a business and separates it from competitors | Product/Service Management
+What is a brand promise? | What customers expect to receive every time they buy from a brand | Product/Service Management
+What is product positioning? | How customers see a product compared with competitors' products in their minds | Product/Service Management
+What is a package in the travel industry? | A combination of travel products, such as flight, hotel, and car rental, sold together at one price | Product/Service Management
+What is the difference between a package tour and an independent tour? | A package tour has a set itinerary with services bundled; an independent tour lets the traveler choose parts or plan alone | Product/Service Management
+What is an amenity in a hotel? | A feature or service that adds comfort, such as free Wi-Fi, a pool, breakfast, or a fitness center | Product/Service Management
+What is a product modification in hospitality? | Changing an existing product or service, such as adding mobile check-in, to keep it attractive to guests | Product/Service Management
+What is the difference between an economy, midscale, upscale, and luxury hotel? | Hotel classes based on price, amenities, and service level, from basic to full-service premium | Product/Service Management
+What is a limited-service hotel? | A hotel that offers rooms and a few amenities but little or no food and beverage service | Product/Service Management
+What is personal selling? | A salesperson talking directly with a customer to find needs and help the customer buy | Selling
+What is the difference between a rational and an emotional buying motive? | Rational motives are based on logic and facts such as price or durability; emotional motives are based on feelings such as pride or fear | Selling
+What are the steps of the selling process in order? | Approach, determine needs, present products, overcome objections, close the sale, and follow up | Selling
+What is the purpose of the approach in selling? | To greet the customer and start a conversation that leads to discovering the customer's needs | Selling
+What is a non-direct approach in selling? | Greeting the customer and letting the customer browse before starting a conversation, often used in retail | Selling
+What is the difference between open-ended and closed questions in selling? | Open-ended questions invite detailed answers; closed questions can be answered with a short yes, no, or fact | Selling
+What is feature-benefit selling? | Explaining a product feature and then stating the benefit it gives the customer | Selling
+What is suggestion selling (add-on selling)? | Recommending related or higher-value items that go with the customer's purchase | Selling
+What is an objection in selling? | A reason or concern the customer gives for not buying, such as price, timing, or need | Selling
+What is the most common type of customer objection? | Price objection | Selling
+What is the best way to handle an objection? | Listen fully, acknowledge it, answer it with information, and check that the concern is resolved | Selling
+What is a trial close? | A question that tests whether the customer is ready to buy, such as "Would you like the king or two queen room?" | Selling
+What is an assumptive close? | A closing technique where the salesperson acts as if the customer has decided to buy | Selling
+What is an alternative-choice close? | A closing technique that offers the customer a choice between two options, both leading to a sale | Selling
+What is a T-account close? | A close that lists the pros and cons of buying to show the customer the advantages outweigh the concerns | Selling
+What is the main purpose of follow-up after a sale? | To make sure the customer is satisfied, build loyalty, and encourage repeat business | Selling
+What is upselling in a hotel? | Suggesting a higher-priced room or extra service, such as a suite or a late check-out, to increase the sale | Selling
+What is cross-selling in hospitality? | Selling a related service from another department, such as booking a spa visit when a guest checks in | Selling

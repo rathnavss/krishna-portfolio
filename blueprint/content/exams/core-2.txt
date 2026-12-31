@@ -1,0 +1,197 @@
+Q: Empathy in the workplace means:
+A) Feeling sorry for others
+B) Agreeing with everyone
+C) Understanding and sharing the feelings of another person
+D) Avoiding difficult conversations
+ANS: C
+TOPIC: Emotional Intelligence
+WHY: Empathy is the ability to understand another person's feelings and see a situation from her point of view. Agreeing with everyone or avoiding hard talks is not empathy.
+---
+Q: A salesperson receives harsh criticism from a manager. An emotionally intelligent response would be to:
+A) Listen, ask questions, and use the feedback to improve
+B) Blame a co-worker for the problem
+C) Ignore the manager's comments
+D) Quit the job immediately
+ANS: A
+TOPIC: Emotional Intelligence
+WHY: Emotional intelligence includes self-awareness and using feedback to grow. Blaming others or quitting avoids the problem instead of learning from it.
+---
+Q: Which of these best describes self-regulation?
+A) Knowing your own strengths and weaknesses
+B) Understanding other people's feelings
+C) Having strong social skills
+D) Controlling your impulses and managing your emotions
+ANS: D
+TOPIC: Emotional Intelligence
+WHY: Self-regulation is the ability to control your impulses and emotions, especially under stress. Knowing your own strengths is self-awareness, and understanding others is empathy.
+---
+Q: A team is under a tight deadline and tensions are high. What is the best way for the leader to respond?
+A) Yell at the team to work faster
+B) Stay calm and help the team focus on its top priorities
+C) Leave the team alone to figure it out
+D) Add several new tasks to the list
+ANS: B
+TOPIC: Emotional Intelligence
+WHY: A calm leader can reduce stress and help the team stay focused on what matters most. Yelling or adding tasks increases tension and lowers performance.
+---
+Q: Which of these is a liability?
+A) Equipment owned by the business
+B) Cash in the register
+C) Accounts receivable
+D) Accounts payable
+ANS: D
+TOPIC: Financial Analysis
+WHY: A liability is a debt the business owes to others, such as accounts payable to suppliers. Equipment, cash, and accounts receivable are assets the business owns or is owed.
+---
+Q: Which financial statement shows cash inflows and outflows from operating, investing, and financing activities over a period?
+A) Income statement
+B) Statement of cash flows
+C) Balance sheet
+D) Trial balance
+ANS: B
+TOPIC: Financial Analysis
+WHY: The statement of cash flows tracks where cash came from and how it was used during the period. The income statement reports revenues and expenses, not cash movement.
+---
+Q: A company's gross profit is $150,000 and its operating expenses are $90,000. What is its operating income?
+A) $60,000
+B) $90,000
+C) $150,000
+D) $240,000
+ANS: A
+TOPIC: Financial Analysis
+WHY: Operating income equals gross profit minus operating expenses: $150,000 minus $90,000 equals $60,000. Adding the numbers gives $240,000, which is wrong.
+---
+Q: A business sells $5,000 of goods on credit. Which accounts are affected?
+A) Cash increases and revenue increases
+B) Accounts receivable decreases and revenue increases
+C) Accounts receivable increases and revenue increases
+D) Cash decreases and accounts payable increases
+ANS: C
+TOPIC: Financial Analysis
+WHY: In a credit sale, the customer owes money, so accounts receivable increases, and the sale increases revenue. Cash is not received at the time of the sale.
+---
+Q: Which of these is the best channel for delivering an urgent message to a co-worker who needs an immediate answer?
+A) A mailed letter
+B) A monthly newsletter
+C) A phone call or text message
+D) A notice on the break room bulletin board
+ANS: C
+TOPIC: Communications
+WHY: A phone call or text reaches the person quickly and allows an immediate reply. Mail, newsletters, and bulletin boards are too slow for an urgent request.
+---
+Q: Which of these is the best example of effective listening?
+A) Planning your reply while the other person talks
+B) Taking notes and asking clarifying questions
+C) Changing the subject to a topic you like
+D) Finishing the speaker's sentences for her
+ANS: B
+TOPIC: Communications
+WHY: Effective listening means paying full attention and checking that you understood the message. Planning a reply or interrupting shows you are not fully listening.
+---
+Q: A business wants to inform the public about a new store opening. Which is the most appropriate written communication?
+A) A legal contract
+B) An internal memo to staff
+C) A tax form
+D) A press release
+ANS: D
+TOPIC: Communications
+WHY: A press release announces news to the media and the public. A memo is internal, and contracts and tax forms are not used to share news.
+---
+Q: When demand for a product increases while supply stays the same, the price usually:
+A) Rises
+B) Falls
+C) Stays the same
+D) Becomes zero
+ANS: A
+TOPIC: Economics
+WHY: Higher demand with unchanged supply creates a shortage, which pushes the price up. Price falls when supply increases or demand decreases.
+---
+Q: Which of these is a factor of production?
+A) Money
+B) Profit
+C) Labor
+D) Demand
+ANS: C
+TOPIC: Economics
+WHY: The factors of production are land, labor, capital, and entrepreneurship. Money, profit, and demand are not factors of production.
+---
+Q: What is the primary goal of customer relationship management (CRM)?
+A) To increase the number of products in inventory
+B) To build long-term relationships that keep customers coming back
+C) To reduce the number of employees
+D) To avoid customer feedback
+ANS: B
+TOPIC: Customer Relations
+WHY: CRM uses data and service to understand customers and build loyalty over time. Inventory levels and staff size are separate operational decisions.
+---
+Q: A company chooses store locations that are convenient for its target customers. This decision relates to which of the four Ps?
+A) Price
+B) Place
+C) Product
+D) Promotion
+ANS: B
+TOPIC: Marketing
+WHY: Place, or distribution, covers where and how a product is made available to customers. Price is what customers pay, and promotion is how the product is communicated.
+---
+Q: Which of these is an example of a crime rather than a tort?
+A) A car accident caused by careless driving
+B) A disagreement over a contract
+C) A false statement that harms someone's reputation
+D) Shoplifting from a store
+ANS: D
+TOPIC: Business Law
+WHY: A crime is an offense against society, such as theft, and is punished by the government. Torts are wrongful acts against individuals that lead to lawsuits for damages.
+---
+Q: Which of these is a goal of total quality management (TQM)?
+A) Continuously improving processes to meet customer needs
+B) Cutting all employee training
+C) Allowing more defects to save time
+D) Reducing customer feedback
+ANS: A
+TOPIC: Operations
+WHY: TQM focuses on continuous improvement and meeting customer expectations through every process. Cutting training and accepting defects lower quality instead of improving it.
+---
+Q: Which of these is an example of pure risk?
+A) A chance to win a new customer
+B) A profitable investment opportunity
+C) The possibility of fire damage to a building
+D) The opening of a new store
+ANS: C
+TOPIC: Risk Management
+WHY: Pure risk involves only the chance of loss, such as fire, theft, or injury. Speculative risk involves the chance of either gain or loss, such as investing or expanding.
+---
+Q: What is the main purpose of a performance appraisal?
+A) To calculate payroll taxes
+B) To schedule employee vacations
+C) To decide where to advertise
+D) To evaluate an employee's work against standards
+ANS: D
+TOPIC: Human Resources Management
+WHY: A performance appraisal measures an employee's work against set standards and helps guide improvement. Payroll taxes, vacation schedules, and advertising are separate tasks.
+---
+Q: Which of these is a benefit of a clear organizational vision?
+A) It gives employees a shared direction for decisions
+B) It guarantees that sales will increase
+C) It removes the need for goals
+D) It replaces the need for employee training
+ANS: A
+TOPIC: Strategic Management
+WHY: A vision describes where the organization wants to go, helping employees make consistent decisions. A vision guides goals and training; it does not replace them or guarantee sales.
+---
+Q: Which activity best shows a commitment to professional development?
+A) Skipping chapter meetings
+B) Copying a friend's competitive event
+C) Attending leadership workshops and setting personal goals
+D) Avoiding feedback from advisors
+ANS: C
+TOPIC: Professional Development
+WHY: Workshops and personal goal setting build new skills and show a growth mindset. Skipping meetings and avoiding feedback work against professional growth.
+---
+Q: Which of these best describes an entrepreneur?
+A) A person who works only for a government agency
+B) A customer who buys shares in a company
+C) A manager who only follows orders from others
+D) A person who organizes resources and takes risks to start a business
+ANS: D
+TOPIC: Entrepreneurship
+WHY: An entrepreneur identifies opportunities, organizes resources, and accepts risk to create a new venture. Investors buy shares in existing companies but do not start or run them.

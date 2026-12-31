@@ -1,0 +1,206 @@
+Q: A customer service representative feels angry after a rude phone call. What should she do first?
+A) Argue with the customer
+B) Pause, stay calm, and choose a professional response
+C) Hang up on the customer
+D) Complain about the customer to other customers
+ANS: B
+TOPIC: Emotional Intelligence
+WHY: Self-regulation means managing strong emotions so they do not control your actions. Arguing or hanging up damages the customer relationship and the company's image.
+---
+Q: Which skill most directly helps a manager build trust with employees?
+A) Active listening
+B) Interrupting others
+C) Ignoring feedback
+D) Avoiding eye contact
+ANS: A
+TOPIC: Emotional Intelligence
+WHY: Active listening shows employees that their ideas and concerns are valued, which builds trust. Interrupting and ignoring feedback damage trust.
+---
+Q: Emotional intelligence includes all of the following EXCEPT:
+A) Self-awareness
+B) Self-regulation
+C) Empathy
+D) Memorizing tax laws
+ANS: D
+TOPIC: Emotional Intelligence
+WHY: Emotional intelligence covers knowing and managing your own emotions and understanding others. Memorizing tax laws is business knowledge, not an emotional skill.
+---
+Q: A team leader notices two members disagree on a project plan. A good leader should:
+A) Ignore the conflict and hope it stops
+B) Pick a side without listening to either member
+C) Listen to both views and help them find a solution
+D) Cancel the project
+ANS: C
+TOPIC: Emotional Intelligence
+WHY: Listening to both sides and guiding the team to a solution resolves conflict in a constructive way. Ignoring the conflict lets it grow, and taking sides unfairly reduces trust.
+---
+Q: A business has current assets of $80,000 and current liabilities of $40,000. What is its current ratio?
+A) 0.5
+B) 1.0
+C) 2.0
+D) 4.0
+ANS: C
+TOPIC: Financial Analysis
+WHY: The current ratio is current assets divided by current liabilities: $80,000 divided by $40,000 equals 2.0. Dividing liabilities by assets gives 0.5, which is the wrong order.
+---
+Q: Which of these is an asset?
+A) Cash in the bank
+B) A bank loan
+C) Accounts payable
+D) Rent expense
+ANS: A
+TOPIC: Financial Analysis
+WHY: An asset is something of value the business owns, such as cash, equipment, or accounts receivable. Bank loans and accounts payable are liabilities the business owes.
+---
+Q: A business has revenue of $120,000 and expenses of $95,000. What is its net income?
+A) $215,000
+B) $95,000
+C) $120,000
+D) $25,000
+ANS: D
+TOPIC: Financial Analysis
+WHY: Net income equals revenue minus expenses: $120,000 minus $95,000 equals $25,000. Adding the two amounts gives $215,000, which is not income.
+---
+Q: Which financial ratio measures how well a company can pay its short-term debts using its most liquid assets?
+A) Debt-to-equity ratio
+B) Acid-test (quick) ratio
+C) Gross profit margin
+D) Return on equity
+ANS: B
+TOPIC: Financial Analysis
+WHY: The acid-test ratio compares quick assets such as cash and receivables with current liabilities. Gross profit margin and return on equity measure profitability, not short-term liquidity.
+---
+Q: What is the main purpose of an informative business presentation?
+A) To share useful information clearly with the audience
+B) To persuade the audience to buy a product
+C) To entertain the audience with jokes
+D) To delay a decision by the audience
+ANS: A
+TOPIC: Communications
+WHY: An informative presentation is designed to teach the audience something new or explain a topic clearly. Persuasive presentations aim to change beliefs or actions instead.
+---
+Q: Which of these is an example of nonverbal communication?
+A) A written memo
+B) A phone call
+C) An email
+D) Facial expressions and posture
+ANS: D
+TOPIC: Communications
+WHY: Nonverbal communication includes body language, gestures, and facial expressions that send a message without words. Memos, calls, and emails use spoken or written words.
+---
+Q: Which sentence is written in active voice?
+A) The report was written by Maria.
+B) Maria wrote the report.
+C) The report had been written before the deadline.
+D) The report will be written by Maria.
+ANS: B
+TOPIC: Communications
+WHY: In active voice, the subject performs the action: Maria wrote the report. The other sentences put the report first and use passive verb forms.
+---
+Q: What is the basic economic problem?
+A) Prices always rise too fast
+B) Businesses earn too much profit
+C) Resources are limited while wants are unlimited
+D) Governments set all prices
+ANS: C
+TOPIC: Economics
+WHY: Scarcity means people have unlimited wants but limited resources, so they must make choices. The other choices describe opinions or situations rather than the core problem.
+---
+Q: Which of these is the opportunity cost of going to college?
+A) The income from a job you gave up to attend
+B) The price of textbooks
+C) The cost of dorm housing
+D) The cost of a parking permit
+ANS: A
+TOPIC: Economics
+WHY: Opportunity cost is the value of the next-best alternative you give up, such as wages from working. Tuition, books, and housing are direct (out-of-pocket) costs.
+---
+Q: A store employee sees a customer looking confused in an aisle. The best action is to:
+A) Wait until the customer asks for help
+B) Call security
+C) Tell the customer to check online
+D) Approach and politely offer help
+ANS: D
+TOPIC: Customer Relations
+WHY: Proactive, friendly service makes customers feel welcome and increases the chance of a sale. Ignoring a confused customer may make them leave the store.
+---
+Q: Which action best shows a company values customer feedback?
+A) Ignoring online reviews
+B) Responding to reviews and making improvements based on them
+C) Deleting negative reviews
+D) Refusing to accept returns
+ANS: B
+TOPIC: Customer Relations
+WHY: Responding to feedback and fixing problems shows customers their opinions matter. Deleting negative reviews or ignoring feedback damages trust and hides useful information.
+---
+Q: The four Ps of marketing are product, price, place, and:
+A) People
+B) Profit
+C) Promotion
+D) Packaging
+ANS: C
+TOPIC: Marketing
+WHY: Promotion is the fourth P, covering advertising, personal selling, sales promotion, and public relations. People, profit, and packaging are not part of the classic marketing mix.
+---
+Q: A company divides its customers into groups based on where they live. This is:
+A) Geographic segmentation
+B) Behavioral segmentation
+C) Demographic segmentation
+D) Product positioning
+ANS: A
+TOPIC: Marketing
+WHY: Geographic segmentation divides the market by location such as state, city, or neighborhood. Demographic segmentation uses characteristics such as age and income.
+---
+Q: Which of these is an example of a tort?
+A) Signing a contract
+B) Filing a tax return
+C) Negligence that causes injury to another person
+D) Buying a business license
+ANS: C
+TOPIC: Business Law
+WHY: A tort is a wrongful act that harms another person or her property, such as negligence. Signing contracts and filing taxes are lawful business actions.
+---
+Q: Which of these best describes the role of operations in a business?
+A) Planning advertisements and promotions
+B) Converting resources into goods and services efficiently
+C) Hiring and firing employees
+D) Keeping financial records
+ANS: B
+TOPIC: Operations
+WHY: Operations is the function that turns inputs such as materials, labor, and equipment into goods and services. Marketing handles promotion, human resources handles hiring, and accounting keeps financial records.
+---
+Q: A company installs a sprinkler system to reduce fire damage. This is an example of risk:
+A) Transfer
+B) Avoidance
+C) Retention
+D) Reduction
+ANS: D
+TOPIC: Risk Management
+WHY: A sprinkler system lowers the chance or severity of loss, so it is risk reduction. Risk transfer would mean buying insurance, and risk avoidance would mean closing the facility.
+---
+Q: Which of these is an example of pay based on the number of units a worker produces?
+A) Piece-rate pay
+B) Salary
+C) Commission
+D) Paid vacation
+ANS: A
+TOPIC: Human Resources Management
+WHY: Piece-rate pay gives a worker a set amount for each unit produced, which rewards productivity. Salary is a fixed amount, and commission is based on sales revenue.
+---
+Q: A business sets a goal to open two new locations in the next five years. This is an example of:
+A) A tactical daily task
+B) An operational procedure
+C) A customer complaint
+D) A strategic goal
+ANS: D
+TOPIC: Strategic Management
+WHY: Strategic goals are long-term targets that guide the direction of the whole organization. Daily tasks and procedures are short-term operational activities.
+---
+Q: Which of these is an example of using information technology to improve business communication?
+A) Filing paper receipts in a desk drawer
+B) Using cloud-based shared documents for team projects
+C) Writing notes on a sticky pad
+D) Ignoring email from co-workers
+ANS: B
+TOPIC: Information Management
+WHY: Cloud-based shared documents let team members view and edit the same file from different places. Paper storage and sticky notes do not support fast, shared communication.

@@ -1,0 +1,198 @@
+---
+Q: FDIC insurance protects:
+A) Investment losses in the stock market
+B) Mortgages held by landlords
+C) Customer deposits at insured banks up to the insured limit
+D) Every loan a bank makes to a business
+ANS: C
+TOPIC: Financial Institutions
+WHY: The FDIC insures deposits at member banks up to the coverage limit if the bank fails. It does not cover stock losses or protect banks from bad loans.
+---
+Q: Which type of financial institution raises capital for companies by underwriting stock and bond issues?
+A) Commercial bank
+B) Credit union
+C) Insurance company
+D) Investment bank
+ANS: D
+TOPIC: Financial Institutions
+WHY: Investment banks help companies sell new securities to investors and advise on mergers. Commercial banks and credit unions mainly take deposits and make loans.
+---
+Q: If the Federal Reserve raises interest rates, borrowing generally:
+A) Becomes cheaper for consumers
+B) Stays exactly the same
+C) Becomes more expensive, which can slow spending
+D) Stops completely
+ANS: C
+TOPIC: Economics
+WHY: Higher rates raise the cost of loans and credit, so consumers and businesses often borrow and spend less. Lower rates, not higher ones, make borrowing cheaper.
+---
+Q: Inflation is best defined as:
+A) A drop in the unemployment rate
+B) A general rise in the price level over time
+C) An increase in a country's exports
+D) A decrease in the money supply
+ANS: B
+TOPIC: Economics
+WHY: Inflation means the general level of prices is rising, so money buys less. A single price change or a job statistic does not define inflation.
+---
+Q: Which phase of the business cycle is marked by falling output and rising unemployment?
+A) Expansion
+B) Peak
+C) Contraction
+D) Recovery
+ANS: C
+TOPIC: Economics
+WHY: During a contraction, or recession, output falls and jobs are cut. Expansion and recovery are periods of rising output and employment.
+---
+Q: A country has a trade surplus when it:
+A) Imports more than it exports
+B) Exports more than it imports
+C) Stops trading with other countries
+D) Raises tariffs to 100 percent
+ANS: B
+TOPIC: Economics
+WHY: A surplus means the value of exports is greater than the value of imports. Importing more than exporting creates a trade deficit.
+---
+Q: The accounting equation is:
+A) Assets = Liabilities + Owner's Equity
+B) Assets = Revenue minus Expenses
+C) Cash = Profit
+D) Liabilities = Assets + Equity
+ANS: A
+TOPIC: Accounting
+WHY: Everything the business owns is claimed by either creditors or owners: Assets = Liabilities + Equity. Revenue minus expenses is the formula for net income, not the accounting equation.
+---
+Q: Double-entry accounting means that:
+A) Each transaction is recorded twice in the same account
+B) Two people must sign every entry
+C) Entries are made only once a month
+D) Every transaction affects at least two accounts and total debits equal total credits
+ANS: D
+TOPIC: Accounting
+WHY: Each transaction is recorded with equal debits and credits in at least two accounts. Recording the same entry twice in one account would make the books wrong, not balanced.
+---
+Q: A journal entry that debits Cash and credits Sales Revenue records:
+A) A payment to a supplier
+B) A cash sale of goods or services
+C) A purchase of equipment on credit
+D) A withdrawal by the owner
+ANS: B
+TOPIC: Accounting
+WHY: Cash increases and revenue is earned, which is a cash sale. Buying equipment on credit would debit Equipment and credit Accounts Payable.
+---
+Q: The Fair Labor Standards Act sets national rules for:
+A) Minimum wage and overtime pay
+B) Insider trading
+C) Patents and copyrights
+D) Product safety recalls
+ANS: A
+TOPIC: Business Law
+WHY: The FLSA establishes minimum wage, overtime, and child labor standards. Insider trading is securities law, and recalls are handled by consumer safety agencies.
+---
+Q: A contract signed by a person who was forced into the agreement lacks:
+A) Consideration
+B) Legality
+C) Capacity
+D) Voluntary consent
+ANS: D
+TOPIC: Business Law
+WHY: Duress means the party did not freely agree, so consent is not voluntary and the contract may be voidable. Capacity concerns age or mental ability, not pressure.
+---
+Q: The coupon rate of a bond is:
+A) The bond's current market price
+B) The date the bond matures
+C) The interest rate the issuer pays the bondholder
+D) The company's annual dividend
+ANS: C
+TOPIC: Investments
+WHY: The coupon rate sets the interest paid on the bond's face value each year. The market price changes with interest rates, and dividends apply to stock, not bonds.
+---
+Q: Diversification reduces:
+A) All investment risk to zero
+B) Unsystematic risk by spreading money across different assets
+C) Taxes on every type of gain
+D) The need to save for retirement
+ANS: B
+TOPIC: Investments
+WHY: Spreading money across assets lowers the risk tied to any one company or industry. Market-wide risk and taxes are not removed by diversification.
+---
+Q: Which action by a business usually improves the collection of overdue accounts?
+A) Ignoring unpaid invoices for several months
+B) Sending timely reminders and setting clear credit terms
+C) Raising credit limits for customers who pay late
+D) Stopping all future invoices
+ANS: B
+TOPIC: Credit and Collections
+WHY: Clear terms set expectations, and prompt reminders keep receivables from getting old. Ignoring late payers or giving them more credit increases losses.
+---
+Q: In a business email, the most important message should appear:
+A) At the very end
+B) Only in an attachment
+C) Nowhere in particular
+D) Near the beginning
+ANS: D
+TOPIC: Communications
+WHY: Busy readers may skim, so the main point belongs in the opening lines. Burying it at the end or in an attachment makes it easy to miss.
+---
+Q: A financial advisor who recommends a product mainly because it pays a higher commission violates:
+A) The customer's right to privacy
+B) The company dress code
+C) The company marketing plan
+D) The advisor's fiduciary duty to put the client's interest first
+ANS: D
+TOPIC: Customer Relations
+WHY: A fiduciary must act in the client's best interest and disclose conflicts of interest. Putting a commission ahead of the client's needs is a conflict of interest.
+---
+Q: The four Ps of marketing are:
+A) Product, price, place, promotion
+B) People, profit, plan, price
+C) Product, profit, policy, promotion
+D) Price, payroll, place, people
+ANS: A
+TOPIC: Marketing
+WHY: The marketing mix is made up of product, price, place, and promotion. Profit and payroll are financial terms, not part of the marketing mix.
+---
+Q: The main operational role of a company's finance department is to:
+A) Design advertisements
+B) Hire all new employees
+C) Ship customer orders
+D) Plan, track, and control the company's money and report its financial results
+ANS: D
+TOPIC: Operations
+WHY: Finance handles budgeting, cash flow, recording transactions, and financial reporting. Advertising, hiring, and shipping belong to other departments.
+---
+Q: Comparing the bank statement with company records to find differences is called:
+A) Bank reconciliation
+B) Budgeting
+C) Auditing
+D) Posting
+ANS: A
+TOPIC: Financial-Information Management
+WHY: Bank reconciliation matches the bank's balance with the company's cash records and explains items like outstanding checks. Budgeting is planning future spending.
+---
+Q: A company has sales of $200,000, variable costs of 60 percent of sales, and fixed costs of $50,000. What is its operating profit?
+A) $30,000
+B) $80,000
+C) $50,000
+D) $120,000
+ANS: A
+TOPIC: Financial Analysis
+WHY: Contribution margin is 40 percent of $200,000 = $80,000. Subtract fixed costs of $50,000 to get $30,000. Forgetting to subtract fixed costs gives the wrong $80,000.
+---
+Q: Inventory turnover is calculated as:
+A) Cost of goods sold divided by average inventory
+B) Sales divided by total assets
+C) Net income divided by sales
+D) Inventory divided by current liabilities
+ANS: A
+TOPIC: Financial Analysis
+WHY: Inventory turnover shows how many times inventory is sold and replaced during a period. Sales divided by assets is asset turnover, a different ratio.
+---
+Q: A high debt-to-assets ratio indicates that a company:
+A) Has very low financial risk
+B) Relies heavily on borrowed money
+C) Has no liabilities at all
+D) Holds strong cash reserves
+ANS: B
+TOPIC: Financial Analysis
+WHY: A high ratio means most assets were funded with debt, which raises financial risk. A low ratio would show low reliance on borrowing.

@@ -1,0 +1,110 @@
+What is a collectible as an investment? | An item like art, coins or cards bought hoping it rises in value; it is risky because it has no income and values can be volatile. | Investing
+What is a bond's face value (par value)? | The amount the issuer repays the bondholder at maturity, usually $1,000 per bond. | Investing
+What is a bond coupon rate? | The fixed interest rate the bond issuer pays the bondholder each year based on face value. | Investing
+What is a bond's yield to maturity? | The total return an investor expects if a bond is held until maturity, including interest and any gain or loss from the purchase price. | Investing
+What is a U.S. Treasury bond? | A long-term debt security issued by the U.S. government, considered very low risk because it is backed by the government's taxing power. | Investing
+What is a municipal bond? | A bond issued by a state or local government, often with interest that is exempt from federal income tax. | Investing
+What is a corporate bond? | A bond issued by a company to raise money, usually paying higher interest than government bonds because it carries more risk. | Investing
+What is a junk bond? | A high-yield bond with a low credit rating and higher risk of default. | Investing
+What is a bond rating? | A grade from an agency like Moody's or S&P that shows the issuer's creditworthiness and risk of default. | Investing
+What is a zero-coupon bond? | A bond sold at a deep discount that pays no regular interest and repays face value at maturity. | Investing
+What is a margin account? | A brokerage account that lets an investor borrow money from the broker to buy securities, using the account as collateral. | Investing
+What is buying on margin? | Borrowing money from a broker to buy investments, which increases both potential gains and losses. | Investing
+What is the S&P 500? | A stock market index of about 500 large U.S. companies used as a benchmark for the U.S. stock market. | Investing
+What is the Dow Jones Industrial Average? | A price-weighted index of 30 large U.S. companies. | Investing
+What is the NASDAQ? | An electronic stock exchange known for listing many technology companies. | Investing
+What is an expense ratio? | The annual fee a fund charges, shown as a percentage of assets, which reduces your returns. | Investing
+A fund charges a 0.5% expense ratio on a $10,000 investment. What is the annual fee? | $50 | Investing
+What is a load (sales charge) on a mutual fund? | A commission or fee paid to buy or sell a fund, which reduces the amount invested. | Investing
+What is a target-date retirement fund? | A fund that automatically adjusts its mix of stocks and bonds to become more conservative as the target retirement year gets closer. | Investing
+What is dollar-cost averaging? | Investing a fixed amount regularly, which buys more shares when prices are low and fewer when prices are high. | Investing
+An investor puts $100 a month into a stock. Prices are $10, $20 and $10 over three months. How many total shares are bought? | 10 + 5 + 10 = 25 shares. | Investing
+What is the difference between an active and a passive investing strategy? | Active managers pick investments to beat the market; passive investing tracks an index with lower costs. | Investing
+What is reinvesting dividends? | Using cash dividends to buy more shares instead of taking the cash, which compounds growth. | Investing
+What is a hedge fund? | A private investment fund for wealthy or institutional investors that often uses higher-risk or leveraged strategies. | Investing
+What is a Ponzi scheme? | A scam that pays early investors with money from new investors instead of real profits. | Investing
+What is credit? | The ability to borrow money or buy now and pay later, based on trust that the borrower will repay. | Managing Credit
+What is a credit score? | A number that estimates how likely a person is to repay debt, based on their credit history. | Managing Credit
+What is the common FICO score range? | 300 to 850 | Managing Credit
+What FICO score range is generally considered very good? | About 740 to 799; scores of 800 and above are exceptional. | Managing Credit
+What is the largest factor in a FICO score? | Payment history, about 35% of the score. | Managing Credit
+What is the second-largest factor in a FICO score? | Amounts owed (credit utilization), about 30% of the score. | Managing Credit
+What is credit utilization? | The amount of credit card balances used divided by the total credit limit, shown as a percentage. | Managing Credit
+A card has a $2,000 limit and a $300 balance. What is the credit utilization? | 300 / 2,000 = 15%. | Managing Credit
+What utilization ratio is usually recommended to keep a strong score? | Below 30%, and ideally under 10%. | Managing Credit
+Name the three major U.S. credit bureaus. | Equifax, Experian and TransUnion. | Managing Credit
+What is a credit report? | A record of a person's borrowing and repayment history, used to create credit scores. | Managing Credit
+How often can you get a free credit report from each bureau? | At least once every 12 months by federal law, and weekly through AnnualCreditReport.com in recent years. | Managing Credit
+What is a credit card grace period? | The time after a statement closes during which you can pay the full balance without interest. | Managing Credit
+What is APR on a credit card? | The annual percentage rate, the yearly cost of borrowing expressed as a percentage. | Managing Credit
+A credit card has a 24% APR. What is the approximate monthly interest rate? | 24% / 12 = 2% per month. | Managing Credit
+A card balance of $1,000 carries a 2% monthly interest rate. What is the interest charge for one month with no payment? | $20 | Managing Credit
+Why does paying only the minimum payment keep you in debt longer? | Most of the payment goes to interest, so the principal falls slowly and total interest grows. | Managing Credit
+What is the minimum payment trap? | Making only the minimum payment each month, which stretches repayment for years and greatly increases interest cost. | Managing Credit
+What is a secured credit card? | A card that requires a cash deposit as collateral, often used to build credit. | Managing Credit
+What is an unsecured credit card? | A card with no cash deposit required, granted based on the borrower's credit history. | Managing Credit
+What is a co-signer? | A person who agrees to repay a loan if the primary borrower does not, helping someone qualify for credit. | Managing Credit
+What is an authorized user on a credit card? | A person allowed to use an account holder's card without being legally responsible for the debt. | Managing Credit
+What is a cash advance on a credit card? | Borrowing cash against a credit line, usually with a fee and a higher interest rate starting immediately. | Managing Credit
+What is an annual fee on a credit card? | A yearly charge for holding the card, separate from interest. | Managing Credit
+What is a credit limit? | The maximum amount a borrower may charge on a credit account. | Managing Credit
+What is the difference between a secured loan and an unsecured loan? | A secured loan is backed by collateral, like a car; an unsecured loan is not. | Managing Credit
+What is collateral? | An asset pledged to a lender that can be taken if the borrower fails to repay. | Managing Credit
+What is default? | Failing to repay a loan as agreed, which damages credit and can lead to collection or asset loss. | Managing Credit
+What is a student loan? | Money borrowed to pay for education that must be repaid with interest. | Managing Credit
+What is the difference between a subsidized and an unsubsidized federal student loan? | With subsidized loans the government pays interest while the student is in school; with unsubsidized loans the student pays it. | Managing Credit
+What happens to a federal student loan if the borrower does not pay? | It can go into default, harming credit; the government can garnish wages and tax refunds. | Managing Credit
+What is loan forbearance or deferment? | A temporary pause or reduction in student loan payments, which may or may not stop interest from accruing. | Managing Credit
+What is an auto loan? | A secured loan used to buy a vehicle, with the car as collateral. | Managing Credit
+What is a down payment on a loan? | The part of a purchase paid upfront in cash, reducing the amount borrowed. | Managing Credit
+A car costs $12,000 with a $2,000 down payment. How much is financed? | $10,000 | Managing Credit
+What is a mortgage? | A loan used to buy real estate, with the property as collateral. | Managing Credit
+What is an amortization schedule? | A table showing each loan payment's split between interest and principal and the remaining balance over time. | Managing Credit
+Why do early mortgage payments go mostly to interest? | Interest is charged on the remaining balance, which is largest at the start. | Managing Credit
+What is a payday loan? | A short-term, very high-cost loan due on the next payday, with fees that can equal an APR of hundreds of percent. | Managing Credit
+What is a title loan? | A high-cost loan using a car title as collateral, with the risk of losing the vehicle. | Managing Credit
+What is a rent-to-own agreement? | Renting an item with an option to buy, usually at a total cost far higher than paying cash. | Managing Credit
+What law regulates debt collection practices? | The Fair Debt Collection Practices Act, which limits how collectors may contact and treat debtors. | Managing Credit
+What is debt consolidation? | Combining several debts into one loan, often to get one payment or a lower rate. | Managing Credit
+When is debt consolidation a poor choice? | When it only stretches out payments or turns unsecured debt into secured debt without fixing spending habits. | Managing Credit
+What is a credit counseling service? | A nonprofit service that helps people manage debt, make budgets and negotiate repayment plans. | Managing Credit
+What is bankruptcy? | A legal process that can discharge or reorganize debts when a person cannot repay; it severely damages credit for years. | Managing Credit
+What is the difference between Chapter 7 and Chapter 13 bankruptcy? | Chapter 7 liquidates assets to pay debts; Chapter 13 sets up a repayment plan using future income. | Managing Credit
+What is a credit freeze? | A free tool that blocks lenders from viewing your credit report to prevent new accounts from being opened by identity thieves. | Managing Credit
+What is a credit fraud alert? | A notice on your credit report asking lenders to verify your identity before extending credit. | Managing Credit
+What is the difference between credit and debt? | Credit is the ability or agreement to borrow; debt is the money actually owed. | Managing Credit
+What is a loan's term? | The length of time over which a loan must be repaid. | Managing Credit
+Why does a longer loan term often mean paying more total interest? | Interest accrues over more time on a larger balance, even if each monthly payment is lower. | Managing Credit
+What is a credit-builder loan? | A small loan held in a savings account that is released after the borrower makes payments, helping build credit. | Managing Credit
+How long do late payments generally stay on a credit report? | Up to seven years. | Managing Credit
+What is a hard inquiry? | A credit check by a lender when you apply for credit, which can slightly lower your score for a short time. | Managing Credit
+What is risk management? | Identifying, assessing and handling risks to reduce potential loss. | Managing Risk
+What is insurance? | A risk-transfer tool where a person pays a premium to a company that agrees to cover specified losses. | Managing Risk
+What is a premium in insurance? | The amount paid, usually monthly or yearly, for an insurance policy. | Managing Risk
+What is a deductible? | The amount the policyholder pays toward a covered loss before the insurer pays. | Managing Risk
+What is a coverage limit? | The maximum amount an insurer will pay for a covered loss. | Managing Risk
+With a $500 deductible, how much does insurance pay for a $3,000 covered loss? | $2,500 | Managing Risk
+What is a copay? | A fixed fee paid for a medical visit or prescription under a health plan. | Managing Risk
+What is coinsurance? | The percentage of a covered cost the policyholder pays after the deductible. | Managing Risk
+What is an out-of-pocket maximum? | The most a person pays for covered medical costs in a year; after that, the insurer pays 100%. | Managing Risk
+Name the four common ways to manage risk. | Avoid the risk, reduce it, transfer (insure) it, or retain (accept) it. | Managing Risk
+What is risk retention? | Choosing to accept a risk and pay any losses yourself, often because the cost is small. | Managing Risk
+What is risk avoidance? | Eliminating an activity that creates a risk rather than accepting it. | Managing Risk
+What is risk reduction? | Taking steps to lower the chance or size of a loss, like installing smoke detectors. | Managing Risk
+What is risk transfer? | Shifting the burden of a loss to another party, usually by buying insurance. | Managing Risk
+What is liability insurance on an auto policy? | Coverage that pays for damage or injury you cause to others. | Managing Risk
+What is collision coverage on an auto policy? | Coverage that pays for damage to your own car from a crash, regardless of who was at fault. | Managing Risk
+What is comprehensive auto coverage? | Coverage for damage to your own car from causes other than crashes, such as fire, theft, vandalism or weather. | Managing Risk
+Why is health insurance important? | Medical costs can be very high, and insurance shares those costs and provides preventive care. | Managing Risk
+What is a Health Savings Account (HSA)? | A tax-advantaged account to save for qualified medical costs, available with high-deductible health plans. | Managing Risk
+What is term life insurance? | Life insurance that covers a set number of years and pays a benefit only if the insured dies during that term. | Managing Risk
+What is whole life insurance? | Permanent life insurance with a cash value component that lasts a lifetime; it costs more than term insurance. | Managing Risk
+Why does whole life insurance have higher premiums than term? | It lasts a lifetime and builds cash value, so more of the premium funds those features. | Managing Risk
+What is disability insurance? | Coverage that replaces part of your income if you cannot work because of illness or injury. | Managing Risk
+What is identity theft? | Someone uses your personal information, like your Social Security number, to commit fraud or open accounts in your name. | Managing Risk
+What is phishing? | A scam that uses fake emails, texts or websites to trick people into sharing personal or financial information. | Managing Risk
+Name two steps to protect against identity theft. | Use strong unique passwords or two-factor authentication, and never share your Social Security number or account details with unknown contacts. | Managing Risk
+What should you do if your identity is stolen? | Report it to the FTC at IdentityTheft.gov, place a fraud alert or freeze, and contact affected banks and credit bureaus. | Managing Risk
+What is the role of an emergency plan in risk management? | It prepares you to respond to events like job loss, medical bills or natural disasters with savings and insurance. | Managing Risk
+What is the relationship between risk and insurance premiums? | Higher risk, like a young driver or a flood zone, usually means higher premiums. | Managing Risk
+What is a rider on an insurance policy? | An extra provision added to a policy, usually for an additional premium, to cover specific items or situations. | Managing Risk

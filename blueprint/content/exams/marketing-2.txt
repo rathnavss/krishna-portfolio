@@ -1,0 +1,198 @@
+---
+Q: Which of the following is an example of secondary marketing data?
+A) A survey conducted by the company itself
+B) A customer focus group run by the company
+C) Observation of shoppers in the company's store
+D) A U.S. Census Bureau report
+ANS: D
+TOPIC: Marketing-Information Management
+WHY: Secondary data were collected by someone else, such as the Census Bureau, for another purpose. Surveys, focus groups, and store observation are primary data collected first-hand.
+---
+Q: The main purpose of test marketing is to:
+A) Set the final price for all markets
+B) Train the sales staff
+C) Measure how consumers respond to a product before a full launch
+D) Hire new employees
+ANS: C
+TOPIC: Marketing-Information Management
+WHY: Test marketing sells the product in a limited area to see real customer response before a full launch. It is a research step, not a pricing or staffing tool.
+---
+Q: Which survey question is most likely to produce biased results?
+A) "How often do you shop with us?"
+B) "Which feature matters most to you?"
+C) "Don't you agree our low prices are the best in town?"
+D) "How would you rate our service?"
+ANS: C
+TOPIC: Marketing-Information Management
+WHY: The question leads the respondent toward a "yes" answer by suggesting the expected response. Neutral wording, as in the other questions, allows honest answers.
+---
+Q: Product positioning is best defined as:
+A) The physical place where a product sits on a store shelf
+B) The number of items in a company's product mix
+C) The manufacturing cost of a product
+D) Creating an image of the product in customers' minds relative to competitors
+ANS: D
+TOPIC: Product/Service Management
+WHY: Positioning is about the impression a product creates in the mind of the customer. Shelf placement is a distribution decision, not positioning.
+---
+Q: A warranty and free installation added to a basic laptop are examples of a(n):
+A) Convenience product
+B) Augmented product
+C) Product line
+D) Brand mark
+ANS: B
+TOPIC: Product/Service Management
+WHY: The augmented product includes extra services and benefits added to the core product. A brand mark is a symbol or design, not an added service.
+---
+Q: In the decline stage of the product life cycle, a firm should usually:
+A) Increase promotion spending sharply
+B) Raise prices to their highest level
+C) Decide whether to harvest or discontinue the product
+D) Add new features as fast as possible
+ANS: C
+TOPIC: Product/Service Management
+WHY: When sales fall for good, the company must cut costs, sell off the product, or drop it. Heavy new spending on features or promotion rarely revives a product in decline.
+---
+Q: Publicity differs from advertising because publicity is:
+A) Paid for by the company
+B) Not paid for by the company and appears as news or editorial content
+C) Always negative
+D) Used only online
+ANS: B
+TOPIC: Promotion
+WHY: Publicity is free media coverage the company does not pay for and does not fully control. Advertising is paid and controlled by the company.
+---
+Q: A company sends a press release about its charity fundraiser to local newspapers. This is an example of:
+A) Public relations
+B) Personal selling
+C) Sales promotion
+D) Direct mail
+ANS: A
+TOPIC: Promotion
+WHY: Public relations builds goodwill and manages the company's image, and press releases are a common PR tool. Sales promotion and direct mail are paid, short-term selling efforts.
+---
+Q: What is the main goal of institutional advertising?
+A) Sell one specific product this week
+B) Clear old inventory quickly
+C) Recruit new retailers
+D) Build the company's image or goodwill
+ANS: D
+TOPIC: Promotion
+WHY: Institutional advertising promotes the organization as a whole rather than one product. Product advertising, by contrast, focuses on a specific item or service.
+---
+Q: Suggestive selling is best described as:
+A) Pressuring a customer to buy the most expensive item
+B) Recommending related items to add to a customer's purchase
+C) Cold calling new sales prospects
+D) Lowering prices to close a sale quickly
+ANS: B
+TOPIC: Selling
+WHY: Suggestive selling adds related products, such as suggesting a belt with pants. Pressuring a customer or cutting prices is not the goal of suggestive selling.
+---
+Q: Which step of the selling process comes last, after the sale has been made?
+A) Overcoming objections
+B) Prospecting
+C) Determining needs
+D) Follow-up and service
+ANS: D
+TOPIC: Selling
+WHY: Follow-up after the sale builds trust and repeat business. Prospecting and determining needs happen before the sale, and objections are handled before closing.
+---
+Q: Setting a high price for a new product to target buyers who value it first, then lowering the price later, is:
+A) Penetration pricing
+B) Price skimming
+C) Odd-even pricing
+D) Loss-leader pricing
+ANS: B
+TOPIC: Pricing
+WHY: Price skimming charges early buyers a premium and lowers the price over time. Penetration pricing does the reverse by starting low.
+---
+Q: A grocery store advertises milk at a very low price to attract shoppers who then buy other items. This is:
+A) Loss-leader pricing
+B) Bundle pricing
+C) Price skimming
+D) Prestige pricing
+ANS: A
+TOPIC: Pricing
+WHY: A loss leader is priced low, sometimes below cost, to draw customers in who then buy profitable items. Bundle pricing combines items for one price instead.
+---
+Q: Selling directly to consumers through the company's own website is an example of:
+A) An indirect channel
+B) Intensive distribution
+C) A direct channel
+D) A broker arrangement
+ANS: C
+TOPIC: Channel Management
+WHY: A direct channel moves goods from producer to consumer with no middlemen. A broker or retailer would make it an indirect channel.
+---
+Q: Customer relationship management (CRM) software mainly helps a business to:
+A) Track and use customer information to build better relationships
+B) Manage employee payroll only
+C) Design new company logos
+D) Avoid customer feedback
+ANS: A
+TOPIC: Customer Relations
+WHY: CRM stores purchase history and preferences so the business can personalize service and marketing. Payroll and logo design are unrelated to CRM.
+---
+Q: Which of the following is a fixed cost for a bakery?
+A) Flour
+B) Packaging boxes
+C) Hourly wages for extra weekend staff
+D) Monthly rent
+ANS: D
+TOPIC: Economics
+WHY: Fixed costs do not change with the number of items produced, so rent stays the same each month. Flour, boxes, and hourly wages rise as production rises, so they are variable costs.
+---
+Q: A product sells for $20 and costs $12. What is the gross margin percentage?
+A) 40%
+B) 60%
+C) 8%
+D) 12%
+ANS: A
+TOPIC: Financial Analysis
+WHY: Gross margin is the gross profit ($8) divided by the selling price ($20), which is 40%. Dividing by cost would give the markup (66.7%), not the margin.
+---
+Q: When taking a phone message for a coworker, a good practice is to:
+A) Record the caller's name, number, and purpose accurately
+B) Leave out the caller's number to save time
+C) Take notes only if you already know the caller
+D) Share the message with other customers
+ANS: A
+TOPIC: Communications
+WHY: Complete and accurate messages let the coworker return the call prepared. Leaving out details or sharing messages with customers breaks confidentiality and causes errors.
+---
+Q: Just-in-time (JIT) inventory management aims to:
+A) Keep large stockpiles of goods at all times
+B) Receive inventory just as it is needed to reduce holding costs
+C) Order from only one supplier forever
+D) Delay customer deliveries to save money
+ANS: B
+TOPIC: Operations
+WHY: JIT cuts storage costs by timing deliveries to match production or sales. Stockpiling goods is the opposite of JIT.
+---
+Q: A SWOT analysis examines which four factors?
+A) Sales, wages, orders, training
+B) Strategy, work, operations, tactics
+C) Price, promotion, place, product
+D) Strengths, weaknesses, opportunities, threats
+ANS: D
+TOPIC: Strategic Management
+WHY: SWOT reviews internal strengths and weaknesses and external opportunities and threats. The four Ps are a marketing mix, not a SWOT analysis.
+---
+Q: Which of the following is a key purpose of information management in a business?
+A) Collecting, storing, and protecting data so it can be used for decisions
+B) Printing every email a company receives
+C) Deleting old customer records every week
+D) Preventing employees from using any data
+ANS: A
+TOPIC: Information Management
+WHY: Information management makes sure data are accurate, secure, and available to the people who need them. Deleting records or blocking access does not help decision making.
+---
+Q: What is the first step in the human resources planning process?
+A) Recruit applicants
+B) Interview candidates
+C) Train new hires
+D) Conduct a job analysis
+ANS: D
+TOPIC: Human Resources Management
+WHY: A job analysis defines the duties and skills a position needs before anyone is recruited. Recruiting, interviewing, and training all depend on that analysis.

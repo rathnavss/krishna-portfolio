@@ -1,0 +1,135 @@
+What is the accounting equation? | Assets = Liabilities + Owner's Equity | Financial Analysis
+What does a balance sheet show? | A snapshot of a company's assets, liabilities and equity at a single point in time | Financial Analysis
+What does an income statement show? | Revenue and expenses over a period, ending with net profit or loss | Financial Analysis
+What is gross profit? | Revenue minus cost of goods sold | Financial Analysis
+What is the formula for gross profit margin? | (Gross profit ÷ Revenue) × 100 | Financial Analysis
+What is the formula for net profit margin? | (Net income ÷ Revenue) × 100 | Financial Analysis
+What does COGS stand for and mean? | Cost of Goods Sold, the direct cost of the products a company sells | Financial Analysis
+What is the formula for current ratio? | Current assets ÷ Current liabilities | Financial Analysis
+A company has current assets of $60,000 and current liabilities of $30,000. What is its current ratio? | 2.0 | Financial Analysis
+A firm has current assets of $45,000 and current liabilities of $60,000. What is the current ratio and what does it suggest? | 0.75, below 1.0, so a possible liquidity problem | Financial Analysis
+What is the formula for the quick (acid-test) ratio? | (Cash + Marketable securities + Accounts receivable) ÷ Current liabilities | Financial Analysis
+Which items does the quick ratio exclude that the current ratio includes? | Inventory and prepaid expenses | Financial Analysis
+What is the formula for working capital? | Current assets − Current liabilities | Financial Analysis
+A firm has current assets of $80,000 and current liabilities of $50,000. What is its working capital? | $30,000 | Financial Analysis
+What is the formula for the debt ratio? | Total liabilities ÷ Total assets | Financial Analysis
+A company has total assets of $500,000 and total liabilities of $200,000. What is its debt ratio? | 0.40, or 40% | Financial Analysis
+What does a high debt ratio suggest about a company? | It relies heavily on borrowed money, which raises financial risk | Financial Analysis
+What is the formula for the debt-to-equity ratio? | Total liabilities ÷ Total owner's equity | Financial Analysis
+What is the formula for return on investment (ROI)? | (Net gain from the investment ÷ Cost of the investment) × 100 | Financial Analysis
+An investment costs $2,000 and produces a $500 gain. What is the ROI? | 25% | Financial Analysis
+What is the formula for return on assets (ROA)? | Net income ÷ Total assets | Financial Analysis
+What is the formula for return on equity (ROE)? | Net income ÷ Owner's equity | Financial Analysis
+What is the break-even point formula in units? | Fixed costs ÷ (Selling price per unit − Variable cost per unit) | Financial Analysis
+Fixed costs are $10,000, price is $25 and variable cost is $15 per unit. What is the break-even point in units? | 1,000 units | Financial Analysis
+What is contribution margin per unit? | Selling price per unit minus variable cost per unit | Financial Analysis
+Fixed costs are $6,000 and contribution margin is $40 per unit. How many units are needed to break even? | 150 units | Financial Analysis
+What is the margin of safety? | How far sales can fall before the company reaches its break-even point | Financial Analysis
+What is the break-even point formula in sales dollars? | Fixed costs ÷ Contribution margin ratio | Financial Analysis
+How do you calculate the contribution margin ratio? | Contribution margin per unit ÷ Selling price per unit | Financial Analysis
+Fixed costs are $12,000 and the contribution margin ratio is 40%. What are break-even sales? | $30,000 | Financial Analysis
+How do you calculate inventory turnover? | Cost of goods sold ÷ Average inventory | Financial Analysis
+COGS is $120,000 and average inventory is $20,000. What is inventory turnover? | 6 times per year | Financial Analysis
+What does a high inventory turnover usually mean? | Inventory sells quickly, which can mean efficient stock management | Financial Analysis
+How do you calculate accounts receivable turnover? | Net credit sales ÷ Average accounts receivable | Financial Analysis
+What does days sales outstanding (DSO) measure? | The average number of days it takes to collect payment after a sale | Financial Analysis
+What is the formula for earnings per share (EPS)? | (Net income − Preferred dividends) ÷ Number of common shares outstanding | Financial Analysis
+What is a variable cost? | A cost that changes in total with the level of production or sales, such as materials | Financial Analysis
+What is a fixed cost? | A cost that stays the same in total regardless of sales volume, such as rent | Financial Analysis
+Which of these is an example of a mixed (semivariable) cost? | A utility bill with a flat base fee plus a charge per unit used | Financial Analysis
+What is operating leverage? | The effect of fixed costs on profit: higher fixed costs make profit more sensitive to sales changes | Financial Analysis
+What is operating profit (EBIT)? | Gross profit minus operating expenses | Financial Analysis
+What is depreciation? | The systematic allocation of an asset's cost over its useful life | Financial Analysis
+What is the straight-line depreciation formula? | (Asset cost − Salvage value) ÷ Useful life in years | Financial Analysis
+A machine costs $11,000 with $1,000 salvage value and a 5-year life. What is the annual straight-line depreciation? | $2,000 | Financial Analysis
+What is amortization? | The gradual write-off of the cost of an intangible asset over its useful life | Financial Analysis
+What is a pro forma financial statement? | A projected statement that estimates future performance based on stated assumptions | Financial Analysis
+What is a cash budget? | A plan that estimates cash receipts and cash payments over a period | Financial Analysis
+What does a cash flow statement show? | Cash moving in and out of a business from operating, investing and financing activities | Financial Analysis
+What are the three sections of a cash flow statement? | Operating activities, investing activities and financing activities | Financial Analysis
+What is free cash flow? | Operating cash flow minus capital expenditures | Financial Analysis
+What does positive cash flow mean? | More cash is coming in than going out during the period | Financial Analysis
+Why can a profitable company still run out of cash? | Profit is not cash: slow collections or heavy spending can create a cash shortage | Financial Analysis
+What is vertical analysis (common-size analysis)? | Expressing each line on a statement as a percentage of a base figure, such as sales | Financial Analysis
+What is horizontal analysis? | Comparing financial statement figures across periods to find trends | Financial Analysis
+What is variance analysis? | Comparing actual results with budgeted results and explaining the differences | Financial Analysis
+A budget is $5,000 and actual spending is $5,500. What is the variance? | $500 unfavorable variance, an overspend of 10% | Financial Analysis
+What is a favorable variance on an expense line? | Actual expense is lower than the budgeted expense | Financial Analysis
+What is a flexible budget? | A budget that adjusts spending allowances for different actual levels of activity | Financial Analysis
+What is zero-based budgeting? | Building each budget from zero and justifying every expense each period | Financial Analysis
+What is a capital budget? | A plan for major long-term investments such as equipment or buildings | Financial Analysis
+What is the payback period? | The time needed for an investment's cash inflows to recover its initial cost | Financial Analysis
+A project costs $18,000 and returns $4,500 per year. What is the payback period? | 4 years | Financial Analysis
+What is net present value (NPV)? | The present value of future cash flows minus the initial investment | Financial Analysis
+How is a project judged using net present value? | Accept it if NPV is positive, reject it if NPV is negative | Financial Analysis
+What is discounted cash flow? | Valuing future cash flows by reducing them to present value using a discount rate | Financial Analysis
+What is the time value of money? | The idea that money available now is worth more than the same amount in the future | Financial Analysis
+What is the present value formula for a single future amount? | PV = FV ÷ (1 + r)^n | Financial Analysis
+What is the future value of $1,000 at 10% simple interest for 3 years? | $1,300 | Financial Analysis
+What is the compound interest formula? | A = P(1 + r)^n | Financial Analysis
+What is the difference between simple and compound interest? | Simple interest is earned only on principal; compound interest is earned on principal plus past interest | Financial Analysis
+What is a benchmark in financial analysis? | A standard such as an industry average used to compare a company's performance | Financial Analysis
+What is ratio analysis? | Using relationships between financial statement figures to judge performance and risk | Financial Analysis
+Why do analysts compare companies within the same industry? | Because normal ratios and margins differ widely between industries | Financial Analysis
+A firm has a current ratio of 2.5 and a quick ratio of 0.6. What does this suggest? | Inventory is most of current assets, so liquidity depends heavily on selling stock | Financial Analysis
+What is the operating expense ratio formula? | Operating expenses ÷ Revenue | Financial Analysis
+What is an operating loss? | When operating expenses exceed gross profit | Financial Analysis
+What is the matching principle in accounting? | Recording expenses in the same period as the revenue they helped earn | Financial Analysis
+What is a sunk cost? | A cost already incurred that cannot be recovered and should not affect future decisions | Financial Analysis
+What is opportunity cost? | The value of the next best alternative given up when a choice is made | Financial Analysis
+What is cost-volume-profit (CVP) analysis? | Studying how changes in costs and sales volume affect profit | Financial Analysis
+What is financial information management? | Collecting, storing, protecting and reporting financial data so decisions can be made | Financial-Information Management
+What is an accounting information system? | The people, procedures and software used to record and report financial transactions | Financial-Information Management
+What is the general ledger? | The master accounting record that contains all accounts and their balances | Financial-Information Management
+What is a chart of accounts? | A numbered list of all the accounts a company uses in its accounting system | Financial-Information Management
+What is a journal entry? | A record of a transaction that shows the accounts and amounts debited and credited | Financial-Information Management
+What is double-entry accounting? | A system in which every transaction is recorded with equal debits and credits | Financial-Information Management
+What is the purpose of an audit trail? | To trace every transaction from source documents through to the financial statements | Financial-Information Management
+What are source documents? | Original records such as receipts, invoices and check stubs that support transactions | Financial-Information Management
+What is a trial balance? | A list of all account balances used to check that total debits equal total credits | Financial-Information Management
+What is GAAP? | Generally Accepted Accounting Principles, the common rules for financial reporting in the United States | Financial-Information Management
+Who sets accounting standards for U.S. public companies? | The Financial Accounting Standards Board (FASB), with oversight by the SEC | Financial-Information Management
+What is IFRS? | International Financial Reporting Standards, used in many countries outside the United States | Financial-Information Management
+Why must financial data be accurate and timely? | So managers, investors and lenders can make sound decisions before conditions change | Financial-Information Management
+What is data privacy in finance? | Protecting customers' personal and financial information from unauthorized access | Financial-Information Management
+What is encryption? | Converting data into coded form so only approved parties can read it | Financial-Information Management
+What is multi-factor authentication? | Logging in with two or more forms of proof, such as a password plus a one-time code | Financial-Information Management
+What is phishing? | A scam that tricks people into revealing passwords or financial data through fake messages | Financial-Information Management
+What is the Red Flags Rule? | A U.S. rule requiring many businesses to keep a written plan to spot and prevent identity theft | Financial-Information Management
+What does the Gramm-Leach-Bliley Act require about customer data? | Financial firms must explain how they share customer information and keep it secure | Financial-Information Management
+What is a firewall? | Software or hardware that blocks unauthorized access to a computer network | Financial-Information Management
+Why do businesses back up financial data off-site or in the cloud? | To restore records after loss from fire, theft, hardware failure or ransomware | Financial-Information Management
+What is ransomware? | Malware that locks systems or data until the victim pays to unlock it | Financial-Information Management
+What is a point-of-sale (POS) system? | The hardware and software that records sales and payment data at the checkout | Financial-Information Management
+What is electronic funds transfer (EFT)? | Moving money between accounts electronically without paper checks | Financial-Information Management
+What is EDI? | Electronic Data Interchange, the computer-to-computer exchange of business documents in a standard format | Financial-Information Management
+What is a management information system (MIS)? | Organized methods and technology that turn data into reports managers can use | Financial-Information Management
+What is data mining in finance? | Analyzing large sets of transaction data to find patterns such as fraud or spending trends | Financial-Information Management
+What is a KPI? | A key performance indicator, a measure used to track progress toward an important goal | Financial-Information Management
+What is a business dashboard? | A visual display that summarizes key financial and operating metrics in real time | Financial-Information Management
+What is data integrity? | The accuracy and consistency of data throughout its life cycle | Financial-Information Management
+What is segregation of duties in recordkeeping? | Splitting tasks so no single person controls a transaction from start to finish | Financial-Information Management
+What is an invoice? | A document from a seller that lists goods or services, amounts and payment terms | Financial-Information Management
+What is a purchase order? | A buyer's formal document authorizing a purchase with stated quantities and prices | Financial-Information Management
+What is a bank reconciliation? | Comparing the company's cash records with the bank statement and explaining the differences | Financial-Information Management
+Why are internal controls important for financial information? | They protect assets and keep records reliable by preventing and detecting errors and fraud | Financial-Information Management
+What does the Sarbanes-Oxley Act require about financial records? | Public companies must keep reliable controls, and destroying or altering records to obstruct an investigation is illegal | Financial-Information Management
+What is cloud accounting? | Using online software hosted by a vendor to record and access financial data from any device | Financial-Information Management
+What is the main risk of storing financial data in the cloud? | Unauthorized access or loss of service if security and backups are weak | Financial-Information Management
+Which two qualities make financial information useful? | Relevance and reliability, along with comparability and timeliness | Financial-Information Management
+What is a financial report? | A summary of financial results or position prepared for managers, owners, lenders or regulators | Financial-Information Management
+What is a financial institution? | An organization such as a bank, credit union or insurance company that provides financial services | Financial Institutions
+What is the main difference between a commercial bank and an investment bank? | Commercial banks take deposits and make loans; investment banks help companies raise capital and advise on deals | Financial Institutions
+What is a credit union? | A member-owned, not-for-profit cooperative that offers banking services | Financial Institutions
+What is the Federal Reserve? | The central bank of the United States, which sets monetary policy and supervises banks | Financial Institutions
+What is the FDIC? | The Federal Deposit Insurance Corporation, which insures bank deposits up to $250,000 per depositor, per bank | Financial Institutions
+What is the NCUA? | The National Credit Union Administration, which charters and insures credit union deposits | Financial Institutions
+What is a savings and loan association? | A financial institution focused mainly on accepting savings and making home mortgage loans | Financial Institutions
+What is a brokerage firm (securities firm)? | A company that buys and sells stocks, bonds and other investments for clients | Financial Institutions
+What is a nonbank financial institution? | A firm that offers financial services but does not take deposits, such as an insurance or finance company | Financial Institutions
+What role does the SEC play? | The Securities and Exchange Commission regulates securities markets and protects investors | Financial Institutions
+What is a mortgage company? | A lender that specializes in loans for buying or refinancing real estate | Financial Institutions
+What is a finance company? | A firm that lends money to consumers or businesses, often at higher rates than banks | Financial Institutions
+What is a mutual fund company? | A firm that pools money from many investors to buy a diversified portfolio of securities | Financial Institutions
+What is the main purpose of the World Bank? | To provide loans and support to developing countries to reduce poverty | Financial Institutions
+What is the International Monetary Fund (IMF)? | An organization that promotes global monetary cooperation and lends to countries with balance-of-payments problems | Financial Institutions

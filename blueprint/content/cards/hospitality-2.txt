@@ -1,0 +1,120 @@
+What is a feature in selling? | A fact about a product, such as its size, material, or location | Selling
+What is a benefit in selling? | The advantage or result the customer gets from a feature, such as more space or a better view | Selling
+What is a direct approach in selling? | Greeting the customer and quickly asking a question to find out what the customer needs | Selling
+What is the greeting approach? | A simple welcome to the customer, such as "Good morning, welcome to Harbor Hotel" | Selling
+What is the service approach in selling? | Asking the customer "How may I help you?" to offer help right away | Selling
+What is a product demonstration in selling? | Showing the customer how a product works or how a service is delivered so the customer can see the value | Selling
+What is a testimonial in selling? | Using a satisfied customer's positive comment to build trust in the product | Selling
+What is a referral in selling? | A new customer who comes because an existing customer recommended the business | Selling
+What is a cold call? | Contacting a potential customer who has not shown interest before, to try to make a sale | Selling
+What is prospecting in selling? | Finding and qualifying potential customers who may need the product | Selling
+What is a sales quota? | A target amount or number of sales a salesperson or team is expected to reach in a set period | Selling
+Why should a hotel employee know when to stop suggesting add-ons? | To avoid making the guest feel pressured, which can hurt satisfaction and the sale | Selling
+What is relationship selling? | Building long-term trust with customers by meeting their needs over many sales, not just one | Selling
+What is consultative selling? | Acting as an advisor who asks questions, finds the customer's problem, and recommends the best solution | Selling
+What is marketing research? | The process of collecting, recording, and analyzing data to help make marketing decisions | Marketing-Information Management
+What is the marketing research process in order? | Define the problem, design the research, collect data, analyze data, and present the results | Marketing-Information Management
+What is the difference between primary and secondary data? | Primary data is collected first-hand for a specific project; secondary data already exists and was collected for another purpose | Marketing-Information Management
+What is an example of secondary research for a hotel? | Using census data, industry reports, or past reservation records that were already collected | Marketing-Information Management
+What is a survey? | A research method that asks people a set of questions to collect data about their opinions or behaviors | Marketing-Information Management
+What is a focus group? | A small group of people who discuss a product or topic with a moderator to give detailed opinions | Marketing-Information Management
+What is observation research? | Watching and recording how people behave, such as counting how many guests use the fitness center | Marketing-Information Management
+What is an experiment in marketing research? | Testing a change, such as a new menu price, on a small scale and comparing the results | Marketing-Information Management
+What is a sample in marketing research? | A smaller group chosen to represent the larger population in a study | Marketing-Information Management
+What is a population in marketing research? | The entire group of people a researcher wants to learn about | Marketing-Information Management
+What is a target market? | The specific group of customers a business aims its products and marketing toward | Marketing-Information Management
+What is market segmentation? | Dividing a broad market into smaller groups of customers with similar needs or traits | Marketing-Information Management
+What is demographic segmentation? | Dividing a market by measurable traits such as age, income, gender, education, or family size | Marketing-Information Management
+What is geographic segmentation? | Dividing a market by location, such as by city, region, climate, or distance from the business | Marketing-Information Management
+What is psychographic segmentation? | Dividing a market by lifestyle, values, interests, and personality traits | Marketing-Information Management
+What is behavioral segmentation? | Dividing a market by how customers act, such as purchase frequency, loyalty, or the benefits they seek | Marketing-Information Management
+What is a SWOT analysis? | A review of a business's strengths, weaknesses, opportunities, and threats | Marketing-Information Management
+Which parts of a SWOT analysis are internal? | Strengths and weaknesses are internal; opportunities and threats are external | Marketing-Information Management
+What is a market trend? | A pattern of change in customer wants or the industry over time that affects business decisions | Marketing-Information Management
+What is data mining? | Finding useful patterns in large sets of stored data, such as guest purchase habits | Marketing-Information Management
+What is a test market? | A small area or group where a new product or price is tried before a full launch | Marketing-Information Management
+What is competitive intelligence? | Gathering and analyzing public information about competitors to make better business decisions | Marketing-Information Management
+What is a reliable research result? | One that would give the same result if the study were repeated under the same conditions | Marketing-Information Management
+What does it mean if research is valid? | It measures what it is supposed to measure | Marketing-Information Management
+What is a questionnaire bias risk if questions are leading? | Leading questions push people toward one answer, so the data may not show their real opinion | Marketing-Information Management
+What is the main reason a hotel tracks occupancy by month? | To spot seasonal demand patterns and plan staffing, pricing, and promotions | Marketing-Information Management
+What is the promotional mix? | The combination of advertising, personal selling, sales promotion, publicity, and public relations a business uses | Promotion
+What is advertising? | Paid, non-personal promotion of a product or service through media by an identified sponsor | Promotion
+What is publicity? | Free media coverage of a business or event because it is considered newsworthy | Promotion
+What is public relations (PR)? | Activities that build and protect a good image and relationship with the public | Promotion
+What is sales promotion? | Short-term incentives, such as coupons, contests, or discounts, that encourage customers to buy now | Promotion
+What is the AIDA model in promotion? | Attention, Interest, Desire, Action: the stages a message should move a customer through | Promotion
+What is a target audience in advertising? | The specific group of people an ad is designed to reach | Promotion
+What is a tagline or slogan? | A short, memorable phrase that identifies a brand and its promise, such as "Just Do It" | Promotion
+What is an endorsement in promotion? | A public figure or expert recommending a product in exchange for payment or support | Promotion
+What is a media plan? | A plan that chooses which media to use, when, and how often to reach the target audience | Promotion
+What is the difference between reach and frequency in advertising? | Reach is how many different people see an ad; frequency is how many times they see it | Promotion
+Why is social media useful for a small restaurant? | It gives low-cost, direct, two-way contact with customers and lets posts spread fast | Promotion
+What is an influencer in marketing? | A person with a large or trusted online following who promotes products to their audience | Promotion
+What is user-generated content? | Content such as reviews or photos that customers create and share about a brand | Promotion
+Why does a business hold a grand opening event? | To attract media attention and customers to a new business with a special event, offers, and news coverage | Promotion
+What is a trade show in hospitality promotion? | An event where businesses set up displays to meet buyers, travel planners, and the media | Promotion
+What is a promotional calendar? | A schedule of promotions planned across the year, often tied to seasons and holidays | Promotion
+What is a co-op advertising program in tourism? | A program where partners, such as a hotel and a tourism board, share the cost of an ad | Promotion
+What is a press release? | A short written statement sent to media to announce news, such as a new hotel opening | Promotion
+What is a loyalty or frequency program in hospitality? | A program that rewards repeat guests with points, upgrades, or free stays to encourage return visits | Promotion
+What is customer service? | The help and care a business gives customers before, during, and after a purchase | Customer Relations
+What is a moment of truth in service? | Any point where a customer comes in contact with the business and forms an opinion about it | Customer Relations
+What is service recovery? | The steps a business takes to fix a problem and win back a customer's trust after a service failure | Customer Relations
+What is the first step in handling a guest complaint? | Listen calmly and fully without interrupting to understand the real problem | Customer Relations
+What does the LEARN model for service recovery stand for? | Listen, Empathize, Apologize, Resolve, Notify (follow up) | Customer Relations
+Why is empathy important when a guest is upset? | It shows the guest that you understand their feelings, which lowers tension and builds trust | Customer Relations
+What is employee empowerment in service? | Giving front-line staff the authority to solve guest problems quickly without waiting for a manager | Customer Relations
+What is a service standard? | A written rule that tells staff what level of service is expected, such as answering the phone within three rings | Customer Relations
+What is the difference between a customer's expectations and perceptions? | Expectations are what the guest hopes to get; perceptions are what the guest believes they actually got | Customer Relations
+What is guest satisfaction? | How well a guest's experience meets or exceeds what the guest expected | Customer Relations
+What is a service guarantee? | A promise to the customer that if service fails, the business will make it right, such as a refund | Customer Relations
+What is a guest's lifetime value? | The total profit a customer brings over the whole time they keep buying from the business | Customer Relations
+Why are repeat guests valuable to a hotel? | They cost less to keep than to replace, spend more over time, and recommend the hotel to others | Customer Relations
+What is a customer touchpoint? | Any contact a customer has with a business, such as an ad, a phone call, or check-in | Customer Relations
+What is the primary goal of a customer loyalty program? | To build repeat business and stronger relationships by rewarding customers | Customer Relations
+What is an apology in service recovery worth if it is not sincere? | Little; guests notice when an apology sounds forced, so it must be honest and specific | Customer Relations
+What is the difference between a complaint and a suggestion? | A complaint reports a problem or dissatisfaction; a suggestion offers an idea for improvement | Customer Relations
+How should a hotel handle a guest who is angry about a noisy room? | Listen, apologize, take action such as moving the room or calling security, and follow up to confirm the fix | Customer Relations
+What is "going the extra mile" in hospitality? | Doing something helpful beyond the basic service to surprise and delight the guest | Customer Relations
+What is internal customer service? | Treating coworkers and other departments well so the whole team can serve guests better | Customer Relations
+Why is the first impression important in hospitality? | Guests form an opinion within seconds, and that first feeling shapes how they judge the rest of the stay | Customer Relations
+What is a service failure? | Any time the service does not meet the guest's expectations, such as a dirty room or late order | Customer Relations
+What is the recovery paradox? | When a guest who had a problem that was fixed well becomes more loyal than a guest who had no problem at all | Customer Relations
+How can a restaurant show appreciation to regular guests? | Greet them by name, remember their preferences, and offer small thank-you rewards | Customer Relations
+What is the role of non-verbal communication in guest service? | Smile, eye contact, posture, and tone show care and friendliness even before you speak | Customer Relations
+What is economics? | The study of how people and businesses use limited resources to satisfy unlimited wants | Economics
+What is scarcity? | The condition where resources are limited but people's wants are unlimited | Economics
+What is the law of demand? | As the price of a product rises, the quantity demanded falls, all other things equal | Economics
+What is the law of supply? | As the price of a product rises, suppliers are willing to supply more of it, all other things equal | Economics
+What is market equilibrium? | The point where the quantity demanded equals the quantity supplied at a certain price | Economics
+What is a surplus? | When the quantity supplied is greater than the quantity demanded at a given price | Economics
+What is a shortage? | When the quantity demanded is greater than the quantity supplied at a given price | Economics
+What is price elasticity of demand? | How much the quantity demanded changes when the price changes | Economics
+What is disposable income? | The money a person has left to spend or save after taxes | Economics
+What is discretionary income? | The money left after paying for basic needs, which can be spent on travel, dining, and other extras | Economics
+Why does tourism demand often drop in a recession? | People have less discretionary income, so they cut back on travel, dining, and entertainment | Economics
+What is inflation? | A general rise in prices over time that reduces the buying power of money | Economics
+What is opportunity cost? | The value of the next-best option you give up when you make a choice | Economics
+What is a mixed economy? | An economy where private businesses and government both play a role in what is produced and sold | Economics
+What are the four factors of production? | Land (natural resources), labor, capital, and entrepreneurship | Economics
+What is gross domestic product (GDP)? | The total market value of all final goods and services produced in a country in a year | Economics
+Why is tourism important to many local economies? | It brings in visitor spending and creates jobs in hotels, restaurants, attractions, and transportation | Economics
+What is the multiplier effect in tourism? | Money spent by tourists is spent again by businesses and workers in the community, creating more income and jobs | Economics
+What is a time zone? | A region that uses the same standard time; the world is divided into 24 main zones, each about one hour apart | Geography
+If it is noon in New York (Eastern Time), what time is it in Los Angeles (Pacific Time)? | 9:00 a.m., because Pacific Time is three hours behind Eastern Time | Geography
+What are the five oceans? | Pacific, Atlantic, Indian, Arctic, and Southern Oceans | Geography
+What is the largest ocean on Earth? | The Pacific Ocean | Geography
+What is the longest river in the United States? | The Missouri River is the longest; the Mississippi is a close second and carries the most traffic | Geography
+What are the Great Lakes? | Lake Superior, Michigan, Huron, Erie, and Ontario, on the border of the United States and Canada | Geography
+What is the capital of the United States? | Washington, D.C. | Geography
+Which U.S. state is known as the Land of 10,000 Lakes? | Minnesota | Geography
+What is the largest state in the United States by area? | Alaska | Geography
+What is the largest continent by population? | Asia | Geography
+What is the difference between climate and weather? | Climate is the average weather over a long time; weather is the condition of the air at a certain time and place | Geography
+Why do many northern hotels have a busy season in winter? | Travelers from colder areas seek warm destinations, and holidays and winter sports bring visitors | Geography
+What is a landmark attraction and why does it draw tourists? | A famous or unique place, such as the Eiffel Tower or Grand Canyon, that people travel to see | Geography
+What is the prime meridian? | The line of 0° longitude that runs through Greenwich, England and divides east and west | Geography
+What is the equator? | The line of 0° latitude that circles the middle of Earth and divides the Northern and Southern Hemispheres | Geography
+What is ecotourism? | Travel that focuses on enjoying nature while protecting the environment and helping local communities | Geography
+What is the main reason geography matters to event planners? | Location affects travel time, access, weather, local attractions, and what attendees will do nearby | Geography

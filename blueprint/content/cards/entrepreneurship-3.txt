@@ -1,0 +1,121 @@
+What is personal selling? | Direct person-to-person communication in which a salesperson helps a customer make a buying decision | Selling
+What is feature-benefit selling? | Matching a product's features to the specific benefits a customer cares about | Selling
+What is consultative selling? | A sales approach that acts as an advisor, asking questions to understand needs and then recommending solutions | Selling
+What is prospecting? | Finding and listing potential customers who might buy a product | Selling
+What is a lead? | A name or contact of a potential customer who may be interested in buying | Selling
+What does qualifying a lead mean? | Checking whether a prospect has the need, money and authority to buy | Selling
+What is the preapproach stage of selling? | Gathering information about a prospect before contacting them so the sales call can be planned | Selling
+What is the approach in the selling process? | The first contact with a customer, aimed at building interest and starting a good relationship | Selling
+What is needs assessment? | Asking questions and listening to learn exactly what a customer wants and needs | Selling
+What is the presentation stage of selling? | Showing how a product's features and benefits solve the customer's needs | Selling
+What is a product demonstration? | Showing a product in use so the customer can see how it works and what it does | Selling
+What is a trial close? | A test question during the presentation that checks whether the customer is ready to buy | Selling
+How should a salesperson handle an objection? | Listen fully, acknowledge the concern, answer it with facts and benefits, and confirm it is resolved | Selling
+What is closing in selling? | The step where the salesperson asks for the order and helps the customer decide to buy | Selling
+Why is follow-up important after a sale? | It builds trust, ensures satisfaction and can lead to repeat business and referrals | Selling
+What is relationship selling? | Focusing on long-term customer relationships instead of making a single quick sale | Selling
+What is cold calling? | Contacting potential customers who have not asked to be contacted, often by phone | Selling
+What is a referral? | A new sales lead recommended by an existing customer or contact | Selling
+What is a sales quota? | A target amount or number of sales a salesperson is expected to reach in a period | Selling
+What is commission? | Pay given to a salesperson based on a percentage of the sales they make | Selling
+What is a sales pipeline? | A visual overview of all prospects and how far each one has moved through the selling stages | Selling
+What is cross-selling? | Encouraging a customer to buy a related or additional product that goes with what they already chose | Selling
+What is upselling? | Persuading a customer to buy a more expensive or upgraded version of a product | Selling
+What is buyer's remorse? | Regret or doubt a customer feels after a purchase, which a salesperson can ease with reassurance and follow-up | Selling
+What is price? | The amount of money or value that customers exchange for a product or service | Pricing
+What are pricing objectives? | The goals a business wants to reach with its prices, such as maximizing profit, gaining market share or building image | Pricing
+What is cost-based pricing? | Setting price by adding a desired profit to the cost of making and selling the product | Pricing
+What is markup? | The amount added to the cost of a product to set its selling price | Pricing
+What is cost-plus pricing? | Setting price by adding a fixed percentage or amount of profit to the total cost | Pricing
+What is target-return pricing? | Setting price so the business earns a planned return on its investment | Pricing
+What is demand-based pricing? | Setting prices according to how much customers are willing and able to pay at different demand levels | Pricing
+What is competition-based pricing? | Setting prices mainly by looking at what competitors charge | Pricing
+What is price skimming? | Setting a high introductory price to earn maximum profit from early buyers, then lowering it over time | Pricing
+What is penetration pricing? | Setting a low introductory price to gain market share quickly and attract many buyers | Pricing
+What is odd-even pricing? | Setting a price slightly below a round number, such as $9.99 instead of $10, to seem cheaper | Pricing
+What is psychological pricing? | Setting prices that appeal to emotions and perceptions rather than just cost | Pricing
+What is prestige pricing? | Setting a high price to suggest high quality and status | Pricing
+What is bundle pricing? | Offering several products together at one lower combined price | Pricing
+What is a loss leader? | A product priced low, sometimes below cost, to attract customers who then buy other profitable items | Pricing
+What is dynamic pricing? | Changing prices in real time based on demand, supply, time or customer data | Pricing
+What is price elasticity of demand? | The measure of how much the quantity demanded changes when the price changes | Pricing
+What is discount pricing? | Lowering prices for a period or for certain customers to increase sales | Pricing
+What is everyday low pricing? | Keeping prices consistently low with few or no temporary sales | Pricing
+What is freemium pricing? | Offering a basic product for free while charging for premium features | Pricing
+What is a channel of distribution? | The path a product takes from the producer to the final customer | Channel Management
+What is a direct channel? | A distribution path where the producer sells straight to the customer with no intermediaries | Channel Management
+What is an indirect channel? | A distribution path that uses one or more intermediaries, such as wholesalers or retailers, to reach customers | Channel Management
+What is an intermediary? | A business that helps move products from producers to customers, such as a wholesaler or retailer | Channel Management
+What is a wholesaler? | A business that buys goods in large amounts from producers and sells them to retailers or other businesses | Channel Management
+What is a retailer? | A business that sells goods directly to final customers | Channel Management
+What is an agent or broker? | An intermediary that brings buyers and sellers together and earns a fee or commission without owning the goods | Channel Management
+What is intensive distribution? | Making a product available in as many outlets as possible, used for low-cost everyday items | Channel Management
+What is selective distribution? | Selling a product through a limited number of chosen outlets that fit the brand | Channel Management
+What is exclusive distribution? | Giving only one or very few outlets the right to sell a product in an area | Channel Management
+What is logistics? | Planning and managing the movement, storage and delivery of goods and information | Channel Management
+What is channel conflict? | A disagreement among members of a distribution channel, such as a retailer and a producer, over prices or roles | Channel Management
+What is multichannel distribution? | Using more than one channel, such as a store and a website, to sell to customers | Channel Management
+What is freight forwarding? | Using a specialist company to arrange and coordinate the shipping of goods | Channel Management
+What is customer relations? | The activities a business uses to build and keep positive relationships with customers | Customer Relations
+What is customer service? | The help and support a business gives customers before, during and after a purchase | Customer Relations
+How should a business handle a customer complaint? | Listen calmly, apologize, take ownership, find a fair solution and follow up | Customer Relations
+What is customer loyalty? | A customer's tendency to keep buying from the same business and recommend it to others | Customer Relations
+What is customer retention? | Keeping existing customers instead of losing them to competitors | Customer Relations
+What is customer expectation? | What a customer believes a product or service should be like based on promises, experience and word of mouth | Customer Relations
+What is service recovery? | The steps a business takes to fix a service failure and win back a customer's trust | Customer Relations
+What is a customer touchpoint? | Any point where a customer interacts with a business, such as an ad, a store visit or a support call | Customer Relations
+What is customer relationship management (CRM)? | A strategy and software system for tracking and improving every interaction with customers | Customer Relations
+Why is customer feedback valuable? | It shows what customers like and dislike so the business can improve and keep them | Customer Relations
+What is word-of-mouth marketing? | Customers telling others about a product, which is powerful because it comes from people they trust | Customer Relations
+What are customer service standards? | Written rules for how quickly and how well employees should respond to customers | Customer Relations
+What is economics? | The study of how people and businesses choose to use limited resources to satisfy unlimited wants | Economics
+What is scarcity? | The condition where resources are limited but people's wants are unlimited | Economics
+What is opportunity cost? | The value of the next-best choice a person gives up when making a decision | Economics
+What is supply? | The amount of a good or service producers are willing to offer at different prices | Economics
+What is demand? | The amount of a good or service consumers are willing to buy at different prices | Economics
+What is the law of demand? | As price rises, the quantity demanded falls, and as price falls, quantity demanded rises, all else equal | Economics
+What is the law of supply? | As price rises, producers are willing to supply more, and as price falls, they supply less | Economics
+What is equilibrium price? | The price where the quantity supplied equals the quantity demanded | Economics
+What is a surplus? | When supply is greater than demand at a given price, often pushing prices down | Economics
+What is a shortage? | When demand is greater than supply at a given price, often pushing prices up | Economics
+What is GDP? | The total market value of all final goods and services produced in a country in a period | Economics
+What is inflation? | A general rise in prices over time that reduces the buying power of money | Economics
+What is a recession? | A period of falling economic activity, often shown by at least two quarters of declining GDP | Economics
+What is a monopoly? | A market with only one seller, with no close substitutes and high barriers to entry | Economics
+What is an oligopoly? | A market controlled by a small number of large sellers | Economics
+What is a market economy? | An economic system where prices and private decisions, not government, direct most resources | Economics
+What is the communication process? | A sender encodes a message, sends it through a channel, and the receiver decodes it and gives feedback | Communications
+What is active listening? | Fully focusing on a speaker, showing attention and confirming understanding before responding | Communications
+What is nonverbal communication? | Sending meaning without words through body language, facial expressions, tone and posture | Communications
+What is feedback in communication? | The receiver's response that tells the sender whether the message was understood | Communications
+What is the difference between formal and informal communication? | Formal follows official channels and rules, while informal is casual talk that spreads quickly | Communications
+What is an advantage of written communication? | It creates a clear record that can be saved and reviewed | Communications
+What is a good rule for business emails? | Keep them short, use a clear subject, state the purpose and proofread before sending | Communications
+What is a barrier to communication? | Anything that blocks a message, such as noise, jargon, emotion or cultural differences | Communications
+What is emotional intelligence (EI)? | The ability to recognize, understand and manage your own emotions and the emotions of others | Emotional Intelligence
+What is self-awareness in emotional intelligence? | Knowing your own emotions, strengths and weaknesses and how they affect others | Emotional Intelligence
+What is self-regulation? | Controlling your impulses and emotions and thinking before you act | Emotional Intelligence
+What is empathy? | The ability to understand and share the feelings of another person | Emotional Intelligence
+What are social skills in emotional intelligence? | Building relationships, communicating clearly and managing conflict with others | Emotional Intelligence
+What is intrinsic motivation? | Doing something because it is interesting or rewarding in itself, not for an outside reward | Emotional Intelligence
+What is stress management? | Using techniques like planning, breaks and exercise to keep pressure from harming performance | Emotional Intelligence
+Why does teamwork matter in business? | Working together brings different skills and ideas, which improves decisions and results | Emotional Intelligence
+What is a contract? | A legally binding agreement between parties that can be enforced by law | Business Law
+What elements make a contract valid? | An offer, acceptance, consideration, legal purpose and capable parties | Business Law
+What is a breach of contract? | Failing to do what was promised in a contract without a legal excuse | Business Law
+What is OSHA responsible for? | Setting and enforcing workplace safety and health standards for employees | Business Law
+What does the EEOC do? | It enforces federal laws that make it illegal to discriminate against job applicants and employees | Business Law
+What is the Fair Labor Standards Act (FLSA)? | The federal law that sets minimum wage, overtime pay and child labor rules | Business Law
+What is zoning? | Local government rules that control how property in certain areas can be used | Business Law
+What is a non-disclosure agreement (NDA)? | A contract that requires people to keep certain business information secret | Business Law
+What is a tort? | A wrongful act or harm caused to another person that leads to legal liability | Business Law
+What is risk management? | Identifying risks, estimating their impact and taking steps to reduce or handle them | Risk Management
+What is the difference between pure risk and speculative risk? | Pure risk only involves the chance of loss, while speculative risk can result in gain or loss | Risk Management
+What is insurance? | A contract that pays for certain losses in exchange for regular payments | Risk Management
+What is a premium? | The amount a business or person pays regularly for an insurance policy | Risk Management
+What is a deductible? | The amount the insured must pay before insurance covers a claim | Risk Management
+What is risk transfer? | Shifting risk to another party, such as buying insurance or outsourcing a risky task | Risk Management
+What is strategic planning? | The process of setting long-term goals and deciding how a business will reach them | Strategic Management
+What are SMART goals? | Goals that are specific, measurable, achievable, relevant and time-bound | Strategic Management
+What is scenario planning? | Thinking through possible future situations and preparing plans for each one | Strategic Management
+What is a core competency? | A special skill or strength a business does better than its competitors | Strategic Management

@@ -1,0 +1,179 @@
+Q: Which of these is an advantage of buying an existing business instead of starting a new one?
+A) No need to pay for any assets
+B) Existing customers and an established track record
+C) Guaranteed future profits
+D) No need to follow local regulations
+ANS: B
+TOPIC: Entrepreneurship
+WHY: An existing business already has customers, employees, and a history that can reduce start-up risk. Profits are never guaranteed, and the new owner must still follow all regulations.
+---
+Q: What is the main purpose of a mission statement?
+A) To state the business's purpose, values, and goals in clear terms
+B) To record daily sales totals
+C) To list every employee's salary
+D) To show quarterly tax payments
+ANS: A
+TOPIC: Entrepreneurship
+WHY: A mission statement communicates why the business exists and what it values. Sales records and tax payments are financial documents, not statements of purpose.
+---
+Q: Which trait is most associated with successful entrepreneurs?
+A) Avoiding risk of any kind
+B) Waiting for others to make every decision
+C) Insisting on doing every task alone
+D) A willingness to take calculated risks
+ANS: D
+TOPIC: Entrepreneurship
+WHY: Entrepreneurs accept calculated risks after weighing possible gains and losses. Avoiding all risk and refusing to make decisions usually stop a business from growing.
+---
+Q: What is the process of checking incoming goods for quantity and quality called?
+A) Packaging
+B) Invoicing
+C) Receiving
+D) Advertising
+ANS: C
+TOPIC: Operations
+WHY: Receiving is the operations step where a business inspects and records goods when they arrive. Invoicing is billing, and packaging protects goods for shipment.
+---
+Q: Scheduling more workers during the busiest hours of the day is an example of:
+A) Staffing to demand
+B) Outsourcing production
+C) Product development
+D) Market segmentation
+ANS: A
+TOPIC: Operations
+WHY: Staffing to demand matches employee schedules to expected customer traffic so service stays fast without wasting labor. Outsourcing means hiring an outside company to do work.
+---
+Q: A business has total revenue of $48,000 and total expenses of $31,500. What is its net income?
+A) $15,500
+B) $16,500
+C) $17,500
+D) $79,500
+ANS: B
+TOPIC: Financial Analysis
+WHY: Net income equals revenue minus expenses: $48,000 minus $31,500 equals $16,500. Adding the two numbers gives $79,500, which is not income.
+---
+Q: A business has liabilities of $40,000 and owner's equity of $60,000. What are its total assets?
+A) $20,000
+B) $60,000
+C) $80,000
+D) $100,000
+ANS: D
+TOPIC: Financial Analysis
+WHY: The accounting equation is Assets = Liabilities + Owner's Equity, so $40,000 plus $60,000 equals $100,000. Subtracting gives $20,000, which ignores the equity.
+---
+Q: A company wants customers to see its athletic shoes as different from and better than competitors' shoes. This is called:
+A) Market segmentation
+B) Mass marketing
+C) Product positioning
+D) Inventory control
+ANS: C
+TOPIC: Marketing
+WHY: Product positioning is the image of a product in customers' minds compared with competing products. Segmentation divides the market, while positioning decides how to stand out within it.
+---
+Q: Which of these is the best example of a target market for a tutoring service for high school students?
+A) Families with high school students who need help in math
+B) Every person in the state
+C) Retired adults living in another country
+D) Businesses that sell office furniture
+ANS: A
+TOPIC: Marketing
+WHY: A target market is a specific group a business can realistically serve and reach. "Everyone in the state" is too broad to guide marketing decisions and includes people who do not need the service.
+---
+Q: What is the first step in the marketing research process?
+A) Collect the data
+B) Define the problem
+C) Interpret the results
+D) Report the findings
+ANS: B
+TOPIC: Marketing-Information Management
+WHY: The research process starts by clearly defining the problem or question to study, which shapes how data is collected. Collecting data before defining the problem wastes time and money.
+---
+Q: A company adds a new flavor to an existing product line. This increases the product line's:
+A) Width
+B) Warranty
+C) Positioning
+D) Depth
+ANS: D
+TOPIC: Product/Service Management
+WHY: Depth is the number of versions or items within one product line, so a new flavor adds depth. Width would increase only if the company added a whole new product line.
+---
+Q: Which promotional mix element builds goodwill with the public through activities such as sponsorships and press releases?
+A) Personal selling
+B) Sales promotion
+C) Public relations
+D) Direct marketing
+ANS: C
+TOPIC: Promotion
+WHY: Public relations focuses on creating a positive image and goodwill with the public and the media. Sales promotion uses short-term incentives like coupons and contests.
+---
+Q: A business pays to place its product in a popular magazine. This is:
+A) Advertising
+B) Personal selling
+C) Publicity
+D) Sales promotion
+ANS: A
+TOPIC: Promotion
+WHY: Advertising is paid, non-personal promotion placed through media such as magazines. Publicity is unpaid media coverage, and personal selling involves direct conversation with a buyer.
+---
+Q: A salesperson restates a customer's concern in her own words before answering. This technique is called:
+A) Cold calling
+B) Prospecting
+C) Upselling
+D) Active listening
+ANS: D
+TOPIC: Selling
+WHY: Active listening means concentrating on the speaker and confirming understanding, often by paraphrasing. Upselling means suggesting a more expensive item instead.
+---
+Q: A company sets its price by adding a standard markup to the cost of making the product. This is:
+A) Penetration pricing
+B) Cost-based pricing
+C) Prestige pricing
+D) Loss-leader pricing
+ANS: B
+TOPIC: Pricing
+WHY: Cost-based pricing starts with the cost of the product and adds a markup for profit. Prestige pricing sets a high price to signal high quality instead.
+---
+Q: Which action is most likely to build customer loyalty for a small business?
+A) Raising prices without notice
+B) Ignoring online reviews
+C) Following up after a sale to check satisfaction
+D) Cutting staff training
+ANS: C
+TOPIC: Customer Relations
+WHY: Following up shows customers they matter and gives the owner a chance to fix problems early. Ignoring reviews and surprise price increases damage trust.
+---
+Q: The quantity of a product that producers are willing to make at a given price is called:
+A) Supply
+B) Demand
+C) Elasticity
+D) Utility
+ANS: A
+TOPIC: Economics
+WHY: Supply is the amount producers are willing and able to offer at a given price. Demand is the amount consumers are willing and able to buy.
+---
+Q: Which phase of the business cycle is marked by falling output and rising unemployment?
+A) Expansion
+B) Peak
+C) Recovery
+D) Contraction
+ANS: D
+TOPIC: Economics
+WHY: A contraction is a period when economic activity slows, output falls, and unemployment tends to rise. Expansion and recovery are periods of growth.
+---
+Q: Which of these is a requirement for a legally binding contract?
+A) The parties must be related to each other
+B) Mutual agreement through offer and acceptance
+C) The contract must be signed at a bank
+D) At least three witnesses must always sign
+ANS: B
+TOPIC: Business Law
+WHY: A valid contract needs mutual agreement, plus legal capacity, lawful purpose, and consideration. Parties do not need to be related, and only some contracts must be in writing.
+---
+Q: A store buys an insurance policy to protect against fire damage. This is an example of which risk management strategy?
+A) Avoidance
+B) Retention
+C) Transfer
+D) Reduction
+ANS: C
+TOPIC: Risk Management
+WHY: Insurance transfers the financial risk to the insurer in exchange for a premium. Avoidance would mean not operating the store at all, and retention means accepting the risk yourself.

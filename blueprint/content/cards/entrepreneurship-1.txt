@@ -1,0 +1,117 @@
+Who is an entrepreneur? | A person who starts and runs a new business and takes on its risk in hope of profit | Entrepreneurship
+What is entrepreneurship? | The process of recognizing opportunities, taking calculated risks, and building a venture that creates value | Entrepreneurship
+What is a startup? | A new, young business that is built to search for a repeatable and scalable business model | Entrepreneurship
+What is a small business? | An independently owned and operated business that is not dominant in its field and has limited employees and revenue | Entrepreneurship
+What is a business plan? | A written document that describes a business idea, goals, market, operations and financial forecasts | Entrepreneurship
+What is the executive summary? | A short opening section of a business plan that summarizes the whole plan and is written last | Entrepreneurship
+What is a mission statement? | A statement of the purpose of a business and what it does for customers and stakeholders | Entrepreneurship
+What is a vision statement? | A statement that describes where the business wants to be in the future | Entrepreneurship
+What is a value proposition? | A clear statement of the unique benefit a product or service delivers and why customers should buy it | Entrepreneurship
+What is a business model? | The plan for how a company creates, delivers and captures value and makes money | Entrepreneurship
+What is a feasibility analysis? | A study that tests whether a business idea is practical, profitable and worth pursuing before launching | Entrepreneurship
+What is opportunity recognition? | The skill of spotting unmet needs or problems in the market that could become a business | Entrepreneurship
+What is a calculated risk? | A risk that an entrepreneur takes after weighing the potential reward against the possible loss | Entrepreneurship
+What is bootstrapping? | Starting and growing a business using personal savings and early revenue instead of outside investors | Entrepreneurship
+What is venture capital? | Money invested by professional firms in high-growth startups in exchange for ownership shares | Entrepreneurship
+Who is an angel investor? | A private individual who invests personal money in early-stage startups, often for equity | Entrepreneurship
+What is crowdfunding? | Raising small amounts of money from many people online, often in exchange for rewards or equity | Entrepreneurship
+What does the Small Business Administration (SBA) do? | It is a U.S. agency that supports small businesses with loans, counseling, contracts and disaster aid | Entrepreneurship
+What is a limited liability company (LLC)? | A business structure that separates owners' personal assets from business debts and taxes profits through owners | Entrepreneurship
+What is a sole proprietorship? | A business owned and run by one person who has unlimited personal liability and pays taxes personally | Entrepreneurship
+What is a general partnership? | A business owned by two or more people who share profits, losses and unlimited liability | Entrepreneurship
+What is a C corporation? | A separate legal entity owned by shareholders that pays corporate tax and gives owners limited liability | Entrepreneurship
+What is an S corporation? | A corporation that passes profits through to shareholders, avoiding double tax, with limits on owners | Entrepreneurship
+What is limited liability? | The legal rule that owners cannot be forced to pay business debts from their personal assets | Entrepreneurship
+What is a franchise? | A license to operate a business using another company's brand, system and support for a fee | Entrepreneurship
+Who is a franchisee? | The person or company that buys the right to operate a franchise under the franchisor's brand | Entrepreneurship
+Who is the franchisor? | The company that owns the franchise brand and sells the right to use its system to franchisees | Entrepreneurship
+What is SCORE? | A volunteer network of business mentors that gives free advice to small business owners and entrepreneurs | Entrepreneurship
+What is intellectual property? | Creations of the mind, such as inventions, brands, writing and designs, that the law protects | Entrepreneurship
+What is a trademark? | A protected word, name, symbol or slogan that identifies the source of a product | Entrepreneurship
+What is a copyright? | The exclusive legal right to reproduce, publish and sell creative works such as books, music and art | Entrepreneurship
+What is a patent? | An exclusive legal right to make, use or sell an invention for a limited number of years | Entrepreneurship
+What is a trade secret? | Confident business information, like a recipe or formula, that is kept secret for a competitive advantage | Entrepreneurship
+What is a niche market? | A small, specific segment of customers with particular needs that larger firms may ignore | Entrepreneurship
+What is scalability? | The ability of a business to grow its revenue without a matching increase in costs | Entrepreneurship
+What is a pivot? | When a startup changes its product, strategy or market in response to what it has learned | Entrepreneurship
+What is an elevator pitch? | A short, persuasive summary of a business idea that can be delivered in about 30 to 60 seconds | Entrepreneurship
+What is an exit strategy? | A plan for how an owner will leave the business and earn a return, such as selling or going public | Entrepreneurship
+What is a serial entrepreneur? | A person who starts several new businesses over time, often selling one before starting another | Entrepreneurship
+What is a social entrepreneur? | An entrepreneur who builds a business to solve a social or environmental problem as well as earn income | Entrepreneurship
+What is an intrapreneur? | An employee who acts like an entrepreneur inside an existing company, developing new ideas and projects | Entrepreneurship
+What is a home-based business? | A business that operates from the owner's home, often with lower start-up and overhead costs | Entrepreneurship
+What is a business incubator? | An organization that supports early startups with workspace, mentoring, services and sometimes funding | Entrepreneurship
+What is a business venture? | A new business project that involves risk in the hope of making a profit | Entrepreneurship
+What is capital? | Money and other resources that an owner invests in a business to start and run it | Entrepreneurship
+What is equity financing? | Raising money by selling ownership shares in a business instead of borrowing it | Entrepreneurship
+What is sweat equity? | Value an owner earns in a business through hard work, time and skill instead of cash | Entrepreneurship
+What is a harvest strategy? | A plan to cash out an owner's investment by selling the business, merging or going public | Entrepreneurship
+What is a business license? | A permit from the government that allows a person or company to run a specific type of business | Entrepreneurship
+What is the Business Model Canvas? | A one-page tool that maps nine building blocks of a business, from customers to costs and revenue | Entrepreneurship
+What is a prototype? | An early working model of a product used to test and improve the design | Entrepreneurship
+What is a minimum viable product (MVP)? | The simplest version of a product that lets a startup test its idea with real customers | Entrepreneurship
+What is due diligence? | The careful investigation of a business or deal before investing, buying or partnering | Entrepreneurship
+What is seed capital? | The first money raised to start a new business, used to cover early costs like research and development | Entrepreneurship
+What is a nonprofit organization? | An organization that exists to serve a mission rather than earn profit for owners, with income reinvested | Entrepreneurship
+What is operations management? | Planning and controlling the activities that turn inputs into products and services | Operations
+What is supply chain management? | Coordinating the flow of materials, information and money from suppliers to customers | Operations
+What is just-in-time (JIT) inventory? | An inventory system where materials arrive just as they are needed, which lowers holding costs but raises stockout risk | Operations
+What is safety stock? | Extra inventory kept on hand to protect against unexpected demand or delivery delays | Operations
+What is inventory turnover? | How many times a business sells and replaces its inventory during a period | Operations
+What is a purchase order? | A formal document a buyer sends a seller to request and confirm the purchase of goods | Operations
+What is a vendor? | A supplier that sells goods or services to a business | Operations
+What is quality control? | Checking products during or after production to find defects and meet standards | Operations
+What is quality assurance? | The processes and systems built into production to prevent defects from happening | Operations
+What is total quality management (TQM)? | A company-wide approach where every employee works to continuously improve quality and satisfy customers | Operations
+What is Six Sigma? | A data-driven method that reduces defects to fewer than about 3.4 per million opportunities | Operations
+What is continuous improvement (kaizen)? | The practice of making small, ongoing changes to processes to improve quality and efficiency | Operations
+What is benchmarking? | Comparing a company's processes and results with top performers to find ways to improve | Operations
+What is capacity? | The maximum amount a business can produce in a given time with its current resources | Operations
+What is a bottleneck? | The step in a process with the lowest capacity that slows down the whole operation | Operations
+What is outsourcing? | Hiring an outside company to handle a business activity instead of doing it in-house | Operations
+What is vertical integration? | A company owning more stages of its supply chain, such as a manufacturer that also runs its own stores | Operations
+What is lean production? | A production approach that focuses on cutting waste while adding value for customers | Operations
+What is automation? | Using machines, software or robots to do tasks that people used to do | Operations
+What is productivity? | The measure of how much output a business produces for each unit of input, such as labor hours | Operations
+What is a workflow? | The series of steps and tasks that must happen to complete a process | Operations
+What is a contingency plan? | A backup plan that tells a business how to respond if an emergency or disruption happens | Operations
+What is enterprise resource planning (ERP)? | Software that connects data across a company, such as finance, inventory and sales, in one system | Operations
+What is order fulfillment? | The steps from receiving a customer order to delivering the product, including picking, packing and shipping | Operations
+What is a backorder? | An order for a product that is out of stock and will be filled when stock is available | Operations
+What is lead time? | The time between placing an order or starting a task and completing it | Operations
+What is a standard operating procedure (SOP)? | A written set of step-by-step instructions for how to perform a routine task | Operations
+What is a capital-intensive business? | A business that needs a large amount of money in equipment or facilities, like a factory | Operations
+What is a labor-intensive business? | A business that depends more on workers than on equipment and machinery, like a salon | Operations
+What is mass production? | Making large amounts of a standard product using assembly lines and specialized equipment | Operations
+What is custom production? | Making products one at a time to fit each customer's specific needs, also called make-to-order | Operations
+What is an assembly line? | A production setup where a product moves along a line while workers or machines add parts in sequence | Operations
+What is scheduling? | Planning when tasks, workers and equipment will be used to complete production on time | Operations
+What is a Gantt chart? | A horizontal bar chart that shows project tasks against a timeline | Operations
+What is materials requirement planning (MRP)? | A system that calculates the materials and parts needed to produce products on schedule | Operations
+What is scrap and rework? | Scrap is material thrown away because it is defective, and rework is fixing defective items to sell them | Operations
+What is 5S? | A workplace organization method with five steps: sort, set in order, shine, standardize and sustain | Operations
+What is preventive maintenance? | Regularly servicing equipment to prevent breakdowns before they happen | Operations
+What is sustainability in operations? | Running a business in ways that reduce waste and harm to the environment and conserve resources | Operations
+What is a return policy? | Rules that state how customers can return or exchange products and get refunds | Operations
+What is e-commerce fulfillment? | The process of storing, picking, packing and shipping orders placed online | Operations
+What is dropshipping? | A model where the seller takes orders and a supplier ships the product directly to the customer | Operations
+What are third-party logistics (3PL) providers? | Outside firms that handle warehousing, shipping and other supply chain tasks for a business | Operations
+What is inventory shrinkage? | The loss of inventory due to theft, damage, errors or fraud, reducing stock below records | Operations
+What is a fixed cost? | A cost that does not change when the amount produced or sold changes, such as rent | Financial Analysis
+What is a variable cost? | A cost that changes in proportion to the amount a business produces or sells, such as materials | Financial Analysis
+What is total cost? | Fixed costs plus variable costs at a given level of production | Financial Analysis
+What is the break-even point in units? | The sales amount where total revenue equals total cost, found as fixed costs divided by unit contribution margin | Financial Analysis
+What is the break-even point in dollars? | The sales revenue needed to cover all costs, found as fixed costs divided by the contribution margin ratio | Financial Analysis
+What is contribution margin? | Sales revenue minus variable costs, the amount left to cover fixed costs and profit | Financial Analysis
+What is gross profit? | Revenue minus the cost of goods sold | Financial Analysis
+What is net profit? | The money left after all expenses, including taxes and interest, are subtracted from revenue | Financial Analysis
+What is net profit margin? | Net profit divided by sales revenue, shown as a percentage of each dollar of sales kept as profit | Financial Analysis
+What are startup costs? | The one-time expenses to open a business, such as permits, equipment and initial inventory | Financial Analysis
+What is cash flow? | The movement of money into and out of a business over a period of time | Financial Analysis
+What is burn rate? | The rate at which a startup spends its cash reserves, usually measured each month | Financial Analysis
+What is runway? | The number of months a startup can keep operating before its cash runs out | Financial Analysis
+What is an income statement? | A financial report that shows revenue, expenses and profit or loss over a period | Financial Analysis
+What is a balance sheet? | A financial statement that shows what a business owns, owes and is worth at one point in time | Financial Analysis
+What is an asset? | Anything of value that a business owns, such as cash, equipment or accounts receivable | Financial Analysis
+What is a liability? | A debt or obligation a business owes to others, such as loans or unpaid bills | Financial Analysis
+What is owner's equity? | The owner's claim on the assets of a business, equal to assets minus liabilities | Financial Analysis

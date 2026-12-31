@@ -1,0 +1,127 @@
+What is intellectual capital? | The value of a company's knowledge, skills, relationships, and brand, which is not fully shown on financial statements. | Knowledge Management
+Which type of knowledge is easiest to share across an organization? | Explicit knowledge, because it is recorded in documents and systems. | Knowledge Management
+How can a company turn tacit knowledge into explicit knowledge? | By documenting procedures, recording interviews, and having experts write manuals and guides. | Knowledge Management
+What is a knowledge gap? | A lack of skills or information the organization needs to meet its goals. | Knowledge Management
+What is the purpose of an employee handbook? | To record company policies, rules, and procedures in one place that all employees can reference. | Knowledge Management
+What is a content management system? | Software that helps an organization create, store, organize, and publish digital content. | Knowledge Management
+What is organizational learning? | The process by which a company improves itself by creating, keeping, and transferring knowledge over time. | Knowledge Management
+What role does documentation play in quality? | It gives everyone a consistent reference for correct procedures, so work is performed the same way each time. | Knowledge Management
+What is a knowledge worker? | An employee whose main value comes from using and creating knowledge, such as an analyst or engineer. | Knowledge Management
+How does a company protect knowledge when a key employee retires? | Through succession planning, documentation, job shadowing, and transferring relationships to other staff. | Knowledge Management
+What is crowdsourcing knowledge inside a company? | Asking a large group of employees, often through a digital platform, to share ideas and solve problems. | Knowledge Management
+What is human resources management? | The planning, attracting, developing, and keeping of employees so the organization can meet its goals. | Human Resources Management
+What is the HR planning process? | Forecasting the company's future labor needs and comparing them with the available supply of workers. | Human Resources Management
+What is a job analysis? | The study of a job to identify its duties, skills, and working conditions. | Human Resources Management
+How does a job description differ from a job specification? | A job description lists the duties and responsibilities of the job, while a job specification lists the qualifications the worker needs. | Human Resources Management
+What is the purpose of a job specification? | To state the education, skills, experience, and traits needed to perform a job, which helps screen applicants. | Human Resources Management
+What is internal recruiting? | Filling a position with a current employee, such as through promotion or transfer. | Human Resources Management
+What is an advantage of internal recruiting? | It rewards current employees, lowers costs, and the company already knows the person's performance. | Human Resources Management
+What is external recruiting? | Filling a position with someone from outside the organization. | Human Resources Management
+What is a disadvantage of external recruiting? | It costs more and takes longer, and the new hire is less familiar with the company. | Human Resources Management
+What is a realistic job preview? | Giving applicants an honest picture of the job, including its downsides, to reduce turnover later. | Human Resources Management
+What is onboarding? | The process of helping new employees learn the company, their role, and its culture so they become productive. | Human Resources Management
+What is the purpose of an orientation program? | To introduce new hires to policies, coworkers, facilities, and expectations. | Human Resources Management
+What is a structured interview? | An interview in which all candidates are asked the same planned questions and rated on the same criteria. | Human Resources Management
+Why is a structured interview more reliable than an unstructured one? | It reduces bias and makes it easier to compare candidates fairly. | Human Resources Management
+What is a behavioral interview question? | A question that asks candidates to describe how they handled a real past situation, based on the idea that past behavior predicts future behavior. | Human Resources Management
+What is a situational interview question? | A question that gives a hypothetical scenario and asks how the candidate would respond. | Human Resources Management
+What is a probationary period? | A trial period for a new employee during which performance is reviewed before permanent status. | Human Resources Management
+What is a performance appraisal? | A formal review of an employee's work against standards to give feedback and plan development. | Human Resources Management
+What is a 360-degree evaluation? | A performance review that collects feedback from supervisors, peers, subordinates, and sometimes customers. | Human Resources Management
+What is the difference between coaching and counseling? | Coaching helps an employee improve performance and grow, while counseling deals with a problem, often personal or behavioral. | Human Resources Management
+What is progressive discipline? | A step-by-step approach to correcting behavior, usually moving from warnings to more serious penalties. | Human Resources Management
+What is termination of employment? | Ending the employment relationship, either by the employer, the employee, or mutual agreement. | Human Resources Management
+What is employee turnover? | The rate at which employees leave and are replaced in a company. | Human Resources Management
+A company begins the year with 100 employees and 12 leave. What is the turnover rate? | 12%. | Human Resources Management
+What is the cost of turnover? | The expenses of recruiting, hiring, and training replacements, plus lost productivity. | Human Resources Management
+What is the difference between salary and wages? | Salary is a fixed amount paid per pay period, while wages are paid by the hour or unit produced. | Human Resources Management
+What is a commission? | Pay based on a percentage of the sales an employee makes. | Human Resources Management
+What is a bonus? | Extra pay given for reaching a goal or for strong performance. | Human Resources Management
+What is profit sharing? | A plan that gives employees a share of the company's profits as part of their compensation. | Human Resources Management
+What is a benefit in compensation? | Non-wage compensation such as health insurance, retirement plans, or paid time off. | Human Resources Management
+What is a flexible benefits plan (cafeteria plan)? | A plan that lets employees choose benefits that fit their needs from a set of options. | Human Resources Management
+What is a defined contribution retirement plan? | A retirement plan in which the amount paid in is set, and the final benefit depends on investment returns, such as a 401(k). | Human Resources Management
+What is a defined benefit retirement plan? | A pension plan that promises a set retirement payment based on salary and years of service. | Human Resources Management
+What is the Family and Medical Leave Act (FMLA)? | A federal law that gives eligible employees unpaid leave for certain family and medical reasons while protecting their job. | Human Resources Management
+What is the Fair Labor Standards Act (FLSA)? | A federal law that sets minimum wage, overtime rules, and limits on child labor. | Human Resources Management
+What does Title VII of the Civil Rights Act of 1964 prohibit? | Employment discrimination based on race, color, religion, sex, or national origin. | Human Resources Management
+What is sexual harassment in the workplace? | Unwelcome sexual conduct that affects employment or creates a hostile work environment. | Human Resources Management
+What is the Equal Employment Opportunity Commission (EEOC)? | The federal agency that enforces laws against workplace discrimination. | Human Resources Management
+What is workplace diversity? | The mix of differences among employees, such as gender, race, age, culture, and experience. | Human Resources Management
+What is inclusion in the workplace? | Making sure all employees feel valued, respected, and able to contribute. | Human Resources Management
+What is a grievance procedure? | A formal process employees use to report and resolve complaints about work issues. | Human Resources Management
+What is a labor union? | A group of workers who join together to bargain with management about wages, hours, and working conditions. | Human Resources Management
+What is collective bargaining? | Negotiation between a union and management to set the terms of employment. | Human Resources Management
+What is a strike? | A work stoppage organized by a union to pressure management during a labor dispute. | Human Resources Management
+What is arbitration? | Settling a dispute by having a neutral third party make a binding decision. | Human Resources Management
+What is mediation? | Settling a dispute with the help of a neutral third party who helps the sides reach their own agreement. | Human Resources Management
+What is a grievance? | A formal complaint by an employee about a violation of the contract or company policy. | Human Resources Management
+What is team building? | Activities that help coworkers build trust, communication, and cooperation. | Human Resources Management
+What is employee empowerment? | Giving employees the authority and resources to make decisions and solve problems in their work. | Human Resources Management
+What is job enrichment? | Adding responsibilities and decision-making to a job to make it more rewarding. | Human Resources Management
+What is business law? | The rules and regulations that govern how businesses operate and how they interact with people and other businesses. | Business Law
+What is a contract? | A legally enforceable agreement between two or more parties that creates rights and duties. | Business Law
+What are the elements of a valid contract? | Offer, acceptance, consideration, capacity, and legality. | Business Law
+What is consideration in a contract? | The something of value each party gives in exchange, such as money or a promise. | Business Law
+What is contract capacity? | The legal ability to enter a contract, which generally requires being of sound mind and of legal age. | Business Law
+What makes a contract void? | It has no legal effect from the start, for example because the purpose is illegal or a party lacked capacity. | Business Law
+What is a breach of contract? | Failing to perform a duty required by a contract without a legal excuse. | Business Law
+What is a remedy for breach of contract? | A legal solution such as damages, specific performance, or cancellation of the contract. | Business Law
+What is a tort? | A wrongful act or harm caused to another person that leads to civil liability, such as negligence. | Business Law
+What is negligence? | Failure to use reasonable care, which causes harm to another person or property. | Business Law
+What is strict product liability? | A company can be held responsible for a defective product that causes harm, even without showing negligence. | Business Law
+What is a warranty? | A promise by a seller about the quality or performance of a product. | Business Law
+What is an implied warranty? | An unwritten promise created by law that a product is fit for its normal purpose and merchantable. | Business Law
+What is the Uniform Commercial Code (UCC)? | A set of model laws that governs commercial transactions such as the sale of goods. | Business Law
+What is intellectual property? | Creations of the mind, such as inventions, brands, and creative works, that the law protects. | Business Law
+What does a patent protect? | An invention or process for a limited number of years. | Business Law
+What does a copyright protect? | Original works of authorship such as books, music, and software. | Business Law
+What does a trademark protect? | A word, symbol, or design that identifies the source of goods or services. | Business Law
+What is a trade secret? | Confidential business information, such as a recipe or formula, that gives a company an advantage and is not publicly known. | Business Law
+What is the difference between a crime and a civil wrong? | A crime is an offense against society punished by the government, while a civil wrong harms an individual and is settled between parties. | Business Law
+What is an agency relationship? | A relationship in which one person (the agent) is authorized to act on behalf of another (the principal). | Business Law
+What is a sole proprietorship? | A business owned and operated by one person, who has unlimited personal liability. | Business Law
+What is unlimited liability? | The owner is personally responsible for all business debts and obligations. | Business Law
+What is a limited liability company (LLC)? | A business structure that separates owners' personal assets from business debts while allowing flexible management. | Business Law
+What is a corporation? | A legal entity separate from its owners that can own property, enter contracts, and be sued. | Business Law
+What is the Sarbanes-Oxley Act? | A federal law that requires accurate financial reporting and stronger internal controls for public companies. | Business Law
+What does the Sherman Antitrust Act prohibit? | Agreements and practices that restrain trade, such as price fixing and monopolies. | Business Law
+What is the Robinson-Patman Act? | A law that prohibits price discrimination among buyers of the same goods when it harms competition. | Business Law
+What is communication? | The process of exchanging information and meaning between people through a shared system of symbols. | Communications
+What are the main elements of the communication process? | Sender, message, channel, receiver, and feedback. | Communications
+What is encoding in communication? | Turning an idea into words or symbols that can be sent to a receiver. | Communications
+What is decoding in communication? | The receiver's interpretation of the sender's message. | Communications
+What is feedback in communication? | The receiver's response that tells the sender whether the message was understood. | Communications
+What is noise in the communication process? | Anything that interferes with the message being sent or understood, such as distractions or poor phone service. | Communications
+What is nonverbal communication? | Sending meaning without words through body language, facial expressions, posture, and tone. | Communications
+What is active listening? | Fully focusing on the speaker, showing attention, and confirming understanding before responding. | Communications
+What is paraphrasing? | Restating a speaker's message in your own words to check understanding. | Communications
+What is a barrier to communication? | Anything that blocks or distorts understanding, such as jargon, emotions, or cultural differences. | Communications
+What is upward communication? | Messages that flow from employees up to managers, such as feedback or reports. | Communications
+What is downward communication? | Messages that flow from managers to employees, such as policies and instructions. | Communications
+What is grapevine communication? | The informal channel through which rumors and unofficial information spread in an organization. | Communications
+What is a memorandum? | A brief internal written message used to share information within an organization. | Communications
+What is netiquette? | Accepted rules of polite and professional behavior when communicating online. | Communications
+What is a business email's subject line for? | It summarizes the topic so the reader knows what the message is about and can find it later. | Communications
+Why should business messages be concise? | Busy readers understand short, clear messages faster and are more likely to read them fully. | Communications
+What is the "you" attitude in business writing? | Writing from the reader's point of view, focusing on the reader's needs and benefits. | Communications
+What is a press release? | A written statement given to the media to announce news about a company. | Communications
+What is an elevator pitch? | A short, persuasive summary of an idea, product, or person that can be delivered in about 30 to 60 seconds. | Communications
+What is public speaking anxiety? | Nervousness about presenting in front of others, which can be managed with preparation and practice. | Communications
+What does tone in a business message show? | The writer's attitude toward the reader and subject, which affects how the message is received. | Communications
+What is cross-cultural communication? | Exchanging information effectively with people from different cultures, respecting different customs and styles. | Communications
+What is customer relations? | The activities a business uses to build and keep positive, lasting relationships with customers. | Customer Relations
+What is customer service? | The help and support a business gives customers before, during, and after a purchase. | Customer Relations
+What is customer satisfaction? | How well a product or service meets or exceeds a customer's expectations. | Customer Relations
+What is customer loyalty? | A customer's tendency to keep buying from the same business and recommend it to others. | Customer Relations
+What is a customer complaint? | A customer's expression of dissatisfaction about a product or service, which gives the business a chance to fix the problem. | Customer Relations
+What is the "service recovery paradox"? | The idea that a customer whose problem is fixed well can end up more loyal than if nothing had gone wrong. | Customer Relations
+How should an employee respond to a customer complaint? | Listen calmly, apologize, take responsibility, solve the problem, and follow up. | Customer Relations
+What is customer relationship management (CRM)? | A strategy and software system for tracking customer information and interactions to build better relationships. | Customer Relations
+What is customer lifetime value? | The total profit a business expects to earn from a customer over the whole relationship. | Customer Relations
+What is customer churn? | The rate at which customers stop doing business with a company. | Customer Relations
+What is the difference between internal and external customers? | External customers buy from the business, while internal customers are coworkers in other departments who depend on each other's work. | Customer Relations
+What is a customer touchpoint? | Any point where a customer interacts with the business, such as a website, store, ad, or service call. | Customer Relations
+What is a service standard? | A specific measure of the level of service a business promises to provide, such as answering calls within two rings. | Customer Relations
+Why is it important to exceed customer expectations? | It creates delight and word-of-mouth referrals, which build loyalty and attract new customers. | Customer Relations
+What is a customer persona? | A detailed profile of a typical customer segment based on needs, behaviors, and demographics. | Customer Relations
