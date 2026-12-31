@@ -1,0 +1,385 @@
+/* ===== Practice judge ===== */
+.practice-judge {
+  display: grid;
+  gap: 14px;
+  padding: 22px;
+  min-width: 0;
+}
+
+.judge-head {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  min-width: 0;
+}
+
+.judge-head-text {
+  min-width: 0;
+  flex: 1;
+}
+
+.judge-head .section-title {
+  margin: 2px 0 0;
+  font-size: clamp(1.3rem, 2.2vw, 1.62rem);
+  line-height: 1.22;
+}
+
+.judge-disclaimer {
+  margin: 10px 0 0;
+  padding: 9px 12px;
+  border-radius: 12px;
+  border: 1px solid var(--border);
+  border-left: 3px solid var(--accent);
+  background: var(--panel-2);
+  color: var(--text);
+  font-size: 0.82rem;
+  line-height: 1.55;
+}
+
+.judge-avatar {
+  display: inline-flex;
+  flex: 0 0 auto;
+  border-radius: 50%;
+  overflow: hidden;
+  background: #d7e9df;
+  box-shadow: 0 0 0 1px var(--border-strong), 0 4px 10px rgba(28, 49, 44, 0.12);
+}
+
+.judge-avatar svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.ja-bg { fill: #d7e9df; }
+.ja-suit { fill: #3f675d; }
+.ja-lapel { fill: #557b71; }
+.ja-shirt { fill: #f6f9f7; }
+.ja-tie { fill: #cfe3d6; stroke: #3f675d; stroke-width: 0.6; stroke-linejoin: round; }
+.ja-skin { fill: #f0c8a3; }
+.ja-hair { fill: #263b35; }
+.ja-ink { fill: #263b35; }
+.ja-stroke { stroke: #263b35; }
+
+.judge-intro {
+  display: grid;
+  gap: 12px;
+}
+
+.judge-intro .section-lede {
+  margin: 0;
+}
+
+.judge-how {
+  list-style: none;
+  margin: 0;
+  padding: 12px 14px;
+  display: grid;
+  gap: 8px;
+  border-radius: 14px;
+  background: var(--panel-2);
+  border: 1px solid var(--border);
+}
+
+.judge-how li {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  font-size: 0.86rem;
+  line-height: 1.5;
+  color: var(--muted);
+}
+
+.judge-how li svg {
+  flex: 0 0 auto;
+  margin-top: 2px;
+  color: var(--accent);
+}
+
+.judge-start {
+  justify-self: start;
+}
+
+.judge-body {
+  display: grid;
+  gap: 14px;
+  min-width: 0;
+}
+
+.judge-progress-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px 12px;
+}
+
+.judge-round-chip {
+  display: inline-flex;
+  align-items: center;
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: var(--mint);
+  color: var(--badge-text);
+  font-size: 0.74rem;
+  font-weight: 800;
+  letter-spacing: 0.02em;
+  white-space: nowrap;
+}
+
+.judge-thread {
+  display: grid;
+  gap: 12px;
+  min-width: 0;
+}
+
+.judge-exchange {
+  display: grid;
+  gap: 10px;
+  min-width: 0;
+}
+
+.judge-line {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  min-width: 0;
+}
+
+.judge-line-student {
+  justify-content: flex-end;
+}
+
+.judge-bubble-wrap {
+  display: grid;
+  gap: 4px;
+  flex: 1;
+  min-width: 0;
+}
+
+.judge-name {
+  margin-left: 4px;
+  color: var(--muted);
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.judge-bubble {
+  padding: 11px 14px;
+  border-radius: 16px;
+  font-size: 0.92rem;
+  line-height: 1.6;
+  overflow-wrap: anywhere;
+}
+
+.judge-bubble p {
+  margin: 0;
+}
+
+.judge-bubble-judge {
+  background: var(--panel-2);
+  border: 1px solid var(--border);
+  border-top-left-radius: 5px;
+  color: var(--text);
+}
+
+.judge-bubble-student {
+  max-width: 90%;
+  background: var(--accent);
+  color: var(--accent-ink);
+  border-top-right-radius: 5px;
+}
+
+.judge-answer-box {
+  display: grid;
+  gap: 8px;
+  padding: 14px;
+  border-radius: 16px;
+  border: 1px solid var(--border);
+  background: var(--panel-2);
+  min-width: 0;
+}
+
+.judge-textarea {
+  width: 100%;
+  min-height: 92px;
+  resize: vertical;
+  font: inherit;
+  font-size: 0.95rem;
+  line-height: 1.55;
+}
+
+.judge-answer-foot {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px 12px;
+}
+
+.judge-answer-foot p {
+  flex: 1 1 190px;
+  margin: 0;
+}
+
+.judge-error {
+  color: var(--danger);
+  font-weight: 600;
+}
+
+.judge-verdict {
+  display: grid;
+  gap: 10px;
+  padding: 18px;
+  border-radius: 18px;
+  border: 1px solid var(--border-strong);
+  background: var(--panel-2);
+  min-width: 0;
+}
+
+.judge-verdict .section-title {
+  margin: 0;
+  font-size: clamp(1.2rem, 2vw, 1.42rem);
+  line-height: 1.3;
+}
+
+.judge-coach {
+  margin: 0;
+  font-size: 0.92rem;
+  line-height: 1.55;
+}
+
+.judge-rows {
+  list-style: none;
+  margin: 4px 0 0;
+  padding: 0;
+  display: grid;
+  gap: 8px;
+}
+
+.judge-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 10px;
+  padding: 9px 11px;
+  border-radius: 12px;
+  background: var(--panel);
+  border: 1px solid var(--border);
+}
+
+.judge-row-status {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 3px 8px;
+  border-radius: 999px;
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 0.02em;
+  white-space: nowrap;
+}
+
+.judge-row-strong .judge-row-status {
+  background: var(--mint);
+  color: var(--badge-text);
+}
+
+.judge-row-developing .judge-row-status {
+  background: var(--warn-bg);
+  color: var(--warn);
+}
+
+.judge-row-not-shown .judge-row-status {
+  background: var(--bg);
+  color: var(--muted);
+  border: 1px solid var(--border);
+}
+
+.judge-row-text {
+  display: grid;
+  gap: 1px;
+  flex: 1 1 170px;
+  min-width: 0;
+}
+
+.judge-row-text strong {
+  font-size: 0.88rem;
+  line-height: 1.35;
+}
+
+.judge-row-text span {
+  color: var(--muted);
+  font-size: 0.76rem;
+  line-height: 1.4;
+}
+
+.judge-verdict-note {
+  margin: 2px 0 0;
+  color: var(--muted);
+  font-size: 0.78rem;
+  line-height: 1.5;
+}
+
+.judge-verdict-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+@media (max-width: 1040px) {
+  .practice-judge { order: 3; }
+  .guide-checklist { order: 4; }
+  .guide-questions { order: 4; }
+}
+
+@media (max-width: 640px) {
+  .practice-judge {
+    padding: 16px;
+    gap: 12px;
+  }
+
+  .judge-head {
+    gap: 10px;
+  }
+
+  .judge-head .judge-avatar {
+    width: 46px !important;
+    height: 46px !important;
+  }
+
+  .judge-head .section-title {
+    font-size: 1.28rem;
+  }
+
+  .judge-disclaimer {
+    font-size: 0.79rem;
+    padding: 8px 10px;
+  }
+
+  .judge-bubble {
+    padding: 10px 12px;
+    font-size: 0.9rem;
+  }
+
+  .judge-line-student .judge-bubble-student {
+    max-width: 94%;
+  }
+
+  .judge-answer-box,
+  .judge-verdict {
+    padding: 14px;
+  }
+
+  .judge-answer-foot .btn,
+  .judge-verdict-actions .btn {
+    flex: 1 1 auto;
+    justify-content: center;
+  }
+
+  .judge-answer-foot .btn {
+    width: 100%;
+  }
+}

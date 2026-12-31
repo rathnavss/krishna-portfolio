@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en" data-theme="rain" data-mode="light" data-mode-pref="light" data-anim="on">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Pulse — HOSA prep that keeps pace</title>
+    <meta
+      name="description"
+      content="Pulse is a free HOSA competition prep app for Rosemount High School: every Minnesota HOSA event for 2026–27, flashcards, timed mock exams, skill and roleplay timers, medical spelling practice and competition tips. Works offline."
+    />
+    <meta name="theme-color" content="#e9efeb" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="application-name" content="Pulse" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="Pulse" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="format-detection" content="telephone=no" />
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/icons/favicon-32.png" />
+    <link rel="icon" type="image/png" sizes="64x64" href="/icons/favicon-64.png" />
+    <link rel="icon" type="image/png" sizes="192x192" href="/icons/icon-192.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/icons/apple-touch-icon.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/icons/apple-touch-icon-180.png" />
+    <!-- Applies saved theme and mode before the first paint, so dark mode never flashes light. -->
+    <script>
+      (function () {
+        try {
+          var raw = localStorage.getItem('pulse.state.v1');
+          var saved = raw ? JSON.parse(raw) : null;
+          var s = saved && saved.settings ? saved.settings : {};
+          var theme = s.theme === 'fog' || s.theme === 'heather' ? s.theme : 'rain';
+          var pref = s.mode === 'dark' || s.mode === 'system' ? s.mode : 'light';
+          var mq = function (q) { try { return !!(window.matchMedia && window.matchMedia(q).matches); } catch (e) { return false; } };
+          var dark = pref === 'dark' || (pref === 'system' && mq('(prefers-color-scheme: dark)'));
+          var mode = dark ? 'dark' : 'light';
+          var anim = s.anim !== false && !mq('(prefers-reduced-motion: reduce)');
+          var root = document.documentElement;
+          root.setAttribute('data-theme', theme);
+          root.setAttribute('data-mode', mode);
+          root.setAttribute('data-mode-pref', pref);
+          root.setAttribute('data-anim', anim ? 'on' : 'off');
+          var bg = {
+            rain: { light: '#e9efeb', dark: '#0f1b18' },
+            fog: { light: '#e7eef2', dark: '#0d1720' },
+            heather: { light: '#ece9f1', dark: '#14111f' }
+          };
+          var color = (bg[theme] || bg.rain)[mode];
+          var meta = document.querySelector('meta[name="theme-color"]');
+          if (meta) meta.setAttribute('content', color);
+          root.style.backgroundColor = color;
+          root.style.colorScheme = mode;
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <noscript>
+      <div style="padding: 32px; font-family: sans-serif; max-width: 640px; margin: 0 auto">
+        <h1>Pulse needs JavaScript</h1>
+        <p>Pulse is a HOSA competition prep app for Rosemount High School. Turn on JavaScript to use the event catalog, flashcards, mock exams and study timers.</p>
+      </div>
+    </noscript>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

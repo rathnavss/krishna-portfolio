@@ -1,0 +1,19 @@
+{
+  "name": "Pulse — HOSA prep for Rosemount High School",
+  "short_name": "Pulse",
+  "description": "Pulse is a free HOSA competition prep app for Rosemount High School students: every Minnesota HOSA event, flashcards, mock exams, skill and roleplay timers, medical spelling practice and competition tips. Works offline.",
+  "id": "/",
+  "start_url": "/#/today",
+  "scope": "/",
+  "display": "standalone",
+  "display_override": ["standalone", "minimal-ui"],
+  "orientation": "portrait-primary",
+  "theme_color": "#1c312c",
+  "background_color": "#e9efeb",
+  "categories": ["education", "productivity"],
+  "icons": [
+    { "src": "/icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "/icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
