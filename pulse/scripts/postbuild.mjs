@@ -16,7 +16,7 @@ function walk(dir) {
 
 const files = walk(dist)
   .map((p) => relative(dist, p).split(sep).join('/'))
-  .filter((f) => f !== 'sw.js' && f !== 'index.html' && !f.endsWith('.map'))
+  .filter((f) => f !== 'sw.js' && f !== 'index.html' && f !== '_headers' && f !== '_redirects' && !f.endsWith('.map'))
   .sort();
 
 const assets = ['./', ...files.map((f) => './' + f)];

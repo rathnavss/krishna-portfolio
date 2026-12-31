@@ -3139,7 +3139,7 @@
   }
 
   function buildOclBookmarklet() {
-    const base = location.protocol === "http:" || location.protocol === "https:" ? location.origin + location.pathname : "https://debatedesk-uoei9w.freebuff.site/";
+    const base = location.protocol === "http:" || location.protocol === "https:" ? location.origin + location.pathname : "https://debatedesk.krishcuber.com/";
     const js = "(function(){var s=window.getSelection?window.getSelection().toString().trim():'';if(!s)s=(prompt('Paste OpenCaseList card text (Tag, Cite, Evidence)')||'').trim();if(!s){alert('Select cards on OpenCaseList first.');return;}if(s.length>120000){alert('That selection is too large. Copy the text and paste it in DebateDesk instead.');return;}var b=btoa(unescape(encodeURIComponent(s)));window.open('" + base + "?ocl='+encodeURIComponent(b),'_blank');})();";
     return "javascript:" + js;
   }
