@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DebateDesk — Plugin and theme guide</title>
+  <style>
+    :root { color-scheme: light dark; --bg: #f5f4f0; --surface: #fff; --ink: #1c1e21; --muted: #5d636b; --line: #deddd7; --accent: #315fe8; --code: #f0efea; }
+    @media (prefers-color-scheme: dark) {
+      :root { --bg: #14171a; --surface: #1c2024; --ink: #eef0f2; --muted: #a9b0b8; --line: #333a41; --accent: #8aa4ff; --code: #262b31; }
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--bg); color: var(--ink); font: 16px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+    .wrap { max-width: 820px; margin: 0 auto; padding: 28px 22px 72px; }
+    .top { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 26px; }
+    .top a.back { display: inline-flex; align-items: center; gap: 6px; padding: 8px 13px; border: 1px solid var(--line); border-radius: 9px; background: var(--surface); color: var(--ink); font-weight: 600; font-size: 14px; text-decoration: none; }
+    .top a.back:hover { border-color: var(--accent); color: var(--accent); }
+    h1 { margin: 0 0 8px; font-size: clamp(30px, 5vw, 42px); line-height: 1.1; letter-spacing: -0.03em; }
+    h2 { margin: 42px 0 12px; padding-top: 20px; border-top: 1px solid var(--line); font-size: 24px; letter-spacing: -0.02em; }
+    h3 { margin: 26px 0 8px; font-size: 18px; }
+    p, li { color: var(--muted); }
+    strong { color: var(--ink); }
+    .lead { max-width: 620px; margin: 0 0 8px; font-size: 17px; }
+    code { padding: 2px 6px; border-radius: 5px; background: var(--code); color: var(--ink); font: 0.88em ui-monospace, "SF Mono", Menlo, Consolas, monospace; }
+    pre { overflow-x: auto; padding: 16px 18px; border: 1px solid var(--line); border-radius: 12px; background: var(--surface); color: var(--ink); font: 13px/1.6 ui-monospace, "SF Mono", Menlo, Consolas, monospace; }
+    pre code { padding: 0; background: none; color: inherit; }
+    table { width: 100%; border-collapse: collapse; margin: 12px 0 18px; font-size: 14px; }
+    th, td { padding: 8px 10px; border: 1px solid var(--line); text-align: left; vertical-align: top; }
+    th { background: var(--code); color: var(--ink); }
+    td { color: var(--muted); }
+    .card { padding: 16px 18px; border: 1px solid var(--line); border-radius: 12px; background: var(--surface); }
+    .note { border-left: 4px solid var(--accent); border-radius: 0 10px 10px 0; }
+    a { color: var(--accent); }
+    kbd { padding: 1px 5px; border: 1px solid var(--line); border-bottom-color: var(--muted); border-radius: 5px; background: var(--surface); color: var(--ink); font: 600 12px/1.4 inherit; }
+    .toc { display: grid; gap: 6px; margin: 22px 0 0; padding: 16px 18px; }
+    .toc a { text-decoration: none; font-weight: 600; font-size: 14px; }
+    .toc a:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="top">
+      <a class="back" href="../index.html">← Back to DebateDesk</a>
+      <span style="color:var(--muted);font-size:13px">Works offline</span>
+    </div>
+
+    <h1>Plugins, hotkeys, and themes</h1>
+    <p class="lead">This guide shows how to add small tools to DebateDesk, give them hotkeys, and make your own color themes. Everything stays on your device. There is no account and no upload.</p>
+
+    <nav class="card toc" aria-label="On this page">
+      <a href="#plugins">1. Plugins in one minute</a>
+      <a href="#write">2. Write your first plugin</a>
+      <a href="#hotkeys">3. Hotkey format</a>
+      <a href="#api">4. Plugin API reference</a>
+      <a href="#install">5. Install and manage plugins</a>
+      <a href="#authors">6. Fix author formatting</a>
+      <a href="#themes">7. Custom themes</a>
+      <a href="#backup">8. Back up plugins and themes</a>
+      <a href="#safety">9. Safety notes</a>
+    </nav>
+
+    <h2 id="plugins">1. Plugins in one minute</h2>
+    <p>A plugin is a small JavaScript file. It can add <strong>hotkeys</strong> and <strong>commands</strong>. When a hotkey is pressed, the plugin runs a function. That function can read your document, insert text, change a block type, or show a short message.</p>
+    <ul>
+      <li>Plugins are saved in this browser, so they work offline.</li>
+      <li>You turn each plugin on or off in the Plugins window.</li>
+      <li>Two sample plugins come with the app: <strong>Word count and read time</strong> (<kbd>Ctrl/⌘</kbd>+<kbd>Alt</kbd>+<kbd>W</kbd>) and <strong>Insert today's date</strong> (<kbd>Ctrl/⌘</kbd>+<kbd>Alt</kbd>+<kbd>D</kbd>).</li>
+    </ul>
+
+    <h2 id="write">2. Write your first plugin</h2>
+    <p>Open a plain text editor. Paste this code and save the file as <code>hello-plugin.js</code>. Then load it from the Plugins window (see section 5).</p>
+<pre><code>DebateDeskPlugins.register({
+  id: "hello-card",
+  name: "Hello card",
+  description: "Adds a Tag block with a friendly line.",
+  version: "1.0.0",
+
+  hotkeys: [
+    {
+      keys: "Mod+Alt+H",
+      label: "Add a hello Tag",
+      run(api) {
+        if (!api.isEditorOpen()) {
+          api.toast("Open a document first.", true);
+          return;
+        }
+        api.insertBlock("tag", "Hello! This is my new Tag.");
+        api.toast("Added a hello Tag.");
+      },
+    },
+  ],
+});</code></pre>
+    <p>Save the file. In DebateDesk, open <strong>Plugins</strong> and click <strong>Load plugin file…</strong>. Choose your file. Open a document, then press <kbd>Ctrl/⌘</kbd>+<kbd>Alt</kbd>+<kbd>H</kbd>.</p>
+
+    <h3>Plugin fields</h3>
+    <table>
+      <thead><tr><th>Field</th><th>What it does</th></tr></thead>
+      <tbody>
+        <tr><td><code>id</code></td><td>Required. A unique name with letters, numbers, dots, dashes, or underscores. Example: <code>hello-card</code>.</td></tr>
+        <tr><td><code>name</code></td><td>Required. The name shown in the Plugins window.</td></tr>
+        <tr><td><code>description</code></td><td>Optional text that explains the plugin.</td></tr>
+        <tr><td><code>version</code></td><td>Optional version text. Example: <code>1.0.0</code>.</td></tr>
+        <tr><td><code>author</code></td><td>Optional name.</td></tr>
+        <tr><td><code>hotkeys</code></td><td>Optional list. Each item has <code>keys</code>, <code>label</code>, and <code>run(api)</code>.</td></tr>
+        <tr><td><code>commands</code></td><td>Optional list of <code>{ id, label, run(api) }</code>. You can run a command with <code>DebateDeskPlugins.runCommand("id")</code> from the browser console.</td></tr>
+      </tbody>
+    </table>
+
+    <h2 id="hotkeys">3. Hotkey format</h2>
+    <p>Join keys with <code>+</code>. Write the main key last. Letters are not case sensitive.</p>
+    <table>
+      <thead><tr><th>Part</th><th>Meaning</th></tr></thead>
+      <tbody>
+        <tr><td><code>Mod</code></td><td>Ctrl on Windows and Linux. Command on Mac. The plugin accepts either one.</td></tr>
+        <tr><td><code>Ctrl</code>, <code>Cmd</code> / <code>Meta</code></td><td>One exact key. Use <code>Cmd</code> when a hotkey must use Command only.</td></tr>
+        <tr><td><code>Shift</code>, <code>Alt</code></td><td>Shift and Alt (Option on Mac).</td></tr>
+        <tr><td><code>A</code>–<code>Z</code>, <code>0</code>–<code>9</code></td><td>Letters and numbers. Example: <code>Mod+Alt+7</code>.</td></tr>
+        <tr><td><code>F1</code>–<code>F12</code></td><td>Function keys. You can use an F-key alone. Example: <code>F3</code>.</td></tr>
+        <tr><td><code>Space</code>, <code>Enter</code>, <code>Escape</code></td><td>Named keys. You can also use <code>Comma</code>, <code>Period</code>, <code>Slash</code>, <code>Semicolon</code>, <code>Quote</code>, <code>BracketLeft</code>, <code>BracketRight</code>.</td></tr>
+      </tbody>
+    </table>
+    <div class="card note">
+      <p style="margin:0"><strong>Rules that keep your keyboard safe:</strong></p>
+      <ul style="margin:6px 0 0">
+        <li>Plugin hotkeys do <strong>not</strong> run while a dialog is open.</li>
+        <li>A hotkey with no <code>Mod</code>, <code>Ctrl</code>, <code>Alt</code>, or <code>F</code> key is ignored while you type in a text box. This stops plain letters from blocking typing.</li>
+        <li>Plugin hotkeys run before the built-in keys. Do not use a key that DebateDesk already uses: <kbd>F2</kbd>, <kbd>F4</kbd>–<kbd>F12</kbd>, and <kbd>Ctrl/⌘</kbd>+<kbd>S</kbd>, <kbd>Shift</kbd>+<kbd>E</kbd>, <kbd>O</kbd>, <kbd>N</kbd>, <kbd>F</kbd>, <kbd>Z</kbd>, <kbd>Y</kbd>, <kbd>8</kbd>, <kbd>F7</kbd>, <kbd>F8</kbd>.</li>
+        <li>Some keys belong to the browser, such as <kbd>Ctrl/⌘</kbd>+<kbd>W</kbd> or <kbd>Ctrl/⌘</kbd>+<kbd>T</kbd>. Add <kbd>Alt</kbd> or <kbd>Shift</kbd> to avoid them.</li>
+      </ul>
+    </div>
+
+    <h2 id="api">4. Plugin API reference</h2>
+    <p>Your <code>run(api, info)</code> function gets an <code>api</code> object. <code>info</code> holds <code>plugin</code> (the plugin id) and <code>hotkey</code> (the key text).</p>
+    <table>
+      <thead><tr><th>Method</th><th>What it does</th></tr></thead>
+      <tbody>
+        <tr><td><code>api.toast(text, isError)</code></td><td>Shows a short message at the bottom of the app.</td></tr>
+        <tr><td><code>api.isEditorOpen()</code></td><td>True when a document is open in the editor.</td></tr>
+        <tr><td><code>api.getTitle()</code> / <code>api.setTitle(text)</code></td><td>Reads or changes the open document title.</td></tr>
+        <tr><td><code>api.getBlocks()</code></td><td>Returns the blocks as <code>[{ id, type, html, text }]</code>.</td></tr>
+        <tr><td><code>api.setBlocks(blocks)</code></td><td>Replaces the document blocks and redraws the editor. Each block needs <code>type</code> and <code>html</code>.</td></tr>
+        <tr><td><code>api.getActiveBlock()</code></td><td>Returns <code>{ id, type, text }</code> for the block with the cursor, or <code>null</code>.</td></tr>
+        <tr><td><code>api.getSelectedText()</code></td><td>Returns the selected text in the editor, or an empty string.</td></tr>
+        <tr><td><code>api.insertText(text)</code></td><td>Inserts plain text at the cursor. New lines become new Plain blocks.</td></tr>
+        <tr><td><code>api.insertBlock(type, text)</code></td><td>Adds a block after the current block. Types: <code>plain</code>, <code>pocket</code>, <code>hat</code>, <code>block</code>, <code>tag</code>, <code>cite</code>, <code>analytic</code>, <code>undertag</code>, <code>body</code>.</td></tr>
+        <tr><td><code>api.setBlockType(type)</code></td><td>Changes the block with the cursor to another type.</td></tr>
+        <tr><td><code>api.applyMark(kind)</code></td><td>Applies or removes a mark on selected text. Kinds: <code>cite</code>, <code>u</code>, <code>em</code>, <code>mark</code>.</td></tr>
+        <tr><td><code>api.getWordCount()</code> / <code>api.getReadTime()</code></td><td>Returns the document word count, or a text like <code>2:45</code> at 150 words per minute.</td></tr>
+        <tr><td><code>api.getSettings()</code></td><td>Returns a copy of the saved settings.</td></tr>
+        <tr><td><code>api.setCondense(on)</code></td><td>Turns Condense on or off.</td></tr>
+        <tr><td><code>api.fixAuthors()</code></td><td>Runs the author formatting fix on every Cite block.</td></tr>
+      </tbody>
+    </table>
+    <p>Text in <code>insertText</code> and <code>insertBlock</code> is escaped, so it is always safe plain text. To add styles, pass simple HTML to <code>setBlocks</code> with only these tags: <code>&lt;u&gt;</code>, <code>&lt;em&gt;</code>, <code>&lt;strong&gt;</code>, <code>&lt;mark&gt;</code>, and <code>&lt;span class="cite-mark"&gt;</code>.</p>
+
+    <h2 id="install">5. Install and manage plugins</h2>
+    <ul>
+      <li>Open <strong>Plugins</strong> from the home screen, or from Settings.</li>
+      <li><strong>Load plugin file…</strong> reads a <code>.js</code> file you choose. The plugin is saved in this browser and loaded again when you reopen DebateDesk.</li>
+      <li>Use the switch beside a plugin to turn it on or off.</li>
+      <li><strong>Remove</strong> deletes a plugin you added. Built-in sample plugins cannot be removed, only turned off.</li>
+      <li>A plugin file must register exactly one plugin. If a file has an error, DebateDesk shows a message and loads nothing.</li>
+      <li>To share a plugin, share the <code>.js</code> file. The other person loads it the same way.</li>
+    </ul>
+
+    <h2 id="authors">6. Fix author formatting</h2>
+    <p>Use <strong>Fix authors</strong> in the Format toolbar, or press <kbd>F2</kbd>. It works on every Cite block in the open document.</p>
+    <ul>
+      <li>It finds the author part at the start of the cite: the text before the first comma, or before the first four-digit year like 2024.</li>
+      <li>It trims extra spaces and punctuation from the author name.</li>
+      <li>It changes an ALL-CAPS author name to normal title case, such as <code>JOHN SMITH</code> to <code>John Smith</code>.</li>
+      <li>It applies the author style you pick in <strong>Settings → Formatting</strong>: Underline (the default), Bold, Italic, or None.</li>
+      <li>It adds a comma after the author if the comma is missing.</li>
+      <li>The rest of the cite keeps its text and marks.</li>
+    </ul>
+    <p>The default underline is the common card style: the author is easy to find when you read the cite out loud. Underlined authors stay large when Condense is on.</p>
+
+    <h2 id="themes">7. Custom themes</h2>
+    <p>You can make a theme with your own colors. No code is needed.</p>
+    <ol>
+      <li>Open <strong>Settings → Appearance</strong>.</li>
+      <li>Under <strong>Custom theme</strong>, click <strong>New theme</strong>.</li>
+      <li>Type a name and pick colors for Background, Surface, Text, Accent, and Highlight. The preview changes as you pick colors.</li>
+      <li>For Highlight, click a quick color chip such as <strong>Neon blue</strong>, <strong>Neon mint</strong>, or <strong>Neon pink</strong>, or pick any color in the color box. DebateDesk picks dark or light text on highlighted words automatically so the highlight is easy to read.</li>
+      <li>Click <strong>Save theme</strong>. Your theme is saved in this browser and selected in the list.</li>
+      <li>To go back, choose <strong>None — use System, Light, or Dark</strong>, or click System, Light, or Dark.</li>
+    </ol>
+    <p>DebateDesk builds the full palette from your five colors. Text shades, borders, panels, and soft accent colors are mixed from your choices. Four sample themes come ready to try: Sepia, Forest, Midnight, and Neon Blue. Neon Blue uses a dark background with a bright neon blue highlight.</p>
+
+    <h3>Share a theme with a JSON file</h3>
+    <p>Click <strong>Export JSON</strong> to download the theme you are editing. Click <strong>Import JSON</strong> to add a theme file from someone else. The file looks like this:</p>
+<pre><code>{
+  "format": "debatedesk-theme",
+  "version": 1,
+  "name": "My paper theme",
+  "colors": {
+    "bg": "#f4ecd8",
+    "surface": "#fffaf0",
+    "ink": "#3a2f24",
+    "accent": "#00a8c6",
+    "highlight": "#00e5ff"
+  }
+}</code></pre>
+    <p>Use six-digit hex colors like <code>#f4ecd8</code>. The theme is saved when you import it, and it becomes the active theme. A theme with the same name updates the old one.</p>
+    <div class="card note">
+      <p style="margin:0">Custom themes change colors only. They do not inject code. A plugin cannot change your theme on its own; theme files only hold hex colors and a name.</p>
+    </div>
+
+    <h3>Change the editor look</h3>
+    <p><strong>Settings → Editor look</strong> controls editor text size, page width (Narrow, Standard, Wide, or Full width), page density (Comfortable or Compact), page corner roundness, and editor font. These choices save on this device with your settings. They change the editor only. Word export and read mode keep their own layout.</p>
+
+    <h2 id="backup">8. Back up your work</h2>
+    <h3>Full backup of everything</h3>
+    <p>Use a full backup to keep all your documents, history snapshots, quick cards, themes, and settings in one file.</p>
+    <ol>
+      <li>Open <strong>Settings → Full backup</strong>.</li>
+      <li>Click <strong>Export full backup</strong>. DebateDesk downloads a file named like <code>DebateDesk-full-backup-2026-12-30.ddbackup.json</code>.</li>
+      <li>To restore, open DebateDesk and go to <strong>Settings → Full backup</strong>.</li>
+      <li>Click <strong>Restore full backup</strong>, choose the file, and click <strong>Restore</strong>.</li>
+    </ol>
+    <p>The backup holds every document, all history snapshots, all quick cards, all custom themes with the active theme, and your settings. Restore replaces the current documents, history snapshots, quick cards, themes, and settings in this browser with the backup. It cannot be undone. Plugins, the card library, and API keys are not in a full backup; use the plugin and theme backup for plugins.</p>
+    <div class="card note">
+      <p style="margin:0">Keep the backup file private. It holds all your documents and quick cards.</p>
+    </div>
+
+    <h3>Plugin and theme backup</h3>
+    <p>You can move your added plugins and custom themes to another computer with a separate backup file.</p>
+    <ol>
+      <li>Open <strong>Settings → Plugin and theme backup</strong>.</li>
+      <li>Click <strong>Export backup</strong>. DebateDesk downloads a file named like <code>DebateDesk-backup-2026-12-30.ddprofile.json</code>.</li>
+      <li>On the other computer, open DebateDesk and go to the same section.</li>
+      <li>Click <strong>Import backup</strong> and choose the file.</li>
+    </ol>
+    <p>The backup holds your added plugins with their on/off state, your custom themes, and your selected custom theme. It does not hold documents or other settings.</p>
+    <p>On import, a plugin with the same id is replaced and a theme with the same name is updated. Other plugins and themes are added. Built-in sample plugins cannot be replaced by a backup. A bad plugin file is skipped and shows a message, while the rest of the backup still loads.</p>
+    <div class="card note">
+      <p style="margin:0">Keep the backup file private. It holds the source code of your added plugins. Only import a backup file from someone you trust.</p>
+    </div>
+
+    <h2 id="ocl">9. OpenCaseList cards, AI Case Coach, and speech timer</h2>
+    <p><strong>OpenCaseList import:</strong> open <strong>Tools → Library</strong>, click <strong>Import OpenCaseList</strong>, then drop case <code>.docx</code> files or choose them. DebateDesk reads the tag, cite, evidence body, and inline marks such as underline, emphasis, and highlight. If a Cite shares a paragraph with the first evidence paragraph, DebateDesk splits them into separate Cite and Evidence blocks. Import a file again to replace an old card that had only a tag and cite. You can also paste card text (Tag, Cite, and Evidence together, with a blank line between cards). For a page on OpenCaseList, drag the <strong>Send from OpenCaseList</strong> link to your bookmarks bar. Select cards on an OpenCaseList page, then click that bookmark. Imported cards get the tag <code>OpenCaseList</code>. This works without an OpenCaseList login. DebateDesk does not sign in to OpenCaseList for you.</p>
+    <p><strong>AI Case Coach:</strong> open a document and click <strong>Tools → AI review</strong>. Pick a persona (Coach, Judge, or Critic). Use your own OpenAI-compatible API key or local server, or choose <strong>Copy prompt for any AI chat</strong>. Nothing is sent until you click <strong>Review case</strong>. With an API connection, the open document goes to the address you enter. The API key stays in this browser only when you tick “Remember key on this device”.</p>
+    <p><strong>Speech timer:</strong> open a document and click <strong>Tools → Timer</strong>. Choose 1AC, 2AC, Rebuttal, Summary, Final focus, or Cross-exam. Each preset has a speaking time, prep time, and a soft warning cue before the hard stop at zero. Change the timer and warning point, enter a name, and choose <strong>Save preset</strong> to add your own. Presets work offline. Use <strong>Run a round</strong> to step through 1AC, cross-ex, 1NC, cross-ex, 1AR, 1NR, and 2AR. Set your side to label your speeches and which side asks each cross-ex. Set a target for each step; the target defaults to its preset. The next preset starts when a speech ends. Pause or skip a speech as needed. Add a note on each step; the full note list and over/under target summary appear at the end. Open <strong>Round log</strong> from the home tools to see finished rounds and the speaking-time trend chart. Round records stay on this device. The timer pauses when you leave the editor. Turn on <strong>Record speech</strong> to save audio on this device. DebateDesk asks for microphone access the first time. Nothing is uploaded. The last 5 recordings are kept. Older recordings are replaced. Use Play in the run list to hear a recording, and Delete to remove a run. If storage is getting low, DebateDesk shows a warning.</p>
+    <p><strong>Card library:</strong> filter cards by tag or starred status. Sort by newest, name, word count, or starred status. Star a card to keep it easy to find. Choose <strong>Quick preview</strong> to read the card without opening the editor. DebateDesk checks for matching card text before adding a duplicate.</p>
+    <p><strong>Import a document:</strong> on the home screen, click <strong>Import</strong> and choose a plain text (<code>.txt</code>) or Markdown (<code>.md</code>) file. Markdown headings such as <code>## Contention 1</code> become sections, and paragraphs become evidence blocks. The title comes from the first level-1 heading or the file name. A preview shows the number of sections and words before you add the document. If the file has no headings, pick a template for the sections.</p>
+    <p><strong>Keyboard shortcuts:</strong> on a computer, press <kbd>?</kbd> to open the shortcuts sheet. On a phone, open <strong>Settings → Keyboard shortcuts</strong> and click <strong>Open shortcuts sheet</strong>. Ctrl/Cmd+N makes a new document, Ctrl/Cmd+S saves, Ctrl/Cmd+F finds text, Alt+Up/Down moves the current section, and Escape leaves focus or Read mode.</p>
+    <p><strong>Read mode and citations:</strong> Read mode remembers the last scroll place for each document. In the Card library and Quick cards, click <strong>Copy citation</strong> on a card to copy its cite text.</p>
+
+    <h2 id="versions">10. History snapshots and multiple tabs</h2>
+    <p><strong>History snapshots:</strong> open a document and click <strong>Tools → History</strong>. DebateDesk saves a snapshot automatically on the first save, every two minutes during long edits, when you leave a document, and before a restore or section move. Click <strong>Save snapshot now</strong> to make one yourself. Click <strong>Restore</strong> to go back to an old snapshot; DebateDesk asks first. Your current text is saved as a “Before restore” snapshot first. Each document keeps up to 20 snapshots, and history is included in backups.</p>
+    <p><strong>Two open tabs:</strong> DebateDesk checks the saved copy before each save. If the same document changed in another tab, the stale tab stops saving over it. A yellow bar shows two choices: <strong>Reload latest</strong> loads the other tab's version, and <strong>Keep my edits as a copy</strong> saves your text as a new document. Your unsaved text is also kept in History as a recovery copy. Changes to other documents in another tab are kept when this tab saves.</p>
+
+    <h2 id="safety">11. Safety notes</h2>
+    <ul>
+      <li>A plugin runs local code inside DebateDesk. It can read or change your open document and saved settings. Only load plugin files from people you trust.</li>
+      <li>Plugins do not send data anywhere by themselves. DebateDesk has no server for your documents.</li>
+      <li>Keep backups of critical evidence with <strong>Save</strong> (<code>.ddoc</code>) or <strong>Export .docx</strong>. Clearing browser data also clears saved documents, themes, and plugins.</li>
+      <li>To stop a plugin, turn it off in the Plugins window, or remove it if you added it.</li>
+    </ul>
+
+    <p style="margin-top:36px"><a class="back" href="../index.html">← Back to DebateDesk</a></p>
+  </div>
+</body>
+</html>

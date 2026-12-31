@@ -1,0 +1,1293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="description" content="DebateDesk is an offline-first editor for debate evidence. Cut cards, outline your file, read at the podium, and open or save Word .docx files." />
+  <meta name="theme-color" content="#f6f6f3" />
+  <script>
+    /* Apply the saved appearance before first paint, so the page never flashes the wrong theme. */
+    (function () {
+      try {
+        var saved = null;
+        try { saved = JSON.parse(localStorage.getItem("debateDesk.settings.v1") || "null"); } catch (err) { saved = null; }
+        var mode = saved && typeof saved.theme === "string" ? saved.theme : "system";
+        var dark = mode === "dark" || (mode !== "light" && window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches);
+        var bg = dark ? "#151412" : "#f6f6f3";
+        var custom = saved && saved.customTheme && Array.isArray(saved.customThemes)
+          ? saved.customThemes.filter(function (t) { return t && t.id === saved.customTheme && t.colors; })[0]
+          : null;
+        if (custom && /^#[0-9a-fA-F]{6}$/.test(custom.colors.bg || "")) {
+          bg = custom.colors.bg;
+          var r = parseInt(bg.slice(1, 3), 16), g = parseInt(bg.slice(3, 5), 16), b = parseInt(bg.slice(5, 7), 16);
+          dark = (0.2126 * r + 0.7152 * g + 0.0722 * b) < 115;
+        }
+        document.documentElement.dataset.theme = dark ? "dark" : "light";
+        var meta = document.querySelector('meta[name="theme-color"]');
+        if (meta) meta.setAttribute("content", bg);
+      } catch (err) { /* keep the light default */ }
+    })();
+  </script>
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="format-detection" content="telephone=no" />
+  <meta name="apple-mobile-web-app-title" content="DebateDesk" />
+  <meta property="og:title" content="DebateDesk — Debate evidence editor" />
+  <meta property="og:description" content="Cut debate cards, build your outline, and read at the podium. Free, private, and works offline." />
+  <meta property="og:type" content="website" />
+  <title>DebateDesk — Debate evidence editor</title>
+  <link rel="manifest" href="manifest.webmanifest" />
+  <link rel="icon" href="icons/favicon.ico" sizes="any" />
+  <link rel="icon" type="image/svg+xml" href="icons/favicon.svg" />
+  <link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="icons/icon-180.png" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="view-home">
+
+  <!-- Inline icon set: no external icon font is needed, so icons work offline. -->
+  <svg class="icon-sprite" aria-hidden="true" focusable="false" width="0" height="0">
+    <defs>
+      <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+      <symbol id="i-folder" viewBox="0 0 24 24"><path d="M3 7a2 2 0 0 1 2-2h5l2 2h7a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></symbol>
+      <symbol id="i-file" viewBox="0 0 24 24"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/></symbol>
+      <symbol id="i-home" viewBox="0 0 24 24"><path d="M3 11l9-8 9 8"/><path d="M5 10v10h14V10"/></symbol>
+      <symbol id="i-save" viewBox="0 0 24 24"><path d="M5 3h11l3 3v15H5z"/><path d="M8 3v6h8V3M8 21v-7h8v7"/></symbol>
+      <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 3v12M7 10l5 5 5-5M4 21h16"/></symbol>
+      <symbol id="i-share" viewBox="0 0 24 24"><path d="M12 15V3M8 7l4-4 4 4"/><path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7"/></symbol>
+      <symbol id="i-clipboard" viewBox="0 0 24 24"><rect x="6" y="4" width="12" height="17" rx="2"/><path d="M9 4V3h6v1M9 10h6M9 14h6"/></symbol>
+      <symbol id="i-undo" viewBox="0 0 24 24"><path d="M9 7L4 12l5 5"/><path d="M4 12h9a6 6 0 0 1 6 6v1"/></symbol>
+      <symbol id="i-redo" viewBox="0 0 24 24"><path d="M15 7l5 5-5 5"/><path d="M20 12h-9a6 6 0 0 0-6 6v1"/></symbol>
+      <symbol id="i-eye" viewBox="0 0 24 24"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></symbol>
+      <symbol id="i-focus" viewBox="0 0 24 24"><path d="M4 9V5a1 1 0 0 1 1-1h4M15 4h4a1 1 0 0 1 1 1v4M20 15v4a1 1 0 0 1-1 1h-4M9 20H5a1 1 0 0 1-1-1v-4"/></symbol>
+      <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></symbol>
+      <symbol id="i-settings" viewBox="0 0 24 24"><path d="M4 7h10M18 7h2M4 17h2M10 17h10"/><circle cx="16" cy="7" r="2"/><circle cx="8" cy="17" r="2"/></symbol>
+      <symbol id="i-panel" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M9 4v16"/></symbol>
+      <symbol id="i-trash" viewBox="0 0 24 24"><path d="M4 7h16M9 7V4h6v3M6 7l1 13h10l1-13M10 11v6M14 11v6"/></symbol>
+      <symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol>
+      <symbol id="i-edit" viewBox="0 0 24 24"><path d="M4 20h4L19 9l-4-4L4 16z"/><path d="M13 7l4 4"/></symbol>
+      <symbol id="i-copy" viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></symbol>
+      <symbol id="i-sparkle" viewBox="0 0 24 24"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z"/></symbol>
+      <symbol id="i-cards" viewBox="0 0 24 24"><rect x="7" y="5" width="13" height="15" rx="2"/><path d="M4 16V6a2 2 0 0 1 2-2h10"/><path d="M10 10h7M10 14h5"/></symbol>
+      <symbol id="i-library" viewBox="0 0 24 24"><path d="M4 5a2 2 0 0 1 2-2h13v18H6a2 2 0 0 1-2-2z"/><path d="M8 7h7M8 11h5M4 17h15"/></symbol>
+      <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+      <symbol id="i-history" viewBox="0 0 24 24"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/><path d="M12 7v5l3 2"/></symbol>
+      <symbol id="i-plug" viewBox="0 0 24 24"><path d="M9 3v5M15 3v5M6 8h12v4a6 6 0 0 1-12 0z"/><path d="M12 18v3"/></symbol>
+      <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12l5 5 9-10"/></symbol>
+      <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.5"/></symbol>
+      <symbol id="i-star" viewBox="0 0 24 24"><path d="M12 3.6l2.5 5.2 5.7.8-4.1 4 1 5.7-5.1-2.7-5.1 2.7 1-5.7-4.1-4 5.7-.8z"/></symbol>
+    </defs>
+  </svg>
+
+  <!-- ============ HOME VIEW ============ -->
+  <div id="home-view" class="view active">
+    <header class="home-header">
+      <button class="brand" type="button" id="home-brand" aria-label="DebateDesk home">
+        <span class="brand-mark" aria-hidden="true"><span></span></span>
+        <span class="brand-name">DebateDesk</span>
+      </button>
+      <div class="home-header-actions">
+        <span id="offline-chip" class="install-note" role="status" title="Works offline after first load. Your documents stay on this device.">
+          <span class="status-dot" aria-hidden="true"></span><span id="offline-chip-text">Works offline after first load</span>
+        </span>
+        <button id="install-btn" class="btn btn-quiet install-btn" type="button" hidden>
+          <svg class="icon" aria-hidden="true"><use href="#i-download"></use></svg><span>Install app</span>
+        </button>
+      </div>
+    </header>
+
+    <main class="home-main" id="home-main">
+      <section id="installed-welcome" class="installed-welcome" aria-labelledby="installed-welcome-title" hidden>
+        <img class="installed-welcome-icon" src="icons/icon-192.png" alt="" width="68" height="68" />
+        <div class="installed-welcome-copy">
+          <span class="eyebrow">Installed</span>
+          <h2 id="installed-welcome-title">DebateDesk is ready on this device.</h2>
+          <p>Your files stay here and work offline. Start a case, or take the quick tour.</p>
+        </div>
+        <div class="installed-welcome-actions">
+          <button class="btn btn-dark" type="button" data-action="new-doc">New document</button>
+          <button class="btn" type="button" data-action="open-sample">Open the sample</button>
+          <button class="text-btn" type="button" id="installed-welcome-dismiss">Got it</button>
+        </div>
+      </section>
+
+      <section class="hero" aria-labelledby="home-title">
+        <h1 id="home-title">DebateDesk</h1>
+        <p class="hero-line">Cut evidence. Build outlines. Read at the podium.</p>
+        <p class="hero-sub">A focused editor for cards, Tags, Cites, and Analytics. Your files stay on this device.</p>
+        <p id="home-stats" class="home-stats" aria-live="polite"></p>
+      </section>
+
+      <div class="home-layout">
+        <div class="home-column">
+          <div class="primary-actions">
+            <button class="action-card action-new" type="button" data-action="new-doc">
+              <span class="action-icon" aria-hidden="true"><svg class="icon"><use href="#i-plus"></use></svg></span>
+              <span class="action-copy">
+                <strong>New document</strong>
+                <span>Start a blank file.</span>
+              </span>
+              <span class="action-key" aria-hidden="true">Ctrl N</span>
+            </button>
+            <button class="action-card action-open" type="button" data-action="open-file">
+              <span class="action-icon" aria-hidden="true"><svg class="icon"><use href="#i-folder"></use></svg></span>
+              <span class="action-copy">
+                <strong>Open a file</strong>
+                <span>DebateDesk file or <span class="no-break">Word <code>.docx</code></span>.</span>
+              </span>
+            </button>
+            <button class="action-card action-import" type="button" data-action="import-doc">
+              <span class="action-icon" aria-hidden="true"><svg class="icon"><use href="#i-clipboard"></use></svg></span>
+              <span class="action-copy">
+                <strong>Import</strong>
+                <span>Plain text or Markdown. Headings become sections.</span>
+              </span>
+            </button>
+          </div>
+
+          <button class="sample-action" type="button" data-action="open-sample">
+            <span class="sample-label">Open the sample <span aria-hidden="true">→</span></span>
+            <span class="sample-desc">A one-minute tour of cards, marks, and shortcuts.</span>
+          </button>
+
+          <section id="latest-section" class="home-section latest-section" aria-labelledby="latest-heading" hidden>
+            <div class="section-heading">
+              <h2 id="latest-heading">Last edited</h2>
+              <span class="section-meta">Open a card to continue</span>
+            </div>
+            <div id="latest-cards" class="latest-cards"></div>
+          </section>
+
+          <nav class="utility-actions" aria-label="More tools">
+            <button class="utility-link" type="button" data-action="search-docs">Search documents</button>
+            <button class="utility-link" type="button" data-action="quiz">Practice quiz</button>
+            <button class="utility-link" type="button" data-action="timer">Speech timer</button>
+            <button class="utility-link" type="button" data-action="quick-cards">Quick cards <span id="home-quick-summary" class="utility-meta"></span></button>
+            <button class="utility-link" type="button" data-action="card-library">Card library <span id="home-library-summary" class="utility-meta"></span></button>
+            <button class="utility-link" type="button" data-action="round-log">Round log</button>
+            <button class="utility-link" type="button" data-action="plugins">Plugins</button>
+            <button class="utility-link" type="button" data-action="settings">Settings</button>
+          </nav>
+
+          <section id="home-search" class="home-section home-search" aria-labelledby="home-search-heading">
+            <div class="section-heading">
+              <h2 id="home-search-heading">Search documents</h2>
+              <span class="section-meta">Text and headings</span>
+            </div>
+            <label class="search-field">
+              <svg class="icon" aria-hidden="true"><use href="#i-search"></use></svg>
+              <input id="home-search-input" type="search" placeholder="Search inside every document…" autocomplete="off" aria-label="Search inside every document" />
+            </label>
+            <p id="home-search-summary" class="hint" role="status" aria-live="polite">Search text and headings in every saved document.</p>
+            <div id="home-search-results" class="find-results home-search-results"></div>
+          </section>
+
+          <section class="home-section" aria-labelledby="recent-heading">
+            <div class="section-heading">
+              <h2 id="recent-heading">Documents</h2>
+              <div class="section-tools">
+                <span id="recent-count" class="section-meta"></span>
+                <select id="recent-sort" class="sort-select" aria-label="Sort documents">
+                  <option value="recent">Newest first</option>
+                  <option value="name">A to Z</option>
+                </select>
+              </div>
+            </div>
+            <div id="recent-list" class="recent-list"></div>
+          </section>
+        </div>
+
+        <aside class="home-aside" aria-label="Tips and offline information">
+          <section class="info-card tip-card" aria-labelledby="tip-heading">
+            <span class="eyebrow">Tip</span>
+            <h2 id="tip-heading">Enter builds the next part of the card</h2>
+            <p>Press <kbd>Enter</kbd> in a Tag to start a Cite. Press it again for the evidence body. Every new block can be changed later with the F-keys.</p>
+            <button class="text-btn" type="button" id="next-tip">Another tip <span aria-hidden="true">→</span></button>
+          </section>
+
+          <section class="info-card offline-card" aria-labelledby="offline-heading">
+            <span class="eyebrow">Offline first</span>
+            <h2 id="offline-heading">Your files stay with you</h2>
+            <p>Documents are saved in this browser. After the first load, the editor works with no internet. Install it for its own app window.</p>
+            <ul class="check-list">
+              <li><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg>No account needed</li>
+              <li><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg>No uploads or tracking</li>
+              <li><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg>Reads and writes <code>.docx</code></li>
+            </ul>
+          </section>
+        </aside>
+      </div>
+
+      <section class="how-section" aria-labelledby="how-heading">
+        <div class="how-head">
+          <h2 id="how-heading">How it works</h2>
+          <p>Your first card takes about a minute.</p>
+        </div>
+        <ol class="how-steps">
+          <li><strong>Make a card.</strong> Type a Tag, press <kbd>Enter</kbd> for the Cite, then add evidence or an Analytic.</li>
+          <li><strong>Mark what you will read.</strong> Select words and press <kbd>F9</kbd> to underline them, or <kbd>F11</kbd> to highlight.</li>
+          <li><strong>Read at the podium.</strong> Press Read to show only Tags, Cites, Analytics, and highlights. Press <kbd>Esc</kbd> to go back.</li>
+        </ol>
+      </section>
+
+      <section class="install-guide" id="install-guide" aria-labelledby="install-guide-heading">
+        <div class="install-guide-head">
+          <span class="eyebrow">Install</span>
+          <h2 id="install-guide-heading">Put DebateDesk on your iPhone</h2>
+          <p>It opens in its own window, uses the new app icon, and keeps working with no internet.</p>
+        </div>
+        <ol class="install-steps">
+          <li><strong>Open this page in Safari.</strong><span>Use the Safari app on your iPhone.</span></li>
+          <li><strong>Tap the Share button.</strong><span>It is the square with an arrow that points up.</span></li>
+          <li><strong>Scroll the menu and tap Add to Home Screen.</strong></li>
+          <li><strong>Tap Add.</strong><span>DebateDesk appears on your Home Screen. Open it from there.</span></li>
+        </ol>
+        <p class="install-guide-note">On Android, open the browser menu and choose <strong>Install app</strong> or <strong>Add to Home screen</strong>. On a computer, use the install button in the address bar.</p>
+      </section>
+    </main>
+
+    <footer class="home-footer">
+      <span>Made for debaters. Free, private, and ready offline. DebateDesk is not affiliated with Verbatim or CardMirror.</span>
+      <details class="founder-note">
+        <summary>Built by Krishna Rathinavel Pandian, a Rosemount High School student.</summary>
+        <p>He competes in DECA, plays chess and loves writing. He made DebateDesk to make cutting evidence and outlining faster, and to keep working offline at a tournament.</p>
+      </details>
+    </footer>
+  </div>
+
+  <!-- ============ EDITOR VIEW ============ -->
+  <div id="editor-view" class="view" aria-label="Document editor">
+    <header class="appbar">
+      <div class="appbar-left">
+        <button class="icon-btn" type="button" id="go-home" title="Back to home" aria-label="Back to home">
+          <svg class="icon" aria-hidden="true"><use href="#i-home"></use></svg>
+        </button>
+        <span class="appbar-divider" aria-hidden="true"></span>
+        <input id="doc-title" class="title-input" type="text" aria-label="Document title" placeholder="Untitled document" maxlength="160" autocomplete="off" spellcheck="false" />
+        <button class="icon-btn focus-enter" type="button" id="focus-btn" title="Focus mode — hide the toolbar and outline" aria-label="Enter focus mode" aria-pressed="false">
+          <svg class="icon" aria-hidden="true"><use href="#i-focus"></use></svg>
+        </button>
+        <span id="save-status" class="save-status" role="status" aria-live="polite"><span class="status-dot" aria-hidden="true"></span><span id="save-status-text">Saved locally</span></span>
+      </div>
+      <div class="appbar-right">
+        <button class="icon-btn" type="button" id="undo-btn" title="Undo (Ctrl+Z)" aria-label="Undo" disabled>
+          <svg class="icon" aria-hidden="true"><use href="#i-undo"></use></svg>
+        </button>
+        <button class="icon-btn" type="button" id="redo-btn" title="Redo (Ctrl+Shift+Z)" aria-label="Redo" disabled>
+          <svg class="icon" aria-hidden="true"><use href="#i-redo"></use></svg>
+        </button>
+        <span class="appbar-divider" aria-hidden="true"></span>
+        <button class="btn btn-quiet appbar-btn" type="button" id="save-file-btn" title="Save a DebateDesk file (Ctrl+S)">
+          <svg class="icon" aria-hidden="true"><use href="#i-save"></use></svg><span class="btn-label">Save</span>
+        </button>
+        <button class="btn btn-dark appbar-btn" type="button" id="export-docx-btn" title="Export a Word document (Ctrl+Shift+E)">
+          <svg class="icon" aria-hidden="true"><use href="#i-download"></use></svg><span class="btn-label"><span class="lbl-wide">Export .docx</span><span class="lbl-narrow">Word</span></span>
+        </button>
+        <button class="btn btn-quiet appbar-btn" type="button" id="export-pdf-btn" title="Export a PDF (Ctrl+Shift+P)">
+          <svg class="icon" aria-hidden="true"><use href="#i-file"></use></svg><span class="btn-label"><span class="lbl-wide">Export PDF</span><span class="lbl-narrow">PDF</span></span>
+        </button>
+        <button class="btn btn-quiet appbar-btn" type="button" id="share-doc-btn" title="Share this document" aria-label="Share this document">
+          <svg class="icon" aria-hidden="true"><use href="#i-share"></use></svg><span class="btn-label">Share</span>
+        </button>
+        <button class="btn btn-quiet appbar-btn read-btn" type="button" data-action="read" title="Read mode">
+          <svg class="icon" aria-hidden="true"><use href="#i-eye"></use></svg><span class="btn-label">Read</span>
+        </button>
+      </div>
+    </header>
+
+    <div class="ribbon" role="toolbar" aria-label="Formatting toolbar">
+      <button class="rb rb-outline-mobile" type="button" id="outline-toggle-mobile" aria-controls="outline-panel" aria-expanded="false" title="Outline"><svg class="icon" aria-hidden="true"><use href="#i-panel"></use></svg><span>Outline</span></button>
+      <div class="ribbon-group">
+        <span class="ribbon-label">File</span>
+        <div class="ribbon-row">
+          <button class="rb" type="button" data-action="new-doc" title="New document (Ctrl+N)"><svg class="icon" aria-hidden="true"><use href="#i-plus"></use></svg><span>New</span></button>
+          <button class="rb" type="button" data-action="open-file" title="Open a .docx or .ddoc file (Ctrl+O)"><svg class="icon" aria-hidden="true"><use href="#i-folder"></use></svg><span>Open</span></button>
+          <button class="rb" type="button" data-action="paste-text" title="Paste plain text as new paragraphs"><svg class="icon" aria-hidden="true"><use href="#i-clipboard"></use></svg><span>Paste text</span></button>
+          <button class="rb" type="button" data-action="rename-current" title="Rename this document"><svg class="icon" aria-hidden="true"><use href="#i-edit"></use></svg><span>Rename</span></button>
+          <button class="rb" type="button" data-action="duplicate-current" title="Duplicate this document"><svg class="icon" aria-hidden="true"><use href="#i-copy"></use></svg><span>Duplicate</span></button>
+          <button class="rb rb-danger" type="button" data-action="delete-current" title="Delete this document"><svg class="icon" aria-hidden="true"><use href="#i-trash"></use></svg><span>Delete</span></button>
+        </div>
+      </div>
+
+      <div class="ribbon-group">
+        <span class="ribbon-label">Structure</span>
+        <div class="ribbon-row">
+          <button class="rb rb-type" type="button" data-action="type" data-type="pocket" title="Pocket (F4)"><span class="rb-badge">P</span><span class="rb-text">Pocket</span><kbd>F4</kbd></button>
+          <button class="rb rb-type" type="button" data-action="type" data-type="hat" title="Hat (F5)"><span class="rb-badge">H</span><span class="rb-text">Hat</span><kbd>F5</kbd></button>
+          <button class="rb rb-type" type="button" data-action="type" data-type="block" title="Block (F6)"><span class="rb-badge">B</span><span class="rb-text">Block</span><kbd>F6</kbd></button>
+          <button class="rb rb-type" type="button" data-action="type" data-type="tag" title="Tag (F7)"><span class="rb-badge">T</span><span class="rb-text">Tag</span><kbd>F7</kbd></button>
+          <button class="rb rb-type" type="button" data-action="mark" data-mark="cite" title="Cite mark (F8)"><span class="rb-badge">C</span><span class="rb-text">Cite</span><kbd>F8</kbd></button>
+          <button class="rb rb-type" type="button" data-action="type" data-type="analytic" title="Analytic (Ctrl/Cmd+F7)"><span class="rb-badge">A</span><span class="rb-text">Analytic</span><kbd>⌘F7</kbd></button>
+          <button class="rb rb-type" type="button" data-action="type" data-type="undertag" title="Undertag (Ctrl/Cmd+F8)"><span class="rb-badge">U</span><span class="rb-text">Undertag</span><kbd>⌘F8</kbd></button>
+          <button class="rb rb-type" type="button" data-action="type" data-type="plain" title="Plain text (F12)"><span class="rb-badge">¶</span><span class="rb-text">Plain</span><kbd>F12</kbd></button>
+        </div>
+      </div>
+
+      <div class="ribbon-group">
+        <span class="ribbon-label">Format</span>
+        <div class="ribbon-row">
+          <button class="rb rb-mark" type="button" data-action="mark" data-mark="u" title="Underline (F9)"><span class="rb-badge rb-u">U</span><span class="rb-text">Underline</span><kbd>F9</kbd></button>
+          <button class="rb rb-mark" type="button" data-action="mark" data-mark="em" title="Emphasis (F10)"><span class="rb-badge rb-i">I</span><span class="rb-text">Emphasis</span><kbd>F10</kbd></button>
+          <button class="rb rb-mark" type="button" data-action="mark" data-mark="mark" title="Highlight (F11)"><span class="rb-badge rb-hl">H</span><span class="rb-text">Highlight</span><kbd>F11</kbd></button>
+          <button class="rb rb-mark" type="button" data-action="condense" title="Shrink the un-underlined part of evidence (Ctrl/Cmd+8)"><span class="rb-badge rb-condense">↕</span><span class="rb-text">Condense</span><kbd>⌘8</kbd></button>
+          <button class="rb rb-mark" type="button" data-action="fix-authors" title="Fix author formatting in every Cite (F2)"><span class="rb-badge">Aa</span><span class="rb-text">Fix authors</span><kbd>F2</kbd></button>
+        </div>
+      </div>
+
+      <div class="ribbon-group">
+        <span class="ribbon-label">Tools</span>
+        <div class="ribbon-row">
+          <button class="rb" type="button" data-action="find" title="Find in document (Ctrl+F)"><svg class="icon" aria-hidden="true"><use href="#i-search"></use></svg><span>Find</span></button>
+          <button class="rb" type="button" data-action="quick-cards" title="Insert a reusable card"><svg class="icon" aria-hidden="true"><use href="#i-cards"></use></svg><span>Quick cards</span></button>
+          <button class="rb" type="button" data-action="card-library" title="Search, tag, and insert saved cards"><svg class="icon" aria-hidden="true"><use href="#i-library"></use></svg><span>Library</span></button>
+          <button class="rb" type="button" data-action="versions" title="History snapshots of this document"><svg class="icon" aria-hidden="true"><use href="#i-history"></use></svg><span>History</span></button>
+          <button class="rb" type="button" data-action="ai-review" title="Get an optional AI review of this case"><svg class="icon" aria-hidden="true"><use href="#i-sparkle"></use></svg><span>AI review</span></button>
+          <button class="rb" type="button" data-action="timer" title="Open speech practice timer"><svg class="icon" aria-hidden="true"><use href="#i-clock"></use></svg><span>Timer</span></button>
+          <button class="rb" type="button" data-action="focus" title="Focus mode — hide the toolbar and outline"><svg class="icon" aria-hidden="true"><use href="#i-focus"></use></svg><span>Focus</span></button>
+          <button class="rb" type="button" data-action="plugins" title="Manage plugins and hotkeys"><svg class="icon" aria-hidden="true"><use href="#i-plug"></use></svg><span>Plugins</span></button>
+          <button class="rb rb-outline-toggle" type="button" id="outline-toggle" aria-controls="outline-panel" aria-expanded="false"><svg class="icon" aria-hidden="true"><use href="#i-panel"></use></svg><span>Outline</span></button>
+        </div>
+      </div>
+    </div>
+
+    <div id="conflict-banner" class="conflict-banner" role="alert" hidden>
+      <div class="conflict-copy">
+        <strong id="conflict-title">This document changed in another tab.</strong>
+        <span id="conflict-text">Your edits here are not saved over the other tab. Reload the latest version, or keep your edits as a copy.</span>
+      </div>
+      <div class="conflict-actions">
+        <button class="btn btn-dark" type="button" id="conflict-reload-btn">Reload latest</button>
+        <button class="btn" type="button" id="conflict-copy-btn">Keep my edits as a copy</button>
+      </div>
+    </div>
+
+    <div class="workspace" id="workspace">
+      <aside class="outline" id="outline-panel" aria-label="Document outline">
+        <div class="outline-head">
+          <div class="outline-title-row">
+            <h2>Outline</h2>
+            <button class="icon-btn outline-close" type="button" id="outline-close" aria-label="Close outline">
+              <svg class="icon" aria-hidden="true"><use href="#i-close"></use></svg>
+            </button>
+          </div>
+          <div class="depth-row" role="group" aria-label="Outline depth">
+            <span>Show</span>
+            <div class="depth-buttons">
+              <button type="button" class="depth-btn" data-depth="1" title="Pockets only">1</button>
+              <button type="button" class="depth-btn" data-depth="2" title="Pockets and Hats">2</button>
+              <button type="button" class="depth-btn" data-depth="3" title="Pockets, Hats, and Blocks">3</button>
+              <button type="button" class="depth-btn" data-depth="4" title="All headings and Tags">4</button>
+            </div>
+          </div>
+          <div class="outline-edit" role="group" aria-label="Edit the current section">
+            <div class="outline-edit-row">
+              <button class="outline-act" type="button" id="outline-move-up" data-outline-action="up" title="Move the current section up">↑ Up</button>
+              <button class="outline-act" type="button" id="outline-move-down" data-outline-action="down" title="Move the current section down">↓ Down</button>
+            </div>
+            <div class="outline-edit-row">
+              <button class="outline-act" type="button" id="outline-mark-voter" data-outline-action="voter" aria-pressed="false" title="Mark the current section as a voter">Voter</button>
+              <button class="outline-act" type="button" id="outline-mark-underview" data-outline-action="underview" aria-pressed="false" title="Mark the current section as an underview">Underview</button>
+            </div>
+            <label class="outline-budget" for="doc-budget-input">
+              <span>Section budget</span>
+              <span class="outline-budget-field"><input id="doc-budget-input" type="number" min="0" max="5000" step="10" inputmode="numeric" value="0" aria-label="Word budget for each section in this document" /><span>words</span></span>
+            </label>
+          </div>
+        </div>
+        <div id="outline-list" class="outline-list"></div>
+      </aside>
+
+      <main class="editor-scroll" id="editor-scroll" tabindex="-1">
+        <div id="editor-hint" class="editor-hint" hidden>
+          <span class="editor-hint-icon" aria-hidden="true"><svg class="icon"><use href="#i-sparkle"></use></svg></span>
+          <p><strong>Let's cut your first card.</strong> Type a Tag, then press <kbd>Enter</kbd> to add the cite and evidence. Use <kbd>F4</kbd>–<kbd>F7</kbd> to change any block.</p>
+          <button class="icon-btn" type="button" id="editor-hint-close" aria-label="Hide hint">
+            <svg class="icon" aria-hidden="true"><use href="#i-close"></use></svg>
+          </button>
+        </div>
+        <button class="read-exit" type="button" id="read-exit" hidden>
+          <svg class="icon" aria-hidden="true"><use href="#i-close"></use></svg><span>Exit read mode</span><kbd>Esc</kbd>
+        </button>
+        <article class="doc-page" id="doc-page" aria-label="Document">
+          <div id="editor" contenteditable="true" spellcheck="true" autocapitalize="sentences" aria-label="Document content"></div>
+        </article>
+      </main>
+    </div>
+
+    <footer class="statusbar" aria-label="Document status">
+      <div class="status-left">
+        <span id="status-type" class="status-pill">Plain text</span>
+        <span id="status-words" title="Word count for the whole document">0 words</span>
+        <span id="status-chars" title="Character count for the whole document">0 chars</span>
+        <span id="status-section" class="status-section" title="Word and character count for the section that has focus">Section: —</span>
+        <span id="status-read" title="Estimated reading time at 150 words per minute">Read 0:00</span>
+      </div>
+      <div class="status-right">
+        <span class="status-shortcut"><kbd>F4</kbd> Pocket <kbd>F5</kbd> Hat <kbd>F6</kbd> Block <kbd>F7</kbd> Tag</span>
+        <span class="status-offline"><span class="status-dot" aria-hidden="true"></span>Works offline</span>
+      </div>
+    </footer>
+
+    <div id="focus-bar" class="focus-bar" hidden>
+      <span id="focus-words" class="focus-words" aria-live="polite">0 words</span>
+      <button class="focus-exit-btn" type="button" id="focus-exit" title="Exit focus mode">
+        <svg class="icon" aria-hidden="true"><use href="#i-close"></use></svg><span>Exit focus</span><kbd>Esc</kbd>
+      </button>
+    </div>
+  </div>
+
+  <div id="read-focus-line" class="read-focus-line" aria-hidden="true" hidden></div>
+  <div id="read-tools" class="read-tools" role="toolbar" aria-label="Read mode options" hidden>
+    <button class="read-tool" type="button" id="read-tool-smaller" aria-label="Smaller text" title="Smaller text">A−</button>
+    <span id="read-size-label" class="read-size-label" aria-live="polite">100%</span>
+    <button class="read-tool" type="button" id="read-tool-bigger" aria-label="Bigger text" title="Bigger text">A+</button>
+    <span class="read-tools-divider" aria-hidden="true"></span>
+    <button class="read-tool" type="button" id="read-tool-focus" aria-pressed="true" title="Highlight the line you are reading"><span>Focus line</span></button>
+    <button class="read-tool" type="button" id="read-tool-marks" aria-pressed="false" title="Hide or show marks"><span id="read-marks-label">Hide marks</span></button>
+  </div>
+
+  <aside id="speech-timer" class="speech-timer" role="group" aria-label="Speech practice timer" hidden>
+    <div class="timer-head">
+      <strong>Speech practice</strong>
+      <button class="icon-btn timer-close" type="button" id="timer-close" aria-label="Hide speech timer" title="Hide timer">
+        <svg class="icon" aria-hidden="true"><use href="#i-close"></use></svg>
+      </button>
+    </div>
+    <div class="timer-phase-row">
+      <span id="timer-phase" class="timer-phase" data-phase="idle">Prep</span>
+      <span id="timer-next" class="timer-next">Then speak · 1:00</span>
+    </div>
+    <div id="timer-display" class="timer-display" role="timer" aria-live="off">1:00</div>
+    <div class="timer-progress" aria-hidden="true"><span id="timer-progress-bar"></span></div>
+    <section id="round-flow" class="round-flow" aria-label="Run a debate round">
+      <div class="round-flow-head">
+        <strong>Run a round</strong>
+        <span id="round-flow-progress"></span>
+      </div>
+      <div id="round-flow-setup" class="round-flow-setup">
+        <label for="round-flow-side">Your side</label>
+        <select id="round-flow-side"><option value="aff">Affirmative</option><option value="neg">Negative</option></select>
+        <div class="round-targets"><strong>Speech targets</strong><div id="round-target-list"></div></div>
+        <button class="btn btn-dark" type="button" id="round-flow-start">Start round</button>
+      </div>
+      <div id="round-flow-current" class="round-flow-current" hidden>
+        <strong id="round-flow-step"></strong>
+        <span id="round-flow-role"></span>
+        <strong id="round-flow-target" class="round-flow-target" role="status" aria-live="polite"></strong>
+        <label for="round-flow-note">Note for this speech</label>
+        <textarea id="round-flow-note" rows="2" maxlength="2000" placeholder="Type a quick note…"></textarea>
+        <div class="round-flow-actions">
+          <button class="btn" type="button" id="round-flow-pause">Pause</button>
+          <button class="btn" type="button" id="round-flow-skip">Skip speech</button>
+        </div>
+      </div>
+      <div id="round-flow-complete" class="round-flow-complete" hidden>
+        <strong>Speech target summary</strong>
+        <div id="round-flow-summary" class="round-flow-summary"></div>
+        <strong>Round notes</strong>
+        <textarea id="round-flow-notes-output" rows="5" readonly aria-label="All notes from this round"></textarea>
+        <button class="btn" type="button" id="round-flow-copy">Copy all notes</button>
+      </div>
+    </section>
+    <div class="timer-preset-row">
+      <label for="timer-preset-select">Speech type</label>
+      <select id="timer-preset-select" aria-label="Speech timer preset"></select>
+    </div>
+    <div class="timer-preset-save">
+      <input id="timer-preset-name" type="text" maxlength="32" placeholder="Name this preset" aria-label="New timer preset name" />
+      <label>Warn <input id="timer-preset-warning" type="number" min="5" max="300" step="5" value="30" aria-label="Warning seconds before the end" /> sec before end</label>
+      <button class="btn" type="button" id="timer-preset-save">Save preset</button>
+    </div>
+    <label class="timer-countup">
+      <input id="timer-countup" type="checkbox" />
+      <span class="timer-countup-copy"><strong>Count up</strong><small>Show time used during the speech</small></span>
+    </label>
+    <label class="timer-countup timer-record-toggle">
+      <input id="timer-record" type="checkbox" />
+      <span class="timer-countup-copy"><strong>Record speech</strong><small>Save audio on this device. Last 5 kept.</small></span>
+    </label>
+    <p id="timer-rec-note" class="timer-rec-note" role="status" aria-live="polite">Audio stays on this device. Nothing is uploaded.</p>
+    <div class="timer-section">
+      <span class="timer-label">Speak</span>
+      <div class="timer-chips" role="group" aria-label="Speaking time">
+        <button class="timer-chip" type="button" data-timer-speak="60">1 min</button>
+        <button class="timer-chip" type="button" data-timer-speak="120">2 min</button>
+        <button class="timer-chip" type="button" data-timer-speak="180">3 min</button>
+        <button class="timer-chip" type="button" data-timer-speak="240">4 min</button>
+        <button class="timer-chip" type="button" data-timer-speak="custom">Custom</button>
+      </div>
+      <div id="timer-custom-row" class="timer-custom-row" hidden>
+        <label for="timer-custom-min">Minutes</label>
+        <input id="timer-custom-min" type="number" min="0.5" max="30" step="0.5" inputmode="decimal" value="5" />
+        <button class="btn" type="button" id="timer-custom-apply">Set</button>
+      </div>
+    </div>
+    <div class="timer-section">
+      <span class="timer-label">Prep</span>
+      <div class="timer-chips" role="group" aria-label="Prep time">
+        <button class="timer-chip" type="button" data-timer-prep="0">Off</button>
+        <button class="timer-chip" type="button" data-timer-prep="30">0:30</button>
+        <button class="timer-chip" type="button" data-timer-prep="60">1:00</button>
+        <button class="timer-chip" type="button" data-timer-prep="120">2:00</button>
+        <button class="timer-chip" type="button" data-timer-prep="180">3:00</button>
+      </div>
+    </div>
+    <div class="timer-controls">
+      <button class="btn btn-dark" type="button" id="timer-start-btn">Start</button>
+      <button class="btn" type="button" id="timer-reset-btn">Reset</button>
+    </div>
+    <section id="timer-report" class="timer-report" aria-live="polite" hidden>
+      <div class="timer-report-head">
+        <strong>Run report</strong>
+        <span id="timer-report-pace" class="timer-pace" data-pace="good">Good pace</span>
+      </div>
+      <div class="timer-report-grid">
+        <div><span>Time used</span><strong id="timer-report-time">0:00</strong></div>
+        <div><span>Words</span><strong id="timer-report-words">0</strong></div>
+        <div><span>Speed</span><strong id="timer-report-wpm">0 wpm</strong></div>
+      </div>
+      <p id="timer-report-verdict" class="timer-report-line"></p>
+    </section>
+    <section class="timer-history" aria-label="Recent speech runs">
+      <div class="timer-history-head">
+        <strong>Last 10 speeches</strong>
+        <span id="timer-history-count"></span>
+      </div>
+      <div id="timer-history-list" class="timer-history-list"></div>
+    </section>
+  </aside>
+
+  <!-- ============ DIALOGS ============ -->
+  <dialog id="find-dialog" class="modal" aria-labelledby="find-title">
+    <div class="modal-head">
+      <div>
+        <h2 id="find-title">Find in document</h2>
+        <p class="modal-subtitle">Search every heading, card, and note.</p>
+      </div>
+      <button class="icon-btn" type="button" data-close-dialog aria-label="Close find">
+        <svg class="icon" aria-hidden="true"><use href="#i-close"></use></svg>
+      </button>
+    </div>
+    <div class="modal-body">
+      <label class="search-field">
+        <svg class="icon" aria-hidden="true"><use href="#i-search"></use></svg>
+        <input id="find-input" type="search" placeholder="Type a word or phrase…" autocomplete="off" aria-label="Find text" />
+      </label>
+      <p id="find-summary" class="hint" role="status" aria-live="polite">Type to search this document.</p>
+      <div id="find-results" class="find-results"></div>
+    </div>
+  </dialog>
+
+  <dialog id="allsearch-dialog" class="modal modal-wide" aria-labelledby="allsearch-title">
+    <div class="modal-head">
+      <div>
+        <h2 id="allsearch-title">Search documents</h2>
+        <p class="modal-subtitle">Find text in every saved document. Pick a match to open that document there.</p>
+      </div>
+      <button class="icon-btn" type="button" data-close-dialog aria-label="Close search">
+        <svg class="icon" aria-hidden="true"><use href="#i-close"></use></svg>
+      </button>
+    </div>
+    <div class="modal-body">
+      <label class="search-field">
+        <svg class="icon" aria-hidden="true"><use href="#i-search"></use></svg>
+        <input id="allsearch-input" type="search" placeholder="Search all saved documents…" autocomplete="off" aria-label="Search all documents" />
+      </label>
+      <p id="allsearch-summary" class="hint" role="status" aria-live="polite">Type to search every saved document.</p>
+      <div id="allsearch-results" class="find-results"></div>
+    </div>
+  </dialog>
+
+  <dialog id="rename-dialog" class="modal modal-small" aria-labelledby="rename-title">
+    <form id="rename-form" class="modal-body">
+      <h2 id="rename-title">Rename document</h2>
+      <label class="field">
+        <span>Document title</span>
+        <input id="rename-input" type="text" maxlength="160" placeholder="Untitled document" autocomplete="off" />
+      </label>
+      <div class="modal-actions">
+        <button class="btn" type="button" data-close-dialog>Cancel</button>
+        <button class="btn btn-dark" type="submit">Save name</button>
+      </div>
+    </form>
+  </dialog>
+
+  <dialog id="template-dialog" class="modal" aria-labelledby="template-title">
+    <div class="modal-head">
+      <div>
+        <h2 id="template-title">New document</h2>
+        <p class="modal-subtitle">Pick a starting outline, or start blank. You can change or delete anything later.</p>
+      </div>
+      <button class="icon-btn" type="button" data-close-dialog aria-label="Close new document picker">
+        <svg class="icon" aria-hidden="true"><use href="#i-close"></use></svg>
+      </button>
+    </div>
+    <div class="modal-body template-body">
+      <div class="template-list" id="template-list">
+        <button class="template-option" type="button" data-template="blank">
+          <strong>Blank document</strong>
+          <span>An empty page, the same as before.</span>
+        </button>
+        <button class="template-option" type="button" data-template="1ac1nc">
+          <strong>1AC / 1NC</strong>
+          <span>Affirmative case with contentions, underview, and voters, plus a negative section.</span>
+        </button>
+        <button class="template-option" type="button" data-template="rebuttal">
+          <strong>Rebuttal</strong>
+          <span>Flow, line by line, weighing, and voters.</span>
+        </button>
+        <button class="template-option" type="button" data-template="blockfile">
+          <strong>Block file</strong>
+          <span>Answers grouped under short block headings.</span>
+        </button>
+        <button class="template-option" type="button" data-template="case">
+          <strong>Case outline</strong>
+          <span>Plan a case with contentions, an underview, and voters.</span>
+        </button>
+        <button class="template-option" type="button" data-template="outline">
+          <strong>Blank outline</strong>
+          <span>An empty Pocket, Hat, and Block skeleton.</span>
+        </button>
+      </div>
+      <p class="hint">Hint lines are plain text. Select a hint and delete it when you start writing.</p>
+    </div>
+  </dialog>
+
+  <dialog id="quiz-dialog" class="modal modal-wide" aria-labelledby="quiz-title">
+    <div class="modal-head">
+      <div>
+        <h2 id="quiz-title">Practice quiz</h2>
+        <p class="modal-subtitle">Quiz yourself on your saved cards. Score history stays on this device. Each round has up to 10 cards.</p>
+      </div>
+      <button class="icon-btn" type="button" data-close-dialog aria-label="Close practice quiz">
+        <svg class="icon" aria-hidden="true"><use href="#i-close"></use></svg>
+      </button>
+    </div>
+    <div class="modal-body quiz-body">
+      <div class="quiz-top">
+        <label class="quiz-control">Deck <select id="quiz-deck" aria-label="Choose a deck"></select></label>
+        <label class="quiz-control">Mode
+          <select id="quiz-mode" aria-label="Quiz mode">
+            <option value="mixed">Mixed</option>
+            <option value="cite">Tag → Cite/warrant</option>
+            <option value="tag">Cite → Recall tag</option>
+          </select>
+        </label>
+        <button class="btn" type="button" id="quiz-new-btn">New round</button>
+      </div>
+      <div id="quiz-area"></div>
+      <section class="quiz-history" aria-labelledby="quiz-history-title">
+        <h3 id="quiz-history-title">Score history</h3>
+        <div id="quiz-history"></div>
+      </section>
+    </div>
+  </dialog>
+
+  <dialog id="paste-dialog" class="modal" aria-labelledby="paste-title">
+    <div class="modal-head">
+      <div>
+        <h2 id="paste-title">Paste text</h2>
+        <p class="modal-subtitle">Pasted text loses outside styling and arrives as clean paragraphs.</p>
+      </div>
+      <button class="icon-btn" type="button" data-close-dialog aria-label="Close paste">
+        <svg class="icon" aria-hidden="true"><use href="#i-close"></use></svg>
+      </button>
+    </div>
+    <form id="paste-form" class="modal-body">
+      <label class="field">
+        <span>Text to insert</span>
+        <textarea id="paste-textarea" rows="10" placeholder="Paste an article excerpt or several lines of notes here…" spellcheck="false"></textarea>
+      </label>
+      <div class="modal-actions">
+        <button class="btn" type="button" data-close-dialog>Cancel</button>
+        <button class="btn btn-dark" type="submit">Insert at cursor</button>
+      </div>
+    </form>
+  </dialog>
+
+  <dialog id="quick-dialog" class="modal modal-wide" aria-labelledby="quick-title">
+    <div class="modal-head">
+      <div>
+        <h2 id="quick-title">Quick cards</h2>
+        <p class="modal-subtitle">Reusable cards for blocks, weighing, and answers you use often.</p>
+      </div>
+      <button class="icon-btn" type="button" data-close-dialog aria-label="Close quick cards">
+        <svg class="icon" aria-hidden="true"><use href="#i-close"></use></svg>
+      </button>
+    </div>
+    <div class="modal-body quick-layout">
+      <section class="quick-list-pane" aria-label="Saved quick cards">
+        <div id="quick-list" class="quick-list"></div>
+      </section>
+      <form id="quick-form" class="quick-form">
+        <h3 id="quick-form-title">Add a quick card</h3>
+        <label class="field">
+          <span>Name <small>shown in this list</small></span>
+          <input id="quick-name" type="text" maxlength="80" placeholder="e.g. Weighing — magnitude" autocomplete="off" />
+        </label>
+        <label class="field">
+          <span>Tag</span>
+          <textarea id="quick-tag" rows="2" placeholder="The claim you read before the evidence."></textarea>
+        </label>
+        <label class="field">
+          <span>Cite <small>optional</small></span>
+          <input id="quick-cite" type="text" placeholder="Author, Year, Source, Title, URL" autocomplete="off" />
+        </label>
+        <label class="field">
+          <span>Evidence</span>
+          <textarea id="quick-body" rows="6" placeholder="The evidence or answer you want to insert."></textarea>
+        </label>
+        <div class="quick-form-actions">
+          <button class="btn btn-dark" type="submit" id="quick-save-btn">Save card</button>
+          <button class="btn" type="button" id="quick-clear-btn">Clear</button>
+        </div>
+      </form>
+    </div>
+  </dialog>
+
+  <dialog id="library-dialog" class="modal modal-wide" aria-labelledby="library-title">
+    <div class="modal-head">
+      <div>
+        <h2 id="library-title">Card library</h2>
+        <p class="modal-subtitle">Saved cards from all your documents. Search, tag, and insert them anywhere.</p>
+      </div>
+      <button class="icon-btn" type="button" data-close-dialog aria-label="Close card library">
+        <svg class="icon" aria-hidden="true"><use href="#i-close"></use></svg>
+      </button>
+    </div>
+    <div class="modal-body library-body">
+      <div class="library-toolbar">
+        <label class="search-field library-search">
+          <svg class="icon" aria-hidden="true"><use href="#i-search"></use></svg>
+          <input id="library-search" type="search" placeholder="Search cards, tags, cites, or text…" autocomplete="off" aria-label="Search saved cards" />
+        </label>
+        <div class="library-toolbar-actions">
+          <button class="btn btn-dark" type="button" id="library-add-btn">Add card</button>
+          <button class="btn" type="button" id="library-save-btn">Save current card</button>
+          <button class="btn" type="button" id="library-scan-btn">Add cards from documents</button>
+          <button class="btn" type="button" id="library-import-btn">Import cards</button>
+          <button class="btn" type="button" id="library-export-csv">Export CSV</button>
+          <button class="btn" type="button" id="library-export-ddoc">Export for teammate</button>
+          <button class="btn" type="button" id="library-ocl-btn">Import OpenCaseList</button>
+        </div>
+      </div>
+      <div class="library-toolbar library-toolbar-secondary">
+        <div id="library-tag-filter" class="library-tag-filter" aria-label="Filter by card tag"></div>
+        <label class="library-sort">Sort
+          <select id="library-sort" aria-label="Sort library cards">
+            <option value="recent">Newest first</option>
+            <option value="name">A to Z</option>
+            <option value="words">Word count</option>
+            <option value="starred">Starred first</option>
+          </select>
+        </label>
+      </div>
+
+      <div id="library-edit-panel" class="library-panel" hidden>
+        <div class="library-panel-head">
+          <strong id="library-edit-title">Add a card</strong>
+          <button class="icon-btn" type="button" id="library-edit-close" aria-label="Close card editor" title="Close card editor">
+            <svg class="icon" aria-hidden="true"><use href="#i-close"></use></svg>
+          </button>
+        </div>
+        <form id="library-card-form" class="library-card-form" autocomplete="off">
+          <label>Tag <input type="text" id="lib-tag" maxlength="400" placeholder="Short claim the card proves…" /></label>
+          <label>Cite <input type="text" id="lib-cite" maxlength="600" placeholder="Author, Year, Source, Title…" /></label>
+          <label>Body <textarea id="lib-body" rows="3" maxlength="6000" placeholder="Evidence text…"></textarea></label>
+          <label>Note <small>optional</small> <textarea id="lib-note" rows="2" maxlength="1000" placeholder="Why it matters, or where you use it…"></textarea></label>
+          <label>Tags <small>optional, comma separated</small> <input type="text" id="lib-tags" maxlength="200" placeholder="economy, round 1, author" /></label>
+          <p class="library-form-error" id="lib-form-error" hidden></p>
+          <div class="library-edit-form-actions">
+            <button class="btn btn-dark" type="submit">Save card</button>
+            <button class="btn" type="button" id="lib-cancel-btn">Cancel</button>
+          </div>
+        </form>
+      </div>
+
+      <div id="libimport-panel" class="library-panel" hidden>
+        <div class="library-panel-head">
+          <strong>Import cards</strong>
+          <button class="icon-btn" type="button" id="libimport-close" aria-label="Close import panel" title="Close import panel">
+            <svg class="icon" aria-hidden="true"><use href="#i-close"></use></svg>
+          </button>
+        </div>
+        <p class="hint">Use a CSV file with a header row (<code>tag,cite,body,note,tags</code>), plain text lines like <code>Tag | Cite | Body</code>, or a library file exported from DebateDesk. One card per row.</p>
+        <div class="ocl-actions">
+          <label class="btn ocl-file-btn">Choose CSV, text, or library file<input id="libimport-file" type="file" accept=".csv,.txt,.tsv,.ddoc,.json,text/csv,text/plain,application/json" hidden /></label>
+        </div>
+        <textarea id="libimport-text" rows="5" aria-label="Cards to import" placeholder="Tag | Cite | Body&#10;Another tag | Another cite | More evidence"></textarea>
+        <div id="libimport-preview" class="libimport-preview" role="status" aria-live="polite"></div>
+        <div class="library-edit-form-actions">
+          <button class="btn btn-dark" type="button" id="libimport-apply" disabled>Add cards</button>
+          <button class="btn" type="button" id="libimport-clear">Clear</button>
+        </div>
+      </div>
+      <div id="ocl-panel" class="ocl-panel" hidden>
+        <div class="ocl-panel-head">
+          <div>
+            <strong>Import from OpenCaseList</strong>
+            <p>Download a case file from OpenCaseList, then drop it here or choose it. You can also select cards on an OpenCaseList page and use the bookmarklet.</p>
+          </div>
+        </div>
+        <div class="ocl-actions">
+          <a class="btn" href="https://opencaselist.com/" target="_blank" rel="noopener">Open OpenCaseList</a>
+          <label class="btn ocl-file-btn">Choose .docx files<input id="ocl-file-input" type="file" accept=".docx,application/vnd.openxmlformats-officedocument.wordprocessingml.document" multiple hidden /></label>
+          <a class="btn" id="ocl-bookmarklet" href="#" title="Drag this link to your bookmarks bar">Send from OpenCaseList</a>
+        </div>
+        <div id="ocl-drop" class="ocl-drop">Drop OpenCaseList .docx files here</div>
+        <p class="ocl-hint">To use the bookmarklet, drag “Send from OpenCaseList” to your bookmarks bar. On an OpenCaseList page, select cards and click the bookmark. Imported cards get the tag “OpenCaseList”.</p>
+        <div class="ocl-paste-row">
+          <textarea id="ocl-paste-text" rows="3" placeholder="Or paste OpenCaseList card text here. Put Tag, Cite, and Evidence together for each card, with a blank line between cards."></textarea>
+          <button class="btn btn-dark" type="button" id="ocl-paste-btn">Add pasted cards</button>
+        </div>
+      </div>
+      <div id="library-status" class="library-status" role="status"></div>
+      <div id="library-list" class="library-list"></div>
+    </div>
+  </dialog>
+
+  <dialog id="versions-dialog" class="modal modal-wide" aria-labelledby="versions-title">
+    <div class="modal-head">
+      <div>
+        <h2 id="versions-title">History</h2>
+        <p class="modal-subtitle">DebateDesk saves snapshots automatically while you edit, before a restore, and before a section move. Restore an old snapshot if a change goes wrong.</p>
+      </div>
+      <button class="icon-btn" type="button" data-close-dialog aria-label="Close history">
+        <svg class="icon" aria-hidden="true"><use href="#i-close"></use></svg>
+      </button>
+    </div>
+    <div class="modal-body versions-body">
+      <div class="versions-head">
+        <div>
+          <strong id="versions-doc-title">Untitled document</strong>
+          <p id="versions-note">History stays in this browser and is included in backups. Each document keeps up to 20 snapshots.</p>
+        </div>
+        <button class="btn btn-dark" type="button" id="versions-save-btn">Save snapshot now</button>
+      </div>
+      <div id="versions-status" class="library-status" role="status"></div>
+      <div id="versions-list" class="versions-list"></div>
+    </div>
+  </dialog>
+
+  <dialog id="ai-dialog" class="modal" aria-labelledby="ai-title">
+    <div class="modal-head">
+      <div>
+        <h2 id="ai-title">AI Case Coach</h2>
+        <p class="modal-subtitle">Optional review of the open document. It says what is strong and what needs work.</p>
+      </div>
+      <button class="icon-btn" type="button" data-close-dialog aria-label="Close AI Case Coach">
+        <svg class="icon" aria-hidden="true"><use href="#i-close"></use></svg>
+      </button>
+    </div>
+    <div class="modal-body ai-body">
+      <div class="ai-persona">
+        <span class="ai-avatar" aria-hidden="true">C</span>
+        <div>
+          <strong>Coach</strong>
+          <span id="ai-persona-desc">A direct Policy debate coach. Checks structure, tags, cites, evidence, links, and weighing.</span>
+        </div>
+      </div>
+      <label class="field compact">
+        <span>Persona</span>
+        <select id="ai-persona">
+          <option value="coach">Coach — overall case review</option>
+          <option value="judge">Judge — how a judge sees the case</option>
+          <option value="critic">Critic — find weak links and holes</option>
+        </select>
+      </label>
+      <label class="field compact">
+        <span>AI connection</span>
+        <select id="ai-connection">
+          <option value="api">OpenAI-compatible API (your key or local server)</option>
+          <option value="copy">Copy prompt for any AI chat</option>
+        </select>
+      </label>
+      <div id="ai-api-fields" class="ai-api-fields">
+        <label class="field compact">
+          <span>API base URL</span>
+          <input id="ai-endpoint" type="url" placeholder="https://api.openai.com/v1" autocomplete="off" spellcheck="false" />
+        </label>
+        <label class="field compact">
+          <span>Model</span>
+          <input id="ai-model" type="text" placeholder="gpt-4o-mini" autocomplete="off" spellcheck="false" />
+        </label>
+        <label class="field compact">
+          <span>API key <small>optional for a local server</small></span>
+          <input id="ai-key" type="password" placeholder="Paste your API key" autocomplete="off" spellcheck="false" />
+        </label>
+        <label class="check-row ai-save-row">
+          <input id="ai-save-key" type="checkbox" />
+          <span><strong>Remember key on this device</strong><small>Stored in this browser only. Leave off to forget it when you close the tab.</small></span>
+        </label>
+      </div>
+      <p id="ai-connection-note" class="ai-note"></p>
+      <p id="ai-scope" class="ai-note"></p>
+      <div class="ai-actions">
+        <button class="btn btn-dark" type="button" id="ai-run-btn">Review case</button>
+        <button class="btn" type="button" id="ai-copy-btn">Copy prompt</button>
+      </div>
+      <div id="ai-output" class="ai-output" hidden></div>
+    </div>
+  </dialog>
+
+  <dialog id="settings-dialog" class="modal" aria-labelledby="settings-title">
+    <div class="modal-head">
+      <div>
+        <h2 id="settings-title">Settings</h2>
+        <p class="modal-subtitle">Small changes that make the editor feel like yours.</p>
+      </div>
+      <button class="icon-btn" type="button" data-close-dialog aria-label="Close settings">
+        <svg class="icon" aria-hidden="true"><use href="#i-close"></use></svg>
+      </button>
+    </div>
+    <div class="modal-body settings-body">
+      <section class="settings-section">
+        <h3>Appearance</h3>
+        <fieldset class="theme-fieldset">
+          <legend>Theme</legend>
+          <div class="segmented">
+            <label><input type="radio" name="theme" value="system" /><span>System</span></label>
+            <label><input type="radio" name="theme" value="light" /><span>Light</span></label>
+            <label><input type="radio" name="theme" value="dark" /><span>Dark</span></label>
+          </div>
+        </fieldset>
+
+        <div class="custom-theme-block">
+          <label class="field compact">
+            <span>Custom theme</span>
+            <select id="custom-theme-select">
+              <option value="">None — use System, Light, or Dark</option>
+            </select>
+          </label>
+          <div class="theme-editor" id="theme-editor">
+            <div class="theme-editor-head">
+              <strong id="theme-editor-title">New custom theme</strong>
+              <span class="section-meta" id="theme-draft-note"></span>
+            </div>
+            <label class="field compact">
+              <span>Name</span>
+              <input id="theme-name" type="text" maxlength="40" placeholder="e.g. My paper theme" autocomplete="off" />
+            </label>
+            <div class="color-grid">
+              <label class="color-field"><span>Background</span><input type="color" id="theme-bg" value="#f5f4f0" /></label>
+              <label class="color-field"><span>Surface</span><input type="color" id="theme-surface" value="#ffffff" /></label>
+              <label class="color-field"><span>Text</span><input type="color" id="theme-ink" value="#1c1e21" /></label>
+              <label class="color-field"><span>Accent</span><input type="color" id="theme-accent" value="#315fe8" /></label>
+              <label class="color-field"><span>Highlight</span><input type="color" id="theme-highlight" value="#00e5ff" /></label>
+            </div>
+            <div class="swatch-row">
+              <span class="swatch-row-label">Quick highlight colors</span>
+              <div class="swatch-list" id="theme-highlight-swatches">
+                <button type="button" class="swatch" data-highlight-swatch="#00e5ff" style="--sw: #00e5ff" title="Use neon blue highlight"><span class="swatch-dot"></span>Neon blue</button>
+                <button type="button" class="swatch" data-highlight-swatch="#8be9ff" style="--sw: #8be9ff" title="Use ice blue highlight"><span class="swatch-dot"></span>Ice blue</button>
+                <button type="button" class="swatch" data-highlight-swatch="#5effc8" style="--sw: #5effc8" title="Use neon mint highlight"><span class="swatch-dot"></span>Neon mint</button>
+                <button type="button" class="swatch" data-highlight-swatch="#c6ff5c" style="--sw: #c6ff5c" title="Use lime highlight"><span class="swatch-dot"></span>Lime</button>
+                <button type="button" class="swatch" data-highlight-swatch="#ff6ad5" style="--sw: #ff6ad5" title="Use neon pink highlight"><span class="swatch-dot"></span>Neon pink</button>
+                <button type="button" class="swatch" data-highlight-swatch="#b79cff" style="--sw: #b79cff" title="Use violet highlight"><span class="swatch-dot"></span>Violet</button>
+                <button type="button" class="swatch" data-highlight-swatch="#ffab5e" style="--sw: #ffab5e" title="Use orange highlight"><span class="swatch-dot"></span>Orange</button>
+                <button type="button" class="swatch" data-highlight-swatch="#ff7a90" style="--sw: #ff7a90" title="Use rose highlight"><span class="swatch-dot"></span>Rose</button>
+              </div>
+            </div>
+            <div class="theme-actions">
+              <button class="btn btn-dark" type="button" id="theme-save-btn">Save theme</button>
+              <button class="btn" type="button" id="theme-new-btn">New theme</button>
+              <button class="btn" type="button" id="theme-delete-btn">Delete</button>
+              <button class="btn" type="button" id="theme-import-btn">Import JSON</button>
+              <button class="btn" type="button" id="theme-export-btn">Export JSON</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="settings-section">
+        <h3>Editor look</h3>
+        <p class="settings-copy">Change how the writing page looks. These choices stay on this device.</p>
+        <div class="look-grid">
+          <label class="field compact">
+            <span>Text size <output id="setting-doc-scale-value" class="setting-value">100%</output></span>
+            <input id="setting-doc-scale" type="range" min="80" max="150" step="5" value="100" />
+          </label>
+          <label class="field compact">
+            <span>Page width</span>
+            <select id="setting-page-width">
+              <option value="narrow">Narrow</option>
+              <option value="standard" selected>Standard</option>
+              <option value="wide">Wide</option>
+              <option value="full">Full width</option>
+            </select>
+          </label>
+          <label class="field compact">
+            <span>Page density</span>
+            <select id="setting-density">
+              <option value="comfortable">Comfortable</option>
+              <option value="compact">Compact</option>
+            </select>
+          </label>
+          <label class="field compact">
+            <span>Corner roundness <output id="setting-page-radius-value" class="setting-value">8px</output></span>
+            <input id="setting-page-radius" type="range" min="0" max="20" step="1" value="8" />
+          </label>
+          <label class="field compact">
+            <span>Editor font</span>
+            <select id="setting-doc-font">
+              <option value="default">Calibri / system sans</option>
+              <option value="serif">Georgia serif</option>
+              <option value="sans">Arial / Helvetica</option>
+              <option value="mono">Monospace</option>
+            </select>
+          </label>
+        </div>
+      </section>
+
+      <section class="settings-section">
+        <h3>Reading</h3>
+        <label class="check-row">
+          <input id="setting-condense" type="checkbox" />
+          <span>
+            <strong>Condense un-underlined evidence</strong>
+            <small>Shrinks body text so underlined parts stand out. You can also toggle this with Ctrl/Cmd+8.</small>
+          </span>
+        </label>
+      </section>
+
+      <section class="settings-section">
+        <h3>Word budget</h3>
+        <label class="field compact" for="setting-section-budget">
+          <span>Default section word budget for new documents <small>optional; set 0 to turn it off</small></span>
+          <input id="setting-section-budget" type="number" min="0" max="5000" step="10" inputmode="numeric" value="0" />
+        </label>
+        <p class="settings-copy hint-inline">Each document saves its own budget. Change it in the Outline panel of the open document. This value starts each new document. The status bar warns you when the section that has focus passes the budget.</p>
+      </section>
+
+      <section class="settings-section">
+        <h3>Formatting</h3>
+        <label class="field compact">
+          <span>Author style in cites <small>used by Fix authors (F2)</small></span>
+          <select id="setting-author-style">
+            <option value="underline">Underline (recommended)</option>
+            <option value="bold">Bold</option>
+            <option value="italic">Italic</option>
+            <option value="none">No style, only clean the name</option>
+          </select>
+        </label>
+        <p class="settings-copy hint-inline">Press <kbd>F2</kbd> or use <strong>Fix authors</strong> in the Format toolbar to clean the author part of every Cite.</p>
+      </section>
+
+      <section class="settings-section">
+        <h3>Plugins</h3>
+        <p class="settings-copy">Add your own hotkeys and small tools. Two sample plugins come ready to use.</p>
+        <div class="settings-actions">
+          <button class="btn" type="button" data-action="plugins">
+            <svg class="icon" aria-hidden="true"><use href="#i-plug"></use></svg><span>Manage plugins</span>
+          </button>
+          <a class="btn" href="docs/plugins.html" target="_blank" rel="noopener">Plugin and theme guide</a>
+        </div>
+      </section>
+
+      <section class="settings-section">
+        <h3>Back up everything</h3>
+        <p class="settings-copy">Save all documents, history snapshots, the Card library, quiz history, quick cards, themes, and settings in one file. Restore replaces all of this data in this browser with the backup.</p>
+        <div class="settings-actions">
+          <button class="btn btn-dark" type="button" id="allbackup-export-btn">
+            <svg class="icon" aria-hidden="true"><use href="#i-download"></use></svg><span>Back up all data</span>
+          </button>
+          <button class="btn" type="button" id="allbackup-import-btn">
+            <svg class="icon" aria-hidden="true"><use href="#i-folder"></use></svg><span>Restore all data</span>
+          </button>
+        </div>
+      </section>
+
+      <section class="settings-section">
+        <h3>Full backup</h3>
+        <p class="settings-copy">Save all documents, history snapshots, quick cards, themes, and settings in one file. Restore replaces everything in this browser with the backup.</p>
+        <div class="settings-actions">
+          <button class="btn btn-dark" type="button" id="fullbackup-export-btn">
+            <svg class="icon" aria-hidden="true"><use href="#i-download"></use></svg><span>Export full backup</span>
+          </button>
+          <button class="btn" type="button" id="fullbackup-import-btn">
+            <svg class="icon" aria-hidden="true"><use href="#i-folder"></use></svg><span>Restore full backup</span>
+          </button>
+        </div>
+      </section>
+
+      <section class="settings-section">
+        <h3>Plugin and theme backup</h3>
+        <p class="settings-copy">Save your added plugins and custom themes in one file. Load the file on another computer to move them.</p>
+        <div class="settings-actions">
+          <button class="btn" type="button" id="profile-export-btn">
+            <svg class="icon" aria-hidden="true"><use href="#i-download"></use></svg><span>Export backup</span>
+          </button>
+          <button class="btn" type="button" id="profile-import-btn">
+            <svg class="icon" aria-hidden="true"><use href="#i-folder"></use></svg><span>Import backup</span>
+          </button>
+        </div>
+      </section>
+
+      <section class="settings-section">
+        <h3>Storage and offline use</h3>
+        <p class="settings-copy">Every document is saved on this device in your browser. To move a file, save a <code>.ddoc</code> or export a <code>.docx</code>. Keep a backup of critical evidence in a file you control.</p>
+        <p id="settings-offline-note" class="settings-note"><span class="status-dot" aria-hidden="true"></span><span>Checking offline status…</span></p>
+        <button class="btn" type="button" id="install-btn-settings" hidden>
+          <svg class="icon" aria-hidden="true"><use href="#i-download"></use></svg><span>Install DebateDesk</span>
+        </button>
+        <div class="settings-install-steps">
+          <strong>iPhone steps (Safari)</strong>
+          <ol>
+            <li>Tap <strong>Share</strong> (the square with an arrow that points up).</li>
+            <li>Tap <strong>Add to Home Screen</strong>, then tap <strong>Add</strong>.</li>
+            <li>Open DebateDesk from the new icon on your Home Screen.</li>
+          </ol>
+        </div>
+      </section>
+
+      <section class="settings-section">
+        <h3>Keyboard shortcuts</h3>
+        <p class="settings-copy">See every shortcut in one place. On a computer, press <kbd>?</kbd> to open this sheet.</p>
+        <div class="settings-actions">
+          <button class="btn" type="button" id="shortcuts-open-btn">
+            <svg class="icon" aria-hidden="true"><use href="#i-info"></use></svg><span>Open shortcuts sheet</span>
+          </button>
+        </div>
+        <div class="shortcut-grid">
+          <span><kbd>Ctrl/⌘</kbd>+<kbd>N</kbd> New · +<kbd>S</kbd> Save · +<kbd>F</kbd> Find</span>
+          <span><kbd>Alt</kbd>+<kbd>↑</kbd>/<kbd>↓</kbd> Move section</span>
+          <span><kbd>Esc</kbd> Leave focus or Read mode</span>
+          <span><kbd>?</kbd> Open shortcuts sheet</span>
+          <span><kbd>F2</kbd> Fix author formatting in cites</span>
+          <span><kbd>F4</kbd>–<kbd>F7</kbd> Pocket, Hat, Block, Tag</span>
+          <span><kbd>F8</kbd> Cite mark · <kbd>F9</kbd> Underline</span>
+          <span><kbd>F10</kbd> Emphasis · <kbd>F11</kbd> Highlight</span>
+          <span><kbd>F12</kbd> Plain text</span>
+          <span><kbd>Ctrl/⌘</kbd>+<kbd>F7</kbd> Analytic · +<kbd>F8</kbd> Undertag</span>
+          <span><kbd>Ctrl/⌘</kbd>+<kbd>Shift</kbd>+<kbd>E</kbd> Word · +<kbd>P</kbd> PDF</span>
+          <span><kbd>Ctrl/⌘</kbd>+<kbd>Z</kbd> Undo · +<kbd>Shift</kbd>+<kbd>Z</kbd> Redo</span>
+        </div>
+      </section>
+    </div>
+  </dialog>
+
+  <dialog id="plugins-dialog" class="modal modal-wide" aria-labelledby="plugins-title">
+    <div class="modal-head">
+      <div>
+        <h2 id="plugins-title">Plugins</h2>
+        <p class="modal-subtitle">Small local tools that add hotkeys and commands. They work offline.</p>
+      </div>
+      <button class="icon-btn" type="button" data-close-dialog aria-label="Close plugins">
+        <svg class="icon" aria-hidden="true"><use href="#i-close"></use></svg>
+      </button>
+    </div>
+    <div class="modal-body plugins-body">
+      <div class="plugin-actions">
+        <button class="btn btn-dark" type="button" id="plugin-install-btn">
+          <svg class="icon" aria-hidden="true"><use href="#i-plus"></use></svg><span>Load plugin file…</span>
+        </button>
+        <a class="btn" href="docs/plugins.html" target="_blank" rel="noopener">Plugin and theme guide</a>
+      </div>
+      <div id="plugin-list" class="plugin-list"></div>
+      <p class="hint">Plugins run as local code inside this app. Only load plugin files you trust. Hotkeys do not run while a dialog is open.</p>
+    </div>
+  </dialog>
+
+  <dialog id="import-dialog" class="modal" aria-labelledby="import-title">
+    <div class="modal-head">
+      <div>
+        <h2 id="import-title">Import text or Markdown</h2>
+        <p class="modal-subtitle">Headings become sections and paragraphs become evidence blocks. Check the preview before you add it.</p>
+      </div>
+      <button class="icon-btn" type="button" data-close-dialog aria-label="Close import">
+        <svg class="icon" aria-hidden="true"><use href="#i-close"></use></svg>
+      </button>
+    </div>
+    <div class="modal-body import-body">
+      <label class="field compact">
+        <span>Document title</span>
+        <input id="import-title-input" type="text" maxlength="160" autocomplete="off" />
+      </label>
+      <div id="import-template-row" class="field compact" hidden>
+        <label for="import-template-select">No headings in this file. Pick a template for the sections</label>
+        <select id="import-template-select"></select>
+      </div>
+      <p id="import-summary" class="import-summary" role="status" aria-live="polite"></p>
+      <div id="import-preview" class="import-preview"></div>
+      <div class="modal-actions">
+        <button class="btn" type="button" data-close-dialog>Cancel</button>
+        <button class="btn btn-dark" type="button" id="import-add-btn">Add document</button>
+      </div>
+    </div>
+  </dialog>
+
+  <dialog id="round-log-dialog" class="modal modal-wide" aria-labelledby="round-log-title">
+    <div class="modal-head">
+      <div><h2 id="round-log-title">Round log</h2><p class="modal-subtitle">Finished rounds and speaking time, saved on this device.</p></div>
+      <button class="icon-btn" type="button" data-close-dialog aria-label="Close round log"><svg class="icon" aria-hidden="true"><use href="#i-close"></use></svg></button>
+    </div>
+    <div class="modal-body"><div id="round-log-chart" class="round-log-chart"></div><div id="round-log-list" class="round-log-list"></div></div>
+  </dialog>
+
+  <dialog id="shortcuts-dialog" class="modal" aria-labelledby="shortcuts-title">
+    <div class="modal-head">
+      <div>
+        <h2 id="shortcuts-title">Keyboard shortcuts</h2>
+        <p class="modal-subtitle">Press these keys in the editor. On a phone, use the buttons in the toolbar.</p>
+      </div>
+      <button class="icon-btn" type="button" data-close-dialog aria-label="Close keyboard shortcuts">
+        <svg class="icon" aria-hidden="true"><use href="#i-close"></use></svg>
+      </button>
+    </div>
+    <div class="modal-body shortcuts-body">
+      <div class="shortcuts-list">
+        <div class="shortcut-row"><span class="shortcut-keys"><kbd>Ctrl/⌘</kbd>+<kbd>N</kbd></span><span><strong>New document</strong><small>Start a blank document.</small></span></div>
+        <div class="shortcut-row"><span class="shortcut-keys"><kbd>Ctrl/⌘</kbd>+<kbd>O</kbd></span><span><strong>Open a file</strong><small>Open a .ddoc, .json, or Word .docx file.</small></span></div>
+        <div class="shortcut-row"><span class="shortcut-keys"><kbd>Ctrl/⌘</kbd>+<kbd>S</kbd></span><span><strong>Save</strong><small>Save here and download a .ddoc file.</small></span></div>
+        <div class="shortcut-row"><span class="shortcut-keys"><kbd>Ctrl/⌘</kbd>+<kbd>F</kbd></span><span><strong>Find</strong><small>Find text in the open document. On the home screen, go to document search.</small></span></div>
+        <div class="shortcut-row"><span class="shortcut-keys"><kbd>Alt</kbd>+<kbd>↑</kbd> / <kbd>Alt</kbd>+<kbd>↓</kbd></span><span><strong>Move section</strong><small>Move the section with the cursor up or down.</small></span></div>
+        <div class="shortcut-row"><span class="shortcut-keys"><kbd>Esc</kbd></span><span><strong>Leave focus or Read mode</strong><small>Also closes an open dialog.</small></span></div>
+        <div class="shortcut-row"><span class="shortcut-keys"><kbd>?</kbd></span><span><strong>Shortcuts sheet</strong><small>Open this list on a computer.</small></span></div>
+        <div class="shortcut-row"><span class="shortcut-keys"><kbd>Ctrl/⌘</kbd>+<kbd>Shift</kbd>+<kbd>E</kbd></span><span><strong>Export Word</strong><small>Download a .docx file.</small></span></div>
+        <div class="shortcut-row"><span class="shortcut-keys"><kbd>Ctrl/⌘</kbd>+<kbd>Shift</kbd>+<kbd>P</kbd></span><span><strong>Export PDF</strong><small>Download a .pdf file.</small></span></div>
+        <div class="shortcut-row"><span class="shortcut-keys"><kbd>Ctrl/⌘</kbd>+<kbd>Z</kbd> / <kbd>Ctrl/⌘</kbd>+<kbd>Shift</kbd>+<kbd>Z</kbd></span><span><strong>Undo and redo</strong><small>Ctrl/⌘+Y also redoes.</small></span></div>
+        <div class="shortcut-row"><span class="shortcut-keys"><kbd>Ctrl/⌘</kbd>+<kbd>8</kbd></span><span><strong>Condense</strong><small>Shrink un-underlined evidence.</small></span></div>
+        <div class="shortcut-row"><span class="shortcut-keys"><kbd>F2</kbd></span><span><strong>Fix authors</strong><small>Clean the author part of every Cite.</small></span></div>
+        <div class="shortcut-row"><span class="shortcut-keys"><kbd>F4</kbd> <kbd>F5</kbd> <kbd>F6</kbd> <kbd>F7</kbd></span><span><strong>Pocket, Hat, Block, Tag</strong><small>Change the current block type.</small></span></div>
+        <div class="shortcut-row"><span class="shortcut-keys"><kbd>Ctrl/⌘</kbd>+<kbd>F7</kbd> / <kbd>Ctrl/⌘</kbd>+<kbd>F8</kbd></span><span><strong>Analytic and Undertag</strong><small>Change the current block type.</small></span></div>
+        <div class="shortcut-row"><span class="shortcut-keys"><kbd>F8</kbd> <kbd>F9</kbd> <kbd>F10</kbd> <kbd>F11</kbd></span><span><strong>Cite mark, Underline, Emphasis, Highlight</strong><small>Mark the selected words.</small></span></div>
+        <div class="shortcut-row"><span class="shortcut-keys"><kbd>F12</kbd></span><span><strong>Plain text</strong><small>Change the current block to plain text.</small></span></div>
+      </div>
+    </div>
+  </dialog>
+
+  <dialog id="confirm-dialog" class="modal modal-small" aria-labelledby="confirm-title">
+    <div class="modal-body">
+      <h2 id="confirm-title">Are you sure?</h2>
+      <p id="confirm-text" class="confirm-text"></p>
+      <div class="modal-actions">
+        <button class="btn" type="button" id="confirm-cancel">Cancel</button>
+        <button class="btn btn-danger" type="button" id="confirm-ok">Delete</button>
+      </div>
+    </div>
+  </dialog>
+
+  <input id="file-input" type="file" accept=".docx,.ddoc,.json,application/json,application/vnd.openxmlformats-officedocument.wordprocessingml.document" hidden />
+  <input id="import-doc-input" type="file" accept=".txt,.md,.markdown,text/plain,text/markdown" hidden />
+  <input id="plugin-file-input" type="file" accept=".js,.txt,text/javascript,text/plain" hidden />
+  <input id="theme-file-input" type="file" accept=".json,application/json" hidden />
+  <input id="profile-file-input" type="file" accept=".json,.ddprofile,application/json" hidden />
+  <input id="fullbackup-file-input" type="file" accept=".json,.ddbackup,application/json" hidden />
+  <input id="allbackup-file-input" type="file" accept=".json,.ddbackup,application/json" hidden />
+  <div id="toast" class="toast" role="status" aria-live="polite" aria-atomic="true"></div>
+  <noscript>
+    <div style="max-width:640px;margin:40px auto;padding:20px;font-family:system-ui,sans-serif;text-align:center">
+      <h1>DebateDesk needs JavaScript</h1>
+      <p>Please turn on JavaScript in your browser to use the editor. Your documents stay on this device.</p>
+    </div>
+  </noscript>
+
+  <script src="vendor/jszip.min.js"></script>
+  <script src="pdf.js"></script>
+  <script src="docx.js"></script>
+  <script src="plugins/core.js"></script>
+  <script src="app.js"></script>
+  <script src="plugins/sample-plugins.js"></script>
+</body>
+</html>
